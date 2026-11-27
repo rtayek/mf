@@ -22,6 +22,20 @@ class KataGoAdapterTest {
         assertEquals(java.util.List.of(3.0), data.get("analyzeTurns"));
     }
 
+    @Test void serializesLargeBoardSetupAndMoves() {
+        GameController controller = new GameController();
+        controller.open(SgfReader.read("(;GM[1]SZ[25]AB[ya]AW[ay]PL[B];B[yy];W[tt];B[])"));
+        assertTrue(controller.end());
+        var data = (java.util.Map<?, ?>) KataGoJson.parse(KataGoPosition.query("large", controller, 7.5, 500));
+        assertEquals(25.0, data.get("boardXSize"));
+        assertEquals(25.0, data.get("boardYSize"));
+        assertEquals(java.util.List.of(java.util.List.of("B", "Z25"), java.util.List.of("W", "A1")),
+                data.get("initialStones"));
+        assertEquals(java.util.List.of(java.util.List.of("B", "Z1"), java.util.List.of("W", "U6"),
+                java.util.List.of("B", "pass")), data.get("moves"));
+        assertEquals(Stone.WHITE, controller.position().stoneAt(19, 19));
+    }
+
     @Test void followsSelectedVariationAndSetup() {
         GameController controller = new GameController();
         controller.open(SgfReader.read("(;GM[1]SZ[9]AB[cc]AW[gg]PL[W];W[dd](;B[ee])(;B[ff]))"));

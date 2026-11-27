@@ -96,7 +96,8 @@ public class Mf extends Application {
     }
     private void newGame(Stage stage) {
         if (!confirmDiscard(stage)) return;
-        ChoiceDialog<Integer> dialog = new ChoiceDialog<>(19, 9, 13, 19);
+        ChoiceDialog<Integer> dialog = new ChoiceDialog<>(19,
+                java.util.stream.IntStream.rangeClosed(2, 25).boxed().toList());
         dialog.initOwner(stage);
         dialog.setTitle("New Go Game");
         dialog.setHeaderText("Create an empty Go board");

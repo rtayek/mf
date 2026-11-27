@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 
 class GameControllerTest {
     @Test void newGoGameStartsEmptyAndCanBeSaved() throws Exception {
-        for (int size : new int[] {9, 13, 19}) {
+        for (int size = 2; size <= 25; size++) {
             GameController controller = new GameController();
             controller.newGoGame(size);
             assertEquals(GameType.GO, controller.game().type());
@@ -19,8 +19,8 @@ class GameControllerTest {
             assertEquals(Stone.BLACK, controller.position().sideToMove());
             assertNull(controller.file());
             assertFalse(controller.modified());
-            assertTrue(controller.move(0, 0));
-            assertEquals(Stone.BLACK, controller.position().stoneAt(0, 0));
+            assertTrue(controller.move(size - 1, size - 1));
+            assertEquals(Stone.BLACK, controller.position().stoneAt(size - 1, size - 1));
             var path = Files.createTempFile("mf-new-game-", ".sgf");
             try {
                 controller.save(path);
@@ -28,12 +28,34 @@ class GameControllerTest {
                 loaded.open(path);
                 assertEquals(size, loaded.game().boardSize());
                 assertTrue(loaded.right());
-                assertEquals(Stone.BLACK, loaded.position().stoneAt(0, 0));
+                assertEquals(Stone.BLACK, loaded.position().stoneAt(size - 1, size - 1));
             } finally {
                 Files.deleteIfExists(path);
             }
         }
-        assertThrows(IllegalArgumentException.class, () -> new GameController().newGoGame(10));
+        for (int size : new int[] {-1, 0, 1, 26, 27}) {
+            assertThrows(IllegalArgumentException.class, () -> new GameController().newGoGame(size));
+        }
+    }
+
+    @Test void largeBoardEditsAndSnapshotsPreserveEdgeMoves() {
+        GameController controller = new GameController();
+        controller.newGoGame(25);
+        assertTrue(controller.move(24, 0));
+        assertTrue(controller.move(0, 24));
+        assertTrue(controller.move(24, 24));
+        assertTrue(controller.undo());
+        assertEquals(Stone.EMPTY, controller.position().stoneAt(24, 24));
+        assertTrue(controller.redo());
+        GameController copy = new GameController();
+        copy.openSnapshot(controller.snapshot());
+        assertEquals(25, copy.position().width());
+        assertEquals(Stone.BLACK, copy.position().stoneAt(24, 0));
+        assertEquals(Stone.WHITE, copy.position().stoneAt(0, 24));
+        assertEquals(Stone.BLACK, copy.position().stoneAt(24, 24));
+        assertTrue(copy.pass());
+        assertEquals(3, controller.position().moveNumber());
+        assertTrue(controller.current().children().isEmpty());
     }
 
     @Test void analysisSnapshotIsIndependentAndPreservesSelection() {

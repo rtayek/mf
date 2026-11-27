@@ -16,7 +16,7 @@ final class KataGoHeatmap {
         for (KataGoAnalysis.Candidate candidate : analysis.moves()) {
             if (spots.size() == 10) break;
             String move = candidate.move();
-            if (move == null || !move.matches("(?i)[A-HJ-T](?:[1-9]|1[0-9])")) continue;
+            if (move == null || !move.matches("(?i)[A-HJ-Z][1-9][0-9]?")) continue;
             char column = Character.toUpperCase(move.charAt(0));
             int x = column - 'A' - (column > 'I' ? 1 : 0);
             int row = Integer.parseInt(move.substring(1));

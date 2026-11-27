@@ -34,8 +34,8 @@ public final class GameController {
 
     /** Start a new, unsaved Go game with an empty board. */
     public void newGoGame(int size) {
-        if (size != 9 && size != 13 && size != 19)
-            throw new IllegalArgumentException("Go board size must be 9, 13, or 19");
+        if (size < 2 || size > 25)
+            throw new IllegalArgumentException("Go board size must be between 2 and 25");
         GameNode root = new GameNode(null, null, List.of(
                 new SgfProperty("GM", List.of("1")),
                 new SgfProperty("FF", List.of("4")),
