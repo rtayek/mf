@@ -17,7 +17,7 @@ javafx {
 }
 
 application {
-    mainClass.set("com.tayek.mf.Mf")
+    mainClass.set("com.tayek.mf.MfLauncher")
 }
 
 sourceSets {

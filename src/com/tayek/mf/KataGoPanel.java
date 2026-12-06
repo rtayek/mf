@@ -9,6 +9,7 @@ import javafx.scene.control.Button;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
+import javafx.scene.control.ProgressIndicator;
 import javafx.scene.control.TextArea;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
@@ -32,6 +33,10 @@ final class KataGoPanel {
         showHeatmap.setSelected(true);
         showHeatmap.setOnAction(e -> board.setHeatmap(showHeatmap.isSelected() ? panel.lastMoves : java.util.List.of()));
         Label status = new Label("Select a Go position, then start analysis");
+        panel.progress = new ProgressIndicator();
+        panel.progress.setMaxSize(20, 20);
+        panel.progress.setVisible(false);
+        panel.progress.managedProperty().bind(panel.progress.visibleProperty());
         TextArea result = new TextArea();
         result.setEditable(false);
         result.setStyle("-fx-font-family: monospace; -fx-font-size: 16px;");
@@ -50,13 +55,15 @@ final class KataGoPanel {
         panel.candidatesList = candidates;
         result.setPrefRowCount(3);
         VBox layout = new VBox(12, new HBox(12, start, stop, close), showHeatmap,
-                new Label("Green = higher search rank; larger circles = more visits"), status,
+                new Label("Green = higher search rank; larger circles = more visits"),
+                new HBox(8, panel.progress, status),
                 new Label("Double-click a candidate to preview its variation"), candidates, result);
         layout.setPadding(new Insets(12));
         VBox.setVgrow(candidates, Priority.ALWAYS);
         window.setScene(new Scene(layout, 630, 440));
         panel.latest = new LatestAnalysis<>(Platform::runLater, (analysis, error) -> {
             if (!panel.running) return;
+            panel.progress.setVisible(false);
             if (error != null) {
                 panel.clearHeatmap();
                 panel.clearPreview();
@@ -106,6 +113,7 @@ final class KataGoPanel {
             else {
                 panel.clearHeatmap();
                 panel.clearPreview();
+                panel.progress.setVisible(false);
                 status.setText("Position changed. Select Start Auto Analysis.");
                 result.clear();
             }
@@ -145,6 +153,7 @@ final class KataGoPanel {
     private void refresh(GameController controller, Label status, TextArea result) {
         clearHeatmap();
         clearPreview();
+        progress.setVisible(true);
         status.setText("Analyzing selected position...");
         result.clear();
         latest.submit(() -> adapter.analyze(controller, 7.5, 500));
@@ -163,6 +172,7 @@ final class KataGoPanel {
 
     private void stop() {
         running = false;
+        progress.setVisible(false);
         clearHeatmap();
         clearPreview();
         latest.cancel();
@@ -174,6 +184,7 @@ final class KataGoPanel {
     private BoardView board;
     private java.util.List<KataGoHeatmap.Spot> lastMoves = java.util.List.of();
     private ListView<String> candidatesList;
+    private ProgressIndicator progress;
     private GameController.Snapshot positionSnapshot;
     private java.util.List<KataGoAnalysis.Candidate> currentCandidates = java.util.List.of();
     private boolean running;
