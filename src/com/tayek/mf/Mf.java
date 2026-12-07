@@ -123,8 +123,12 @@ public class Mf extends Application {
     }
     private void updateTitle() {
         if(mainStage==null)return;
-        String name=sourceFile!=null?sourceFile.getName():"SGF Viewer";
-        mainStage.setTitle("mf - "+(analysisWindow?"Analysis Copy - ":"")+name+(controller.modified()?" *":""));
+        String name=analysisWindow?analysisSourceName:sourceFile!=null?sourceFile.getName():"SGF Viewer";
+        mainStage.setTitle(windowTitle(name,analysisWindow,controller.modified()));
+    }
+    static String windowTitle(String name,boolean analysisWindow,boolean modified) {
+        String title=analysisWindow?name+" — Analysis Board":"mf - "+name;
+        return title+(modified?" *":"");
     }
     private void save(Stage stage) {
         if(activeCollection==null)return;
@@ -195,6 +199,7 @@ public class Mf extends Application {
             GameController.Snapshot snapshot = controller.snapshot();
             Mf analysis = new Mf();
             analysis.start(new Stage());
+            analysis.analysisSourceName = sourceFile != null ? sourceFile.getName() : "SGF Viewer";
             analysis.analysisWindow = true;
             analysis.controller.openSnapshot(snapshot);
             analysis.activeCollection = analysis.controller.collection();
@@ -279,5 +284,6 @@ public class Mf extends Application {
     private void undoEdit(){controller.undo();}
     private void redoEdit(){controller.redo();}
     private void updateStatus(){if(activeGame==null||runtime==null){status.setText("");return;}int moveNumber=runtime.moveNumber();Stone side=runtime.sideToMove();String variation="";if(currentNode!=null&&currentNode.parent()!=null&&currentNode.parent().children().size()>1){int i=currentNode.parent().children().indexOf(currentNode)+1;variation="    Variation "+i+"/"+currentNode.parent().children().size();}status.setText(gameLabel+"    Move "+moveNumber+"    "+(side==Stone.BLACK?"Black":"White")+" to move"+variation);}
+    private String analysisSourceName;
     public static void main(String[]args){launch(args);}
 }
