@@ -1,6 +1,5 @@
 package com.tayek.mf;
 
-import java.nio.file.Path;
 import java.util.Locale;
 import javafx.application.Platform;
 import javafx.geometry.Insets;
@@ -118,10 +117,7 @@ final class KataGoPanel {
     private KataGoPanel() { }
 
     private KataGoAdapter startEngine() throws Exception {
-        Path home = Path.of(System.getProperty("user.home"), "tools", "katago");
-        return new KataGoAdapter(home.resolve("katago.exe"), home.resolve("analysis_example.cfg"),
-                home.resolve("models").resolve("kata1-tf3-b10c512-s3203M-d5937M.bin.gz"),
-                Path.of("C:/Program Files/NVIDIA/CUDNN/v9.28/bin/13.5/x64"));
+        return KataGoInstallation.locate().start();
     }
 
     private void display(GameController controller, KataGoAnalysis analysis, boolean showHeatmap, TextArea result) {

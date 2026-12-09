@@ -18,9 +18,13 @@ import java.util.concurrent.ConcurrentHashMap;
 /** Owns a single KataGo analysis process. No game nodes or JavaFX state are shared. */
 public final class KataGoAdapter implements AutoCloseable {
     public KataGoAdapter(Path executable, Path config, Path model, Path cudnnDirectory) throws IOException {
+        this(executable, config, model, cudnnDirectory, executable.toAbsolutePath().getParent());
+    }
+
+    KataGoAdapter(Path executable, Path config, Path model, Path cudnnDirectory, Path workingDirectory) throws IOException {
         List<String> command = List.of(executable.toAbsolutePath().toString(), "analysis", "-config",
                 config.toAbsolutePath().toString(), "-model", model.toAbsolutePath().toString());
-        ProcessBuilder builder = new ProcessBuilder(command).directory(executable.toAbsolutePath().getParent().toFile());
+        ProcessBuilder builder = new ProcessBuilder(command).directory(workingDirectory.toAbsolutePath().toFile());
         if (cudnnDirectory != null) {
             Map<String, String> env = builder.environment();
             env.put("PATH", "C:\\Windows\\System32;C:\\Windows;"

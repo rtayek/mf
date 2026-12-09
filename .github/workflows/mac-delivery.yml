@@ -1,0 +1,65 @@
+name: Build Mac delivery
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: '1'
+      HOMEBREW_NO_INSTALL_CLEANUP: '1'
+    steps:
+      - name: Check out sources
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Set up ARM64 Java 25
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: '25'
+          architecture: aarch64
+      - name: Check runner architecture
+        run: test "$(uname -m)" = arm64
+      - name: Install Mac build tools
+        run: brew install katago dylibbundler
+      - name: Download and verify KataGo model
+        run: sh scripts/download-katago-model.sh "$RUNNER_TEMP/model"
+      - name: Package application and check engine startup
+        run: sh scripts/package-mac.sh --startup-only "$RUNNER_TEMP/model/kata1-tf3-b10c512-s3203M-d5937M.bin.gz"
+      - name: Upload Mac ZIP
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: many-faces-mac-arm64
+          path: |
+            build/mac-distribution/many-faces-mac-arm64.zip
+            build/mac-distribution/many-faces-mac-arm64.zip.sha256
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+      - name: Upload test reports and build checks
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: mac-build-checks
+          path: |
+            build/reports/tests/test
+            build/test-results/test
+            build/mac-distribution/Many Faces.app/Contents/app/notices
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Describe remaining Mac test
+        run: |
+          {
+            echo '### Mac delivery built'
+            echo 'Download the many-faces-mac-arm64 artifact and extract the inner ZIP.'
+            echo 'Java, JavaFX, KataGo, native libraries, and the verified model are included.'
+            echo 'This is a private test build, not a notarized release.'
+            echo 'Checks: Java tests, native dependency relocation, runtime and engine startup, code signatures.'
+            echo 'Still required on the recipient Mac: GUI launch, Metal analysis, SGF save and reopen.'
+          } >> "$GITHUB_STEP_SUMMARY"
