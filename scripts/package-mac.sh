@@ -39,7 +39,7 @@ done
 katagoPrefix=$(brew --prefix katago)
 engine=$katagoPrefix/bin/katago
 [ -x "$engine" ] || fail 'Install KataGo on the builder: brew install katago'
-lipo -verify_arch arm64 "$engine"
+lipo "$engine" -verify_arch arm64
 
 outputDir=$projectDir/build/mac-distribution
 app=$outputDir/Many\ Faces.app
@@ -82,7 +82,7 @@ dylibbundler -b -cd -x "$input/katago/katago" \
     -d "$input/katago/lib" -p '@executable_path/lib/' -i /System/Library -i /usr/lib < /dev/null
 for binary in "$input/katago/katago" "$input/katago/lib/"*.dylib; do
     [ -f "$binary" ] || continue
-    lipo -verify_arch arm64 "$binary"
+    lipo "$binary" -verify_arch arm64
     dependencies=$(otool -L "$binary")
     if printf '%s\n' "$dependencies" | sed '1d' | grep -Eq '^[[:space:]]+(/opt/homebrew/|/usr/local/|/Users/|/private/|/tmp/)'; then
         fail "Nonportable library dependency remains in $binary"
