@@ -94,7 +94,7 @@ done
     --app-version 1.0 --vendor 'Ray Tayek' \
     --input "$input" --dest "$outputDir" \
     --main-jar mf.jar --main-class com.tayek.mf.MfLauncher \
-    --add-modules ALL-MODULE-PATH \
+    --add-modules java.se,jdk.unsupported \
     --jlink-options '--strip-debug --no-man-pages --no-header-files' \
     --java-options '--enable-native-access=ALL-UNNAMED' \
     --java-options '-Dmf.katago.home=$APPDIR/katago' \
