@@ -1,0 +1,1074 @@
+(;GM[1]FF[4]SZ[19];B[qd];W[oq];B[dc];W[oc];B[dq];W[ce];B[qq];W[qp];B[rp];W[pp];B[ro]
+;W[qr];B[rq];W[pr];B[ql];W[co];B[pn];W[fp];B[mq];W[no];B[np];W[op];B[oo]
+;W[nr];B[mo];W[nn];B[mn];W[nm];B[mr];W[os];B[rr];W[qs];B[do];W[dp];B[ep]
+;W[cp];B[eq];W[eo];B[dn];W[cq];B[fq];W[fo];B[hq];W[el];B[cn];W[cl];B[bo]
+;W[bp];B[bm];W[bl];B[cr];W[ao];B[bn];W[br];B[dr];W[aq];B[ed];W[en]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.41
+Move     Black win%  Score lead  Visits  Variation
+A6           99.6%      14.97      41  A6 A4 M17 R6 R5 Q7 R7
+M17          99.5%      14.46      65  M17 R6 R5 Q7 Q5 R7 P7 Q8
+N17          99.5%      14.20      35  N17 R6 R5 Q7 Q5 R7 P7
+Q15          99.6%      14.61      32  Q15 R6 Q7 R5 S6 R7 N7
+Q14          99.6%      14.03      24  Q14 R6 Q7 R5 S6 R7 S7
+N16          99.5%      14.36      29  N16 R6 Q7 R5 S6 R7
+O3           99.4%      14.36      24  O3 R6 R5 Q5 Q7 N7 P6
+M16          99.5%      13.91      25  M16 R6 Q7 R5 S6 R7 N7
+L17          99.5%      14.07      23  L17 R6 R5 Q7 Q5 R7
+Q17          99.6%      14.53      22  Q17 P16 R14 R6
+]CR[an][lc][mc][pe][pf][md][nq][ld][kc][pc]MFKA[1][{"turnNumber":58,"moveInfos":[{"scoreLead":14.9689888,"move":"A6","visits":41,"winrate":0.996080982,"pv":["A6","A4","M17","R6","R5","Q7","R7"\]},{"scoreLead":14.4606452,"move":"M17","visits":65,"winrate":0.995110537,"pv":["M17","R6","R5","Q7","Q5","R7","P7","Q8"\]},{"scoreLead":14.204681,"move":"N17","visits":35,"winrate":0.995211567,"pv":["N17","R6","R5","Q7","Q5","R7","P7"\]},{"scoreLead":14.6146442,"move":"Q15","visits":32,"winrate":0.995910518,"pv":["Q15","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":14.0298288,"move":"Q14","visits":24,"winrate":0.995569409,"pv":["Q14","R6","Q7","R5","S6","R7","S7"\]},{"scoreLead":14.3605772,"move":"N16","visits":29,"winrate":0.995151676,"pv":["N16","R6","Q7","R5","S6","R7"\]},{"scoreLead":14.355634,"move":"O3","visits":24,"winrate":0.993548839,"pv":["O3","R6","R5","Q5","Q7","N7","P6"\]},{"scoreLead":13.9132914,"move":"M16","visits":25,"winrate":0.994899745,"pv":["M16","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":14.0710745,"move":"L17","visits":23,"winrate":0.995154384,"pv":["L17","R6","R5","Q7","Q5","R7"\]},{"scoreLead":14.534688,"move":"Q17","visits":22,"winrate":0.995916429,"pv":["Q17","P16","R14","R6"\]},{"scoreLead":13.7478076,"move":"D14","visits":22,"winrate":0.995409696,"pv":["D14","R6","R5","Q7","R7"\]},{"scoreLead":14.8931662,"move":"P16","visits":17,"winrate":0.996056356,"pv":["P16","O16","P15","R6"\]},{"scoreLead":13.8054142,"move":"Q13","visits":20,"winrate":0.995281603,"pv":["Q13","R6","R5","Q7","Q5"\]},{"scoreLead":13.8136479,"move":"L16","visits":18,"winrate":0.994787929,"pv":["L16","R6","R5","Q7","R7"\]},{"scoreLead":13.6193994,"move":"P14","visits":17,"winrate":0.995051356,"pv":["P14","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":13.7790517,"move":"P15","visits":13,"winrate":0.995286802,"pv":["P15","R6","Q7","R5","S6"\]},{"scoreLead":13.2777416,"move":"Q12","visits":12,"winrate":0.995098179,"pv":["Q12","R6","R5","Q7","Q5"\]},{"scoreLead":13.5582748,"move":"Q18","visits":10,"winrate":0.995077878,"pv":["Q18","R6","R5","Q7"\]},{"scoreLead":13.7103939,"move":"N15","visits":10,"winrate":0.99528399,"pv":["N15","R6","Q7","R5"\]},{"scoreLead":13.5496063,"move":"N14","visits":1,"winrate":0.997226977,"pv":["N14"\]},{"scoreLead":13.3032856,"move":"K17","visits":8,"winrate":0.995181632,"pv":["K17","R6","Q7","R5"\]},{"scoreLead":13.3848975,"move":"R14","visits":7,"winrate":0.995366215,"pv":["R14","R6","R5"\]},{"scoreLead":13.7551978,"move":"P13","visits":7,"winrate":0.994880128,"pv":["P13","R6","R5"\]},{"scoreLead":13.8559352,"move":"P12","visits":7,"winrate":0.995122907,"pv":["P12","R6","R5"\]},{"scoreLead":13.272208,"move":"R13","visits":6,"winrate":0.995118749,"pv":["R13","R6","R5"\]},{"scoreLead":13.3238106,"move":"K16","visits":6,"winrate":0.995448568,"pv":["K16","R6","R5"\]},{"scoreLead":14.2511973,"move":"O16","visits":6,"winrate":0.995955284,"pv":["O16","P16","A6"\]},{"scoreLead":13.3339565,"move":"G4","visits":5,"winrate":0.995327677,"pv":["G4","R6","Q7"\]},{"scoreLead":14.0362369,"move":"M15","visits":2,"winrate":0.99616377,"pv":["M15","M17"\]}\],"id":"82464bf7-90bf-4317-acdc-ee71db385a29","rootInfo":{"scoreLead":14.4144859,"winrate":0.995300141,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.41
+Move     Black win%  Score lead  Visits  Variation
+A6           99.6%      14.97      41  A6 A4 M17 R6 R5 Q7 R7
+M17          99.5%      14.46      65  M17 R6 R5 Q7 Q5 R7 P7 Q8
+N17          99.5%      14.20      35  N17 R6 R5 Q7 Q5 R7 P7
+Q15          99.6%      14.61      32  Q15 R6 Q7 R5 S6 R7 N7
+Q14          99.6%      14.03      24  Q14 R6 Q7 R5 S6 R7 S7
+N16          99.5%      14.36      29  N16 R6 Q7 R5 S6 R7
+O3           99.4%      14.36      24  O3 R6 R5 Q5 Q7 N7 P6
+M16          99.5%      13.91      25  M16 R6 Q7 R5 S6 R7 N7
+L17          99.5%      14.07      23  L17 R6 R5 Q7 Q5 R7
+Q17          99.6%      14.53      22  Q17 P16 R14 R6
+]MFKR[an][lc][mc][pe][pf][md][nq][ld][kc][pc];B[an]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.67
+Move     Black win%  Score lead  Visits  Variation
+A4           99.5%      14.45     196  A4 Q15 R6 Q7 R5 S6 R7 N7
+R6           99.5%      15.41      81  R6 A4 S6 D7 F9 E10 D8 B3
+Q15          99.7%      17.97      29  Q15 A4 R6 D7 F9 E10 D8
+Q7           99.7%      16.92      32  Q7 R6 A4 O3 Q3 M17
+E15          99.7%      18.13      15  E15 A4 F16 D7 F9 F17
+R9           99.7%      17.09      18  R9 A4 S8 R7
+R7           99.8%      18.12      17  R7 Q7 A4 M17 Q8 R9
+Q8           99.7%      17.68      17  Q8 A4 R7 D7 E7
+S8           99.7%      17.68      16  S8 A4 R9 R7
+E14          99.7%      19.06      14  E14 A4 R6 D7
+]CR[ap][qn][pe][pm][ee][qk][qm][pl][rl][ef]MFKA[1][{"turnNumber":59,"moveInfos":[{"scoreLead":14.4503585,"move":"A4","visits":196,"winrate":0.995452811,"pv":["A4","Q15","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":15.4131618,"move":"R6","visits":81,"winrate":0.994674115,"pv":["R6","A4","S6","D7","F9","E10","D8","B3"\]},{"scoreLead":17.9720933,"move":"Q15","visits":29,"winrate":0.996964134,"pv":["Q15","A4","R6","D7","F9","E10","D8"\]},{"scoreLead":16.9220579,"move":"Q7","visits":32,"winrate":0.99687498,"pv":["Q7","R6","A4","O3","Q3","M17"\]},{"scoreLead":18.1300315,"move":"E15","visits":15,"winrate":0.997374347,"pv":["E15","A4","F16","D7","F9","F17"\]},{"scoreLead":17.0874258,"move":"R9","visits":18,"winrate":0.997194957,"pv":["R9","A4","S8","R7"\]},{"scoreLead":18.1241065,"move":"R7","visits":17,"winrate":0.997565686,"pv":["R7","Q7","A4","M17","Q8","R9"\]},{"scoreLead":17.6797172,"move":"Q8","visits":17,"winrate":0.997250672,"pv":["Q8","A4","R7","D7","E7"\]},{"scoreLead":17.6778521,"move":"S8","visits":16,"winrate":0.997234258,"pv":["S8","A4","R9","R7"\]},{"scoreLead":19.0606426,"move":"E14","visits":14,"winrate":0.997451756,"pv":["E14","A4","R6","D7"\]},{"scoreLead":19.336863,"move":"C17","visits":11,"winrate":0.997066926,"pv":["C17","A4","D16","D7"\]},{"scoreLead":18.7836682,"move":"F15","visits":10,"winrate":0.997316658,"pv":["F15","A4","E15","D7"\]},{"scoreLead":17.8894319,"move":"F16","visits":9,"winrate":0.997172477,"pv":["F16","A4","E15","D7","F9","F17"\]},{"scoreLead":18.1472257,"move":"M4","visits":7,"winrate":0.996620207,"pv":["M4","A4","R6"\]},{"scoreLead":18.8455661,"move":"N7","visits":7,"winrate":0.996985873,"pv":["N7","A4","R6","D7"\]},{"scoreLead":19.2955533,"move":"D14","visits":6,"winrate":0.996930305,"pv":["D14","A4","Q7","B3"\]},{"scoreLead":19.3861023,"move":"H17","visits":5,"winrate":0.996833852,"pv":["H17","A4","Q7","D7"\]},{"scoreLead":19.5551098,"move":"J17","visits":5,"winrate":0.996972102,"pv":["J17","A4","Q7","D7"\]},{"scoreLead":19.4529863,"move":"H16","visits":5,"winrate":0.99636019,"pv":["H16","A4","R6"\]},{"scoreLead":18.4695856,"move":"F17","visits":4,"winrate":0.996985262,"pv":["F17","A4","F16","D7"\]},{"scoreLead":19.5232744,"move":"G15","visits":3,"winrate":0.996573469,"pv":["G15","A4","Q7"\]},{"scoreLead":19.5757134,"move":"J16","visits":3,"winrate":0.996583226,"pv":["J16","A4","Q7"\]},{"scoreLead":20.0233653,"move":"L16","visits":2,"winrate":0.996941128,"pv":["L16","A4"\]},{"scoreLead":20.4147835,"move":"D13","visits":1,"winrate":0.996116302,"pv":["D13"\]},{"scoreLead":21.0562534,"move":"L17","visits":1,"winrate":0.996021628,"pv":["L17"\]}\],"id":"250a0000-ef51-44a1-a254-b43a44abfb42","rootInfo":{"scoreLead":14.6723861,"winrate":0.995421192,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.67
+Move     Black win%  Score lead  Visits  Variation
+A4           99.5%      14.45     196  A4 Q15 R6 Q7 R5 S6 R7 N7
+R6           99.5%      15.41      81  R6 A4 S6 D7 F9 E10 D8 B3
+Q15          99.7%      17.97      29  Q15 A4 R6 D7 F9 E10 D8
+Q7           99.7%      16.92      32  Q7 R6 A4 O3 Q3 M17
+E15          99.7%      18.13      15  E15 A4 F16 D7 F9 F17
+R9           99.7%      17.09      18  R9 A4 S8 R7
+R7           99.8%      18.12      17  R7 Q7 A4 M17 Q8 R9
+Q8           99.7%      17.68      17  Q8 A4 R7 D7 E7
+S8           99.7%      17.68      16  S8 A4 R9 R7
+E14          99.7%      19.06      14  E14 A4 R6 D7
+]MFKR[ap][qn][pe][pm][ee][qk][qm][pl][rl][ef]
+;W[ap]C[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +14.33
+Move     Black win%  Score lead  Visits  Variation
+Q15          99.6%      14.67      35  Q15 R6 Q7 R5 S6 R7 N7
+M17          99.5%      14.42      56  M17 R6 R5 Q7 R7 Q5
+N17          99.5%      14.27      38  N17 R6 Q7 R5 S6 R7 N7 S7
+Q14          99.6%      14.37      35  Q14 R6 Q7 R5 S6 R7 N7
+N16          99.6%      14.49      20  N16 R6 R5 Q7 Q5
+B1           99.5%      13.57      23  B1 R6 R5 Q7 Q5 R7
+M16          99.6%      14.18      22  M16 R6 R5 Q7 R7
+O3           99.4%      14.47      32  O3 R6 R5 Q5 Q7 N7 M17 M6
+L17          99.5%      13.89      21  L17 R6 R5 Q7 R7
+Q17          99.6%      14.34      19  Q17 P16 R14 L17 B1
+]CR[pe][lc][mc][pf][md][bs][ld][nq][kc][pc]MFKA[1][{"turnNumber":60,"moveInfos":[{"scoreLead":14.665778,"move":"Q15","visits":35,"winrate":0.99604854,"pv":["Q15","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":14.4222748,"move":"M17","visits":56,"winrate":0.995129277,"pv":["M17","R6","R5","Q7","R7","Q5"\]},{"scoreLead":14.2686101,"move":"N17","visits":38,"winrate":0.9951203,"pv":["N17","R6","Q7","R5","S6","R7","N7","S7"\]},{"scoreLead":14.3708783,"move":"Q14","visits":35,"winrate":0.995741941,"pv":["Q14","R6","Q7","R5","S6","R7","N7"\]},{"scoreLead":14.4923146,"move":"N16","visits":20,"winrate":0.995707948,"pv":["N16","R6","R5","Q7","Q5"\]},{"scoreLead":13.5740562,"move":"B1","visits":23,"winrate":0.994546406,"pv":["B1","R6","R5","Q7","Q5","R7"\]},{"scoreLead":14.1785917,"move":"M16","visits":22,"winrate":0.995541611,"pv":["M16","R6","R5","Q7","R7"\]},{"scoreLead":14.4736997,"move":"O3","visits":32,"winrate":0.993596103,"pv":["O3","R6","R5","Q5","Q7","N7","M17","M6"\]},{"scoreLead":13.8901627,"move":"L17","visits":21,"winrate":0.995096002,"pv":["L17","R6","R5","Q7","R7"\]},{"scoreLead":14.3436734,"move":"Q17","visits":19,"winrate":0.995771072,"pv":["Q17","P16","R14","L17","B1"\]},{"scoreLead":14.7651092,"move":"P16","visits":16,"winrate":0.996157105,"pv":["P16","R6","Q17","S6"\]},{"scoreLead":13.7561334,"move":"D14","visits":20,"winrate":0.995091208,"pv":["D14","R6","R5","Q7","Q5"\]},{"scoreLead":13.6278378,"move":"L16","visits":15,"winrate":0.994407549,"pv":["L16","R6","R5","Q7","Q5"\]},{"scoreLead":13.724718,"move":"Q13","visits":15,"winrate":0.995579029,"pv":["Q13","R6","R5","Q7","Q5"\]},{"scoreLead":13.7564905,"move":"P14","visits":14,"winrate":0.995283606,"pv":["P14","R6","Q7","R5","S6"\]},{"scoreLead":13.6635097,"move":"Q12","visits":12,"winrate":0.995000776,"pv":["Q12","R6","R5","Q7","Q5"\]},{"scoreLead":13.6473277,"move":"P15","visits":12,"winrate":0.995029718,"pv":["P15","R6","Q7","R5","S6"\]},{"scoreLead":13.6956529,"move":"Q18","visits":11,"winrate":0.995851354,"pv":["Q18","R6","R5","Q7"\]},{"scoreLead":15.2704745,"move":"D7","visits":8,"winrate":0.995370781,"pv":["D7","Q15","D8","D9"\]},{"scoreLead":13.7027197,"move":"O13","visits":1,"winrate":0.997497454,"pv":["O13"\]},{"scoreLead":13.1714225,"move":"R14","visits":10,"winrate":0.994548611,"pv":["R14","R6","R5","Q7"\]},{"scoreLead":13.5625764,"move":"N15","visits":10,"winrate":0.995106192,"pv":["N15","R6","Q7","R5"\]},{"scoreLead":13.1341014,"move":"R13","visits":10,"winrate":0.994564982,"pv":["R13","R6","R5","Q7"\]},{"scoreLead":13.9579172,"move":"O16","visits":10,"winrate":0.995610704,"pv":["O16","P16","P15","O15","Q15"\]},{"scoreLead":13.0855281,"move":"K16","visits":9,"winrate":0.99494211,"pv":["K16","R6","Q7","R5"\]},{"scoreLead":13.286112,"move":"K17","visits":8,"winrate":0.995317574,"pv":["K17","R6","R5","Q7"\]},{"scoreLead":13.6836849,"move":"P13","visits":7,"winrate":0.994716526,"pv":["P13","R6","R5"\]},{"scoreLead":12.6008562,"move":"G4","visits":6,"winrate":0.994604135,"pv":["G4","R6","R5"\]},{"scoreLead":13.8873799,"move":"P12","visits":6,"winrate":0.995114061,"pv":["P12","R6","Q7"\]},{"scoreLead":13.5613402,"move":"N14","visits":5,"winrate":0.994632645,"pv":["N14","R6","Q7"\]},{"scoreLead":14.2545528,"move":"M15","visits":4,"winrate":0.995049582,"pv":["M15","R6"\]},{"scoreLead":13.9821237,"move":"O14","visits":2,"winrate":0.995878586,"pv":["O14","Q15"\]},{"scoreLead":12.9051514,"move":"N18","visits":1,"winrate":0.996433643,"pv":["N18"\]}\],"id":"6c9c48d9-7f4f-4e9e-b4d5-a40aa447fde1","rootInfo":{"scoreLead":14.3335027,"winrate":0.995277798,"currentPlayer":"B","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +14.33
+Move     Black win%  Score lead  Visits  Variation
+Q15          99.6%      14.67      35  Q15 R6 Q7 R5 S6 R7 N7
+M17          99.5%      14.42      56  M17 R6 R5 Q7 R7 Q5
+N17          99.5%      14.27      38  N17 R6 Q7 R5 S6 R7 N7 S7
+Q14          99.6%      14.37      35  Q14 R6 Q7 R5 S6 R7 N7
+N16          99.6%      14.49      20  N16 R6 R5 Q7 Q5
+B1           99.5%      13.57      23  B1 R6 R5 Q7 Q5 R7
+M16          99.6%      14.18      22  M16 R6 R5 Q7 R7
+O3           99.4%      14.47      32  O3 R6 R5 Q5 Q7 N7 M17 M6
+L17          99.5%      13.89      21  L17 R6 R5 Q7 R7
+Q17          99.6%      14.34      19  Q17 P16 R14 L17 B1
+]MFKR[pe][lc][mc][pf][md][bs][ld][nq][kc][pc](;B[lc]C[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +14.73
+Move     Black win%  Score lead  Visits  Variation
+R6           99.5%      13.78      86  R6 N7 Q7 O8 Q5 S6 R7
+E14          99.6%      15.24      47  E14 O16 R6 Q7 R5 S6 R7
+Q15          99.6%      15.91      46  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 P13
+N16          99.6%      15.36      36  N16 M16 R6 R5 Q7
+P14          99.6%      15.38      36  P14 Q17 P16 R14 R6
+M16          99.7%      15.57      34  M16 L16 R6 N16 S6
+P15          99.6%      15.05      24  P15 Q14 R6 Q7 R5 S6 R7
+N7           99.6%      15.48      22  N7 O16 R6 Q7 R5
+N15          99.7%      16.41      21  N15 Q14 R6 R5
+C1           99.7%      16.38      19  C1 O16 R6 Q7
+]CR[qn][ef][pe][md][of][ld][oe][mm][me][cs]MFKA[1][{"turnNumber":61,"moveInfos":[{"scoreLead":13.7833552,"move":"R6","visits":86,"winrate":0.994649077,"pv":["R6","N7","Q7","O8","Q5","S6","R7"\]},{"scoreLead":15.2398671,"move":"E14","visits":47,"winrate":0.995929128,"pv":["E14","O16","R6","Q7","R5","S6","R7"\]},{"scoreLead":15.9077687,"move":"Q15","visits":46,"winrate":0.99610256,"pv":["Q15","Q16","P16","P15","Q14","P14","S15","S16","Q13","P13"\]},{"scoreLead":15.3587888,"move":"N16","visits":36,"winrate":0.99611422,"pv":["N16","M16","R6","R5","Q7"\]},{"scoreLead":15.3790002,"move":"P14","visits":36,"winrate":0.996249163,"pv":["P14","Q17","P16","R14","R6"\]},{"scoreLead":15.5654366,"move":"M16","visits":34,"winrate":0.996503826,"pv":["M16","L16","R6","N16","S6"\]},{"scoreLead":15.0491863,"move":"P15","visits":24,"winrate":0.995961724,"pv":["P15","Q14","R6","Q7","R5","S6","R7"\]},{"scoreLead":15.477716,"move":"N7","visits":22,"winrate":0.996000429,"pv":["N7","O16","R6","Q7","R5"\]},{"scoreLead":16.4068396,"move":"N15","visits":21,"winrate":0.996672538,"pv":["N15","Q14","R6","R5"\]},{"scoreLead":16.3750354,"move":"C1","visits":19,"winrate":0.997115973,"pv":["C1","O16","R6","Q7"\]},{"scoreLead":16.1706819,"move":"E15","visits":16,"winrate":0.996192185,"pv":["E15","F15","R6","D15","S6"\]},{"scoreLead":16.3242869,"move":"Q14","visits":15,"winrate":0.996561699,"pv":["Q14","P16","Q16","Q15","Q17","R15"\]},{"scoreLead":16.2620896,"move":"P13","visits":15,"winrate":0.996325448,"pv":["P13","D14","R6","R5"\]},{"scoreLead":17.3300876,"move":"Q7","visits":14,"winrate":0.997147403,"pv":["Q7","R6","N7","M7"\]},{"scoreLead":16.0844483,"move":"O14","visits":12,"winrate":0.996201026,"pv":["O14","Q14","E14","B1"\]},{"scoreLead":16.3676145,"move":"O15","visits":12,"winrate":0.996372518,"pv":["O15","Q15","R6","Q7"\]},{"scoreLead":15.9588949,"move":"N17","visits":10,"winrate":0.996586331,"pv":["N17","M16","R6","R5"\]},{"scoreLead":16.4662539,"move":"K17","visits":8,"winrate":0.996160713,"pv":["K17","M15","R6"\]},{"scoreLead":16.5784567,"move":"Q13","visits":8,"winrate":0.996319213,"pv":["Q13","Q15","R6","Q7"\]},{"scoreLead":16.6237966,"move":"M15","visits":7,"winrate":0.996370736,"pv":["M15","O16","R6"\]},{"scoreLead":16.8014923,"move":"Q9","visits":6,"winrate":0.996944333,"pv":["Q9","O16","R6"\]},{"scoreLead":16.7527563,"move":"O13","visits":4,"winrate":0.996732613,"pv":["O13","O16","R17"\]},{"scoreLead":16.70044,"move":"J17","visits":4,"winrate":0.996607919,"pv":["J17","O16","R17"\]},{"scoreLead":17.0141556,"move":"N14","visits":3,"winrate":0.996617285,"pv":["N14","O16","R17"\]},{"scoreLead":17.1630235,"move":"D14","visits":2,"winrate":0.996916553,"pv":["D14","E14"\]},{"scoreLead":16.7768511,"move":"J16","visits":2,"winrate":0.996556021,"pv":["J16","O16"\]},{"scoreLead":16.9555302,"move":"H16","visits":1,"winrate":0.995251689,"pv":["H16"\]},{"scoreLead":17.9049008,"move":"H4","visits":2,"winrate":0.997662572,"pv":["H4","J4"\]},{"scoreLead":18.0831776,"move":"B1","visits":1,"winrate":0.9975092,"pv":["B1"\]}\],"id":"43999700-37f0-4a7f-b7d0-7d995774123d","rootInfo":{"scoreLead":14.7282899,"winrate":0.99544145,"currentPlayer":"W","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +14.73
+Move     Black win%  Score lead  Visits  Variation
+R6           99.5%      13.78      86  R6 N7 Q7 O8 Q5 S6 R7
+E14          99.6%      15.24      47  E14 O16 R6 Q7 R5 S6 R7
+Q15          99.6%      15.91      46  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 P13
+N16          99.6%      15.36      36  N16 M16 R6 R5 Q7
+P14          99.6%      15.38      36  P14 Q17 P16 R14 R6
+M16          99.7%      15.57      34  M16 L16 R6 N16 S6
+P15          99.6%      15.05      24  P15 Q14 R6 Q7 R5 S6 R7
+N7           99.6%      15.48      22  N7 O16 R6 Q7 R5
+N15          99.7%      16.41      21  N15 Q14 R6 R5
+C1           99.7%      16.38      19  C1 O16 R6 Q7
+]MFKR[qn][ef][pe][md][of][ld][oe][mm][me][cs];W[qn]C[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.80
+Move     Black win%  Score lead  Visits  Variation
+N7           99.6%      14.52      88  N7 Q7 O8 Q5 S6 R7 S7 E14
+R5           99.4%      13.74      94  R5 Q7 R7 P15 Q14 P14 P13
+Q7           99.3%      12.62      74  Q7 R5 S6 R7 N7 S7 O8 P15
+R7           99.5%      14.14      61  R7 Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13
+O16          98.7%      12.24      37  O16 S6 T6 S8 R5 Q7 Q8 S7
+B1           98.6%      11.60      21  B1 S6 R5 Q7 Q5 R7 P7 P8
+D14          98.9%      12.19      24  D14 S6 R5 Q7 Q5 R7 S8 Q8 R10
+Q15          99.1%      12.89      13  Q15 S6 R5 Q7 Q5 R7
+Q17          99.1%      12.50      24  Q17 S6 R5 Q7 Q5 R7 S8 Q8 R10
+M15          99.0%      12.53      20  M15 S6 R5 Q7 Q5 R7 S8 Q8
+]CR[mm][qo][pm][qm][nd][bs][df][pe][pc][le]MFKA[1][{"turnNumber":62,"moveInfos":[{"scoreLead":14.520792,"move":"N7","visits":88,"winrate":0.995827893,"pv":["N7","Q7","O8","Q5","S6","R7","S7","E14"\]},{"scoreLead":13.7379822,"move":"R5","visits":94,"winrate":0.994151056,"pv":["R5","Q7","R7","P15","Q14","P14","P13"\]},{"scoreLead":12.6188465,"move":"Q7","visits":74,"winrate":0.992978341,"pv":["Q7","R5","S6","R7","N7","S7","O8","P15"\]},{"scoreLead":14.1352577,"move":"R7","visits":61,"winrate":0.995338953,"pv":["R7","Q15","Q16","P16","P15","Q14","P14","S15","S16","Q13"\]},{"scoreLead":12.2374508,"move":"O16","visits":37,"winrate":0.98703204,"pv":["O16","S6","T6","S8","R5","Q7","Q8","S7"\]},{"scoreLead":11.6001754,"move":"B1","visits":21,"winrate":0.98580946,"pv":["B1","S6","R5","Q7","Q5","R7","P7","P8"\]},{"scoreLead":12.1921014,"move":"D14","visits":24,"winrate":0.989058243,"pv":["D14","S6","R5","Q7","Q5","R7","S8","Q8","R10"\]},{"scoreLead":12.8873984,"move":"Q15","visits":13,"winrate":0.991174068,"pv":["Q15","S6","R5","Q7","Q5","R7"\]},{"scoreLead":12.5044228,"move":"Q17","visits":24,"winrate":0.99127579,"pv":["Q17","S6","R5","Q7","Q5","R7","S8","Q8","R10"\]},{"scoreLead":12.531432,"move":"M15","visits":20,"winrate":0.989882017,"pv":["M15","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":13.0156709,"move":"S6","visits":14,"winrate":0.994064244,"pv":["S6","E14","B1","Q15"\]},{"scoreLead":12.8718975,"move":"D7","visits":21,"winrate":0.989350125,"pv":["D7","R7","D8","D9","C9","E7"\]},{"scoreLead":12.2523617,"move":"Q14","visits":17,"winrate":0.989601876,"pv":["Q14","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":13.0662647,"move":"P16","visits":6,"winrate":0.993092154,"pv":["P16","S6","R5"\]}\],"id":"60718b2d-892f-4c1c-bcf0-a5ae4d4506ee","rootInfo":{"scoreLead":13.797416,"winrate":0.994429923,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.80
+Move     Black win%  Score lead  Visits  Variation
+N7           99.6%      14.52      88  N7 Q7 O8 Q5 S6 R7 S7 E14
+R5           99.4%      13.74      94  R5 Q7 R7 P15 Q14 P14 P13
+Q7           99.3%      12.62      74  Q7 R5 S6 R7 N7 S7 O8 P15
+R7           99.5%      14.14      61  R7 Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13
+O16          98.7%      12.24      37  O16 S6 T6 S8 R5 Q7 Q8 S7
+B1           98.6%      11.60      21  B1 S6 R5 Q7 Q5 R7 P7 P8
+D14          98.9%      12.19      24  D14 S6 R5 Q7 Q5 R7 S8 Q8 R10
+Q15          99.1%      12.89      13  Q15 S6 R5 Q7 Q5 R7
+Q17          99.1%      12.50      24  Q17 S6 R5 Q7 Q5 R7 S8 Q8 R10
+M15          99.0%      12.53      20  M15 S6 R5 Q7 Q5 R7 S8 Q8
+]MFKR[mm][qo][pm][qm][nd][bs][df][pe][pc][le];B[qo]C[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.80
+Move     Black win%  Score lead  Visits  Variation
+Q7           99.4%      13.52      93  Q7 R7 P15 Q14 P14 P13
+Q15          99.4%      13.92      45  Q15 Q16 P16 P15 Q7 R7 Q14 P14 S15
+E14          99.5%      14.08      56  E14 O16 Q7 Q5 R7 P7 Q8
+P14          99.5%      14.21      27  P14 D14 Q7 R7 R14
+P15          99.5%      14.22      27  P15 Q14 Q7 Q5 R7 P7 Q8
+C1           99.6%      15.08      22  C1 O3 Q5 Q7 N7
+M16          99.5%      14.31      31  M16 L16 Q7 Q5 R7 P7 P8
+N16          99.5%      14.20      26  N16 M16 Q7 Q5 R7
+N15          99.5%      14.48      24  N15 Q14 Q7 Q5 O3
+N7           99.6%      15.49      13  N7 P8 P14
+]CR[pm][pe][ef][of][oe][cs][ld][md][me][mm]MFKA[1][{"turnNumber":63,"moveInfos":[{"scoreLead":13.5205467,"move":"Q7","visits":93,"winrate":0.993785581,"pv":["Q7","R7","P15","Q14","P14","P13"\]},{"scoreLead":13.9241988,"move":"Q15","visits":45,"winrate":0.993819135,"pv":["Q15","Q16","P16","P15","Q7","R7","Q14","P14","S15"\]},{"scoreLead":14.084645,"move":"E14","visits":56,"winrate":0.994577017,"pv":["E14","O16","Q7","Q5","R7","P7","Q8"\]},{"scoreLead":14.2075646,"move":"P14","visits":27,"winrate":0.994526537,"pv":["P14","D14","Q7","R7","R14"\]},{"scoreLead":14.2162748,"move":"P15","visits":27,"winrate":0.994689506,"pv":["P15","Q14","Q7","Q5","R7","P7","Q8"\]},{"scoreLead":15.0764756,"move":"C1","visits":22,"winrate":0.996199834,"pv":["C1","O3","Q5","Q7","N7"\]},{"scoreLead":14.3115275,"move":"M16","visits":31,"winrate":0.994769852,"pv":["M16","L16","Q7","Q5","R7","P7","P8"\]},{"scoreLead":14.200063,"move":"N16","visits":26,"winrate":0.994936978,"pv":["N16","M16","Q7","Q5","R7"\]},{"scoreLead":14.4815769,"move":"N15","visits":24,"winrate":0.994716776,"pv":["N15","Q14","Q7","Q5","O3"\]},{"scoreLead":15.4949153,"move":"N7","visits":13,"winrate":0.995818106,"pv":["N7","P8","P14"\]},{"scoreLead":15.1077244,"move":"M4","visits":17,"winrate":0.99468456,"pv":["M4","N4","Q7","R7","Q5"\]},{"scoreLead":14.900701,"move":"E15","visits":14,"winrate":0.994280777,"pv":["E15","F15","Q7","R7","Q5"\]},{"scoreLead":14.8345377,"move":"Q14","visits":13,"winrate":0.995301545,"pv":["Q14","P16","Q7","R7"\]},{"scoreLead":14.6141137,"move":"P13","visits":13,"winrate":0.994724581,"pv":["P13","D14","Q7","R7"\]},{"scoreLead":14.5004435,"move":"O14","visits":13,"winrate":0.994747096,"pv":["O14","Q14","Q7","Q5"\]},{"scoreLead":14.6096952,"move":"K17","visits":11,"winrate":0.995070815,"pv":["K17","M15","Q7","Q5"\]},{"scoreLead":14.7941436,"move":"O15","visits":8,"winrate":0.995572149,"pv":["O15","Q15","Q7","R7"\]},{"scoreLead":14.8519652,"move":"J17","visits":7,"winrate":0.994887055,"pv":["J17","O16","Q7"\]},{"scoreLead":15.2430256,"move":"H4","visits":6,"winrate":0.99533,"pv":["H4","J4","Q7","Q5"\]},{"scoreLead":14.6776975,"move":"O13","visits":6,"winrate":0.995706654,"pv":["O13","Q15","Q7"\]},{"scoreLead":14.907965,"move":"Q16","visits":6,"winrate":0.995188752,"pv":["Q16","R15","Q7"\]},{"scoreLead":14.9462818,"move":"N14","visits":6,"winrate":0.995167227,"pv":["N14","O16","Q7","Q5"\]},{"scoreLead":15.1297173,"move":"M15","visits":5,"winrate":0.995282911,"pv":["M15","O16","Q7"\]},{"scoreLead":14.9154279,"move":"N17","visits":4,"winrate":0.995375669,"pv":["N17","M16","Q7"\]},{"scoreLead":15.9909019,"move":"B1","visits":4,"winrate":0.997343638,"pv":["B1","O3"\]},{"scoreLead":14.962486,"move":"J16","visits":4,"winrate":0.995040973,"pv":["J16","O16","Q7"\]},{"scoreLead":15.1087858,"move":"D14","visits":4,"winrate":0.994979749,"pv":["D14","E14","Q7","Q5"\]},{"scoreLead":15.7877772,"move":"J4","visits":3,"winrate":0.996116461,"pv":["J4","N7"\]},{"scoreLead":15.0841229,"move":"O16","visits":3,"winrate":0.996101726,"pv":["O16","Q14"\]},{"scoreLead":15.6168759,"move":"Q13","visits":2,"winrate":0.995647904,"pv":["Q13","Q15"\]},{"scoreLead":15.6452236,"move":"H16","visits":1,"winrate":0.993342527,"pv":["H16"\]}\],"id":"0144794f-f124-4c80-9cdc-e4bb7cb76f32","rootInfo":{"scoreLead":13.8017043,"winrate":0.994089246,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.80
+Move     Black win%  Score lead  Visits  Variation
+Q7           99.4%      13.52      93  Q7 R7 P15 Q14 P14 P13
+Q15          99.4%      13.92      45  Q15 Q16 P16 P15 Q7 R7 Q14 P14 S15
+E14          99.5%      14.08      56  E14 O16 Q7 Q5 R7 P7 Q8
+P14          99.5%      14.21      27  P14 D14 Q7 R7 R14
+P15          99.5%      14.22      27  P15 Q14 Q7 Q5 R7 P7 Q8
+C1           99.6%      15.08      22  C1 O3 Q5 Q7 N7
+M16          99.5%      14.31      31  M16 L16 Q7 Q5 R7 P7 P8
+N16          99.5%      14.20      26  N16 M16 Q7 Q5 R7
+N15          99.5%      14.48      24  N15 Q14 Q7 Q5 O3
+N7           99.6%      15.49      13  N7 P8 P14
+]MFKR[pm][pe][ef][of][oe][cs][ld][md][me][mm];W[pm]C[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.79
+Move     Black win%  Score lead  Visits  Variation
+R7           99.5%      14.05     244  R7 Q5 S6 E14 O16 P16 P15
+Q5           99.2%      12.98     132  Q5 Q15 Q16 P16 P15 R7 P7
+S6           99.2%      11.82      39  S6 Q15 Q16 P16 P15 Q14 P14 S15 S16
+Q8           99.0%      10.69      22  Q8 Q5 S6 E14 C16
+N7           98.7%      11.16      24  N7 R7 Q5 O8 Q8 P7
+P8           98.7%       9.83      15  P8 Q5 S6 Q15 Q16 P16 P15 Q14 P14
+D14          97.1%       9.17      12  D14 R7 S8 S7 B1
+O16          97.2%       9.21      11  O16 R7 S8 S7
+D7           95.9%      10.63       9  D7 R7 D8 D9 C9 E7 B9
+B1           96.6%       9.33       5  B1 R7 S8
+]CR[qm][po][rn][pl][mm][ol][df][nd][dm][bs]MFKA[1][{"turnNumber":64,"moveInfos":[{"scoreLead":14.0482911,"move":"R7","visits":244,"winrate":0.995114788,"pv":["R7","Q5","S6","E14","O16","P16","P15"\]},{"scoreLead":12.9775953,"move":"Q5","visits":132,"winrate":0.992036142,"pv":["Q5","Q15","Q16","P16","P15","R7","P7"\]},{"scoreLead":11.8171715,"move":"S6","visits":39,"winrate":0.991755338,"pv":["S6","Q15","Q16","P16","P15","Q14","P14","S15","S16"\]},{"scoreLead":10.6882174,"move":"Q8","visits":22,"winrate":0.989844937,"pv":["Q8","Q5","S6","E14","C16"\]},{"scoreLead":11.1593537,"move":"N7","visits":24,"winrate":0.986914732,"pv":["N7","R7","Q5","O8","Q8","P7"\]},{"scoreLead":9.83122046,"move":"P8","visits":15,"winrate":0.987441756,"pv":["P8","Q5","S6","Q15","Q16","P16","P15","Q14","P14"\]},{"scoreLead":9.1702851,"move":"D14","visits":12,"winrate":0.970777212,"pv":["D14","R7","S8","S7","B1"\]},{"scoreLead":9.2129485,"move":"O16","visits":11,"winrate":0.972014217,"pv":["O16","R7","S8","S7"\]},{"scoreLead":10.6306701,"move":"D7","visits":9,"winrate":0.958730922,"pv":["D7","R7","D8","D9","C9","E7","B9"\]},{"scoreLead":9.33366132,"move":"B1","visits":5,"winrate":0.966344573,"pv":["B1","R7","S8"\]}\],"id":"9ec7f9f8-d9c1-4181-b6e8-179ab6c20cbe","rootInfo":{"scoreLead":13.7860461,"winrate":0.994431444,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.79
+Move     Black win%  Score lead  Visits  Variation
+R7           99.5%      14.05     244  R7 Q5 S6 E14 O16 P16 P15
+Q5           99.2%      12.98     132  Q5 Q15 Q16 P16 P15 R7 P7
+S6           99.2%      11.82      39  S6 Q15 Q16 P16 P15 Q14 P14 S15 S16
+Q8           99.0%      10.69      22  Q8 Q5 S6 E14 C16
+N7           98.7%      11.16      24  N7 R7 Q5 O8 Q8 P7
+P8           98.7%       9.83      15  P8 Q5 S6 Q15 Q16 P16 P15 Q14 P14
+D14          97.1%       9.17      12  D14 R7 S8 S7 B1
+O16          97.2%       9.21      11  O16 R7 S8 S7
+D7           95.9%      10.63       9  D7 R7 D8 D9 C9 E7 B9
+B1           96.6%       9.33       5  B1 R7 S8
+]MFKR[qm][po][rn][pl][mm][ol][df][nd][dm][bs];B[qm]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.13
+Move     Black win%  Score lead  Visits  Variation
+Q5           99.5%      13.78      47  Q5 S6 E14 O16 R17 S17
+P15          99.5%      13.84      54  P15 Q14 P14 P13 O13 Q13
+E14          99.5%      14.30      51  E14 O16 Q5 S6 R17 S17
+Q15          99.5%      14.10      49  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 Q17 N16
+C1           99.6%      14.91      30  C1 D14 Q5 S6 Q15
+P14          99.5%      14.35      31  P14 D14 R14 B1 K17 M15
+N16          99.5%      14.14      28  N16 M16 Q15 R15 Q5
+M16          99.6%      14.37      26  M16 L16 Q15 R15 Q14
+N15          99.6%      14.61      20  N15 O16 Q15 Q16 P16 P15
+J4           99.4%      14.16      19  J4 H4 Q5 S6
+]CR[po][oe][ef][pe][cs][of][md][ld][me][ip]MFKA[1][{"turnNumber":65,"moveInfos":[{"scoreLead":13.7828306,"move":"Q5","visits":47,"winrate":0.9952699,"pv":["Q5","S6","E14","O16","R17","S17"\]},{"scoreLead":13.8411004,"move":"P15","visits":54,"winrate":0.995406498,"pv":["P15","Q14","P14","P13","O13","Q13"\]},{"scoreLead":14.2952232,"move":"E14","visits":51,"winrate":0.994864139,"pv":["E14","O16","Q5","S6","R17","S17"\]},{"scoreLead":14.1023658,"move":"Q15","visits":49,"winrate":0.994681476,"pv":["Q15","Q16","P16","P15","Q14","P14","S15","S16","Q13","Q17","N16"\]},{"scoreLead":14.9097893,"move":"C1","visits":30,"winrate":0.996011974,"pv":["C1","D14","Q5","S6","Q15"\]},{"scoreLead":14.3474934,"move":"P14","visits":31,"winrate":0.995345956,"pv":["P14","D14","R14","B1","K17","M15"\]},{"scoreLead":14.1386231,"move":"N16","visits":28,"winrate":0.995264428,"pv":["N16","M16","Q15","R15","Q5"\]},{"scoreLead":14.3732014,"move":"M16","visits":26,"winrate":0.995792305,"pv":["M16","L16","Q15","R15","Q14"\]},{"scoreLead":14.6095628,"move":"N15","visits":20,"winrate":0.99586741,"pv":["N15","O16","Q15","Q16","P16","P15"\]},{"scoreLead":14.156162,"move":"J4","visits":19,"winrate":0.994342734,"pv":["J4","H4","Q5","S6"\]},{"scoreLead":14.5339086,"move":"E15","visits":15,"winrate":0.995191337,"pv":["E15","F15","E14","C16","Q5"\]},{"scoreLead":14.6545675,"move":"M4","visits":17,"winrate":0.994972313,"pv":["M4","N4","Q5","S6","Q15"\]},{"scoreLead":14.3151589,"move":"K17","visits":14,"winrate":0.994971134,"pv":["K17","O16","Q5"\]},{"scoreLead":14.7225797,"move":"Q14","visits":14,"winrate":0.995605742,"pv":["Q14","P16","Q16","Q15","Q17"\]},{"scoreLead":15.6626744,"move":"B1","visits":12,"winrate":0.996692021,"pv":["B1","D14","Q5"\]},{"scoreLead":14.6430725,"move":"O14","visits":12,"winrate":0.995157075,"pv":["O14","D14","Q15","R15"\]},{"scoreLead":14.6691054,"move":"J17","visits":9,"winrate":0.995119751,"pv":["J17","O16","R17","S17"\]},{"scoreLead":15.030044,"move":"P13","visits":10,"winrate":0.995217553,"pv":["P13","D14","Q5"\]},{"scoreLead":14.8022757,"move":"M15","visits":8,"winrate":0.995456392,"pv":["M15","O16","O17"\]},{"scoreLead":14.8526032,"move":"O15","visits":8,"winrate":0.994977174,"pv":["O15","Q15","Q5"\]},{"scoreLead":14.9299906,"move":"J16","visits":6,"winrate":0.994533338,"pv":["J16","O16","Q5"\]},{"scoreLead":14.7098086,"move":"Q16","visits":6,"winrate":0.995322582,"pv":["Q16","R15","Q5"\]},{"scoreLead":14.6465436,"move":"H16","visits":5,"winrate":0.995303821,"pv":["H16","O16","R17"\]},{"scoreLead":14.8674966,"move":"N17","visits":4,"winrate":0.99586354,"pv":["N17","M16","Q15"\]},{"scoreLead":14.4898777,"move":"B17","visits":3,"winrate":0.995595198,"pv":["B17","E14"\]},{"scoreLead":14.8311385,"move":"K16","visits":2,"winrate":0.995125043,"pv":["K16","M15"\]},{"scoreLead":15.007619,"move":"H17","visits":2,"winrate":0.995209635,"pv":["H17","O16"\]},{"scoreLead":15.4413414,"move":"N14","visits":1,"winrate":0.993639045,"pv":["N14"\]},{"scoreLead":15.1508827,"move":"O13","visits":1,"winrate":0.993365895,"pv":["O13"\]},{"scoreLead":14.9384604,"move":"J15","visits":1,"winrate":0.993128562,"pv":["J15"\]},{"scoreLead":16.3417813,"move":"H4","visits":5,"winrate":0.995730076,"pv":["H4","J4","E14"\]},{"scoreLead":15.4163941,"move":"D14","visits":2,"winrate":0.995882724,"pv":["D14","E14"\]},{"scoreLead":14.8735734,"move":"O16","visits":2,"winrate":0.995861643,"pv":["O16","D14"\]}\],"id":"8cac867c-5a65-46fa-a261-64c0666eb8ce","rootInfo":{"scoreLead":14.1289732,"winrate":0.99516442,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.13
+Move     Black win%  Score lead  Visits  Variation
+Q5           99.5%      13.78      47  Q5 S6 E14 O16 R17 S17
+P15          99.5%      13.84      54  P15 Q14 P14 P13 O13 Q13
+E14          99.5%      14.30      51  E14 O16 Q5 S6 R17 S17
+Q15          99.5%      14.10      49  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 Q17 N16
+C1           99.6%      14.91      30  C1 D14 Q5 S6 Q15
+P14          99.5%      14.35      31  P14 D14 R14 B1 K17 M15
+N16          99.5%      14.14      28  N16 M16 Q15 R15 Q5
+M16          99.6%      14.37      26  M16 L16 Q15 R15 Q14
+N15          99.6%      14.61      20  N15 O16 Q15 Q16 P16 P15
+J4           99.4%      14.16      19  J4 H4 Q5 S6
+]MFKR[po][oe][ef][pe][cs][of][md][ld][me][ip];W[po]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.78
+Move     Black win%  Score lead  Visits  Variation
+S6           99.5%      13.78     380  S6 P15 Q14 E14 B1 P14 P13
+O16          98.9%      10.15      25  O16 S6 T6 S7 S8 P6 T7 P16 P15 R17
+Q15          98.6%       9.46      22  Q15 S6 T6 S7 S8 P6 T7 E14 B1 O16
+Q17          98.7%       9.74      21  Q17 S6 T6 S7 S8 P6 T7 Q15 Q16 P16
+M15          98.6%       9.62      21  M15 S6 T6 S7 S8 P6 T7 E14 C16 B15
+Q14          98.4%       8.85      12  Q14 S6 T6 S7 S8 P6 T7 E14 C16
+P16          98.3%       9.25      12  P16 S6 T6 S7 S8 P6
+D14          98.5%       9.65       9  D14 S6 T6 S7 S8 P6 T7
+B1           97.9%       8.84       8  B1 S6 T6 S7 S8 P6 T7 Q15
+D7           96.7%      10.09       4  D7 S6 D8 D9
+]CR[rn][nd][pe][pc][le][pf][od][df][bs][dm]MFKA[1][{"turnNumber":66,"moveInfos":[{"scoreLead":13.7765143,"move":"S6","visits":380,"winrate":0.995000024,"pv":["S6","P15","Q14","E14","B1","P14","P13"\]},{"scoreLead":10.1540101,"move":"O16","visits":25,"winrate":0.988588324,"pv":["O16","S6","T6","S7","S8","P6","T7","P16","P15","R17"\]},{"scoreLead":9.46459693,"move":"Q15","visits":22,"winrate":0.98611193,"pv":["Q15","S6","T6","S7","S8","P6","T7","E14","B1","O16"\]},{"scoreLead":9.74448334,"move":"Q17","visits":21,"winrate":0.987167784,"pv":["Q17","S6","T6","S7","S8","P6","T7","Q15","Q16","P16"\]},{"scoreLead":9.61869604,"move":"M15","visits":21,"winrate":0.9862854,"pv":["M15","S6","T6","S7","S8","P6","T7","E14","C16","B15"\]},{"scoreLead":8.85315031,"move":"Q14","visits":12,"winrate":0.984039166,"pv":["Q14","S6","T6","S7","S8","P6","T7","E14","C16"\]},{"scoreLead":9.25029379,"move":"P16","visits":12,"winrate":0.983437488,"pv":["P16","S6","T6","S7","S8","P6"\]},{"scoreLead":9.6473336,"move":"D14","visits":9,"winrate":0.985067705,"pv":["D14","S6","T6","S7","S8","P6","T7"\]},{"scoreLead":8.84266532,"move":"B1","visits":8,"winrate":0.979123838,"pv":["B1","S6","T6","S7","S8","P6","T7","Q15"\]},{"scoreLead":10.0928574,"move":"D7","visits":4,"winrate":0.967049153,"pv":["D7","S6","D8","D9"\]}\],"id":"c9e6ef66-054f-4141-8f51-55ed23d937fc","rootInfo":{"scoreLead":13.7755031,"winrate":0.994992571,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.78
+Move     Black win%  Score lead  Visits  Variation
+S6           99.5%      13.78     380  S6 P15 Q14 E14 B1 P14 P13
+O16          98.9%      10.15      25  O16 S6 T6 S7 S8 P6 T7 P16 P15 R17
+Q15          98.6%       9.46      22  Q15 S6 T6 S7 S8 P6 T7 E14 B1 O16
+Q17          98.7%       9.74      21  Q17 S6 T6 S7 S8 P6 T7 Q15 Q16 P16
+M15          98.6%       9.62      21  M15 S6 T6 S7 S8 P6 T7 E14 C16 B15
+Q14          98.4%       8.85      12  Q14 S6 T6 S7 S8 P6 T7 E14 C16
+P16          98.3%       9.25      12  P16 S6 T6 S7 S8 P6
+D14          98.5%       9.65       9  D14 S6 T6 S7 S8 P6 T7
+B1           97.9%       8.84       8  B1 S6 T6 S7 S8 P6 T7 Q15
+D7           96.7%      10.09       4  D7 S6 D8 D9
+]MFKR[rn][nd][pe][pc][le][pf][od][df][bs][dm];B[rn]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.77
+Move     Black win%  Score lead  Visits  Variation
+P15          99.5%      13.57      56  P15 Q14 P14 P13 O13 Q13
+E14          99.5%      13.75      55  E14 O16 R17 S17 P16 P15
+Q15          99.4%      13.47      56  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 Q17 P18 O16
+C1           99.6%      14.49      25  C1 D14 Q15 Q16 P16
+P14          99.6%      13.94      27  P14 D14 R14 B1 K17 M15
+N15          99.6%      14.28      21  N15 Q15 O16 K16
+M16          99.6%      13.85      27  M16 L16 Q15 Q16 P16
+N16          99.6%      13.88      23  N16 M16 Q15 R15 Q14 R14
+J4           99.5%      13.87      21  J4 H4 J5 H5
+E15          99.6%      14.24      18  E15 F15 E14 C16 B15 O16
+]CR[oe][ef][pe][cs][of][me][ld][md][ip][ee]MFKA[1][{"turnNumber":67,"moveInfos":[{"scoreLead":13.5716266,"move":"P15","visits":56,"winrate":0.995273763,"pv":["P15","Q14","P14","P13","O13","Q13"\]},{"scoreLead":13.7517912,"move":"E14","visits":55,"winrate":0.995032049,"pv":["E14","O16","R17","S17","P16","P15"\]},{"scoreLead":13.4720509,"move":"Q15","visits":56,"winrate":0.994395184,"pv":["Q15","Q16","P16","P15","Q14","P14","S15","S16","Q13","Q17","P18","O16"\]},{"scoreLead":14.487533,"move":"C1","visits":25,"winrate":0.99628603,"pv":["C1","D14","Q15","Q16","P16"\]},{"scoreLead":13.9429256,"move":"P14","visits":27,"winrate":0.995511856,"pv":["P14","D14","R14","B1","K17","M15"\]},{"scoreLead":14.2826883,"move":"N15","visits":21,"winrate":0.995532613,"pv":["N15","Q15","O16","K16"\]},{"scoreLead":13.8468909,"move":"M16","visits":27,"winrate":0.995789121,"pv":["M16","L16","Q15","Q16","P16"\]},{"scoreLead":13.8809401,"move":"N16","visits":23,"winrate":0.995662883,"pv":["N16","M16","Q15","R15","Q14","R14"\]},{"scoreLead":13.8720118,"move":"J4","visits":21,"winrate":0.994625978,"pv":["J4","H4","J5","H5"\]},{"scoreLead":14.2443552,"move":"E15","visits":18,"winrate":0.995694038,"pv":["E15","F15","E14","C16","B15","O16"\]},{"scoreLead":13.9158999,"move":"K17","visits":13,"winrate":0.995258229,"pv":["K17","O16","P16"\]},{"scoreLead":14.3695381,"move":"Q14","visits":15,"winrate":0.995629105,"pv":["Q14","P16","Q16","Q15","Q17","R15"\]},{"scoreLead":15.339085,"move":"B1","visits":11,"winrate":0.996828491,"pv":["B1","D14","Q15","Q16"\]},{"scoreLead":14.2457257,"move":"M4","visits":13,"winrate":0.995167355,"pv":["M4","N4","Q15","Q16"\]},{"scoreLead":14.4104787,"move":"O14","visits":11,"winrate":0.995176264,"pv":["O14","D14","Q15"\]},{"scoreLead":13.9779249,"move":"J17","visits":11,"winrate":0.995196614,"pv":["J17","O16","R17","S17"\]},{"scoreLead":14.205679,"move":"J16","visits":9,"winrate":0.995265586,"pv":["J16","O16","R17","S17"\]},{"scoreLead":14.1169286,"move":"M15","visits":7,"winrate":0.995269333,"pv":["M15","O16","R17"\]},{"scoreLead":14.7300004,"move":"P13","visits":10,"winrate":0.995573611,"pv":["P13","D14","K17"\]},{"scoreLead":14.1065246,"move":"B17","visits":9,"winrate":0.995502267,"pv":["B17","E14","Q15"\]},{"scoreLead":14.3735243,"move":"H16","visits":9,"winrate":0.99428674,"pv":["H16","O16","P16"\]},{"scoreLead":15.5159972,"move":"D7","visits":8,"winrate":0.997203099,"pv":["D7","B1","C7"\]},{"scoreLead":14.9552831,"move":"H4","visits":8,"winrate":0.995026415,"pv":["H4","J4","E14","B1"\]},{"scoreLead":14.3324144,"move":"H17","visits":7,"winrate":0.994816468,"pv":["H17","O16","R17"\]},{"scoreLead":14.4449562,"move":"O15","visits":6,"winrate":0.995825118,"pv":["O15","Q15","E14"\]},{"scoreLead":14.1724579,"move":"N17","visits":6,"winrate":0.99562331,"pv":["N17","M16","Q15"\]},{"scoreLead":14.4613306,"move":"Q16","visits":5,"winrate":0.996181855,"pv":["Q16","R15","Q15","Q14"\]},{"scoreLead":14.2925797,"move":"K16","visits":5,"winrate":0.994925646,"pv":["K16","O16","R17"\]},{"scoreLead":14.5612642,"move":"N14","visits":5,"winrate":0.995908153,"pv":["N14","O16","R17"\]},{"scoreLead":14.8370962,"move":"K15","visits":1,"winrate":0.993168351,"pv":["K15"\]},{"scoreLead":14.453088,"move":"O16","visits":4,"winrate":0.996511009,"pv":["O16","D14"\]},{"scoreLead":14.5040567,"move":"N7","visits":4,"winrate":0.996324635,"pv":["N7","D14"\]},{"scoreLead":14.4757525,"move":"J15","visits":3,"winrate":0.995908613,"pv":["J15","O16"\]},{"scoreLead":15.0430156,"move":"D14","visits":2,"winrate":0.995867196,"pv":["D14","E14"\]},{"scoreLead":14.6520242,"move":"H15","visits":2,"winrate":0.99528427,"pv":["H15","D14"\]},{"scoreLead":14.8682995,"move":"R18","visits":1,"winrate":0.993604285,"pv":["R18"\]}\],"id":"df7f12f5-5e34-44ec-83c8-03f05c521b7e","rootInfo":{"scoreLead":13.7664775,"winrate":0.99512773,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.77
+Move     Black win%  Score lead  Visits  Variation
+P15          99.5%      13.57      56  P15 Q14 P14 P13 O13 Q13
+E14          99.5%      13.75      55  E14 O16 R17 S17 P16 P15
+Q15          99.4%      13.47      56  Q15 Q16 P16 P15 Q14 P14 S15 S16 Q13 Q17 P18 O16
+C1           99.6%      14.49      25  C1 D14 Q15 Q16 P16
+P14          99.6%      13.94      27  P14 D14 R14 B1 K17 M15
+N15          99.6%      14.28      21  N15 Q15 O16 K16
+M16          99.6%      13.85      27  M16 L16 Q15 Q16 P16
+N16          99.6%      13.88      23  N16 M16 Q15 R15 Q14 R14
+J4           99.5%      13.87      21  J4 H4 J5 H5
+E15          99.6%      14.24      18  E15 F15 E14 C16 B15 O16
+]MFKR[oe][ef][pe][cs][of][me][ld][md][ip][ee];W[oe]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.56
+Move     Black win%  Score lead  Visits  Variation
+Q14          99.6%      13.80      90  Q14 E14 P14 N15 J16
+Q17          99.5%      13.53      73  Q17 Q18 R18 E14 B1 Q16 R17 Q14
+B1           99.3%      13.16      61  B1 E14 Q17 Q18 R18 Q16 R17 Q14
+D14          99.6%      13.47      41  D14 R14 B1 K17 C14 B14
+R14          99.5%      13.36      31  R14 E14 B1 H17 C16
+O16          99.5%      13.14      14  O16 P16 R14 E14 R18
+J16          99.5%      12.74      21  J16 R14 B1 E14 Q17
+K16          99.5%      12.69      19  K16 R14 B1 E14 G15
+M15          99.5%      12.58      17  M15 R14 B1 E14 C16
+Q18          99.5%      12.61      20  Q18 E14 B1 H16
+]CR[pf][pc][bs][df][qf][nd][id][jd][le][pb]MFKA[1][{"turnNumber":68,"moveInfos":[{"scoreLead":13.7991028,"move":"Q14","visits":90,"winrate":0.99553407,"pv":["Q14","E14","P14","N15","J16"\]},{"scoreLead":13.5264122,"move":"Q17","visits":73,"winrate":0.995301311,"pv":["Q17","Q18","R18","E14","B1","Q16","R17","Q14"\]},{"scoreLead":13.1554872,"move":"B1","visits":61,"winrate":0.993166181,"pv":["B1","E14","Q17","Q18","R18","Q16","R17","Q14"\]},{"scoreLead":13.4712545,"move":"D14","visits":41,"winrate":0.995611038,"pv":["D14","R14","B1","K17","C14","B14"\]},{"scoreLead":13.3588413,"move":"R14","visits":31,"winrate":0.99529273,"pv":["R14","E14","B1","H17","C16"\]},{"scoreLead":13.1422549,"move":"O16","visits":14,"winrate":0.995171849,"pv":["O16","P16","R14","E14","R18"\]},{"scoreLead":12.7425051,"move":"J16","visits":21,"winrate":0.995341191,"pv":["J16","R14","B1","E14","Q17"\]},{"scoreLead":12.6938616,"move":"K16","visits":19,"winrate":0.995383088,"pv":["K16","R14","B1","E14","G15"\]},{"scoreLead":12.5823539,"move":"M15","visits":17,"winrate":0.995313038,"pv":["M15","R14","B1","E14","C16"\]},{"scoreLead":12.605639,"move":"Q18","visits":20,"winrate":0.994553853,"pv":["Q18","E14","B1","H16"\]},{"scoreLead":13.0610568,"move":"D7","visits":17,"winrate":0.992547826,"pv":["D7","Q14","D8","D9","C9","E7"\]},{"scoreLead":12.7272912,"move":"E14","visits":17,"winrate":0.99530851,"pv":["E14","R14","B1","K17","C13"\]},{"scoreLead":12.3871671,"move":"R13","visits":15,"winrate":0.993881276,"pv":["R13","E14","B1","Q13"\]},{"scoreLead":12.3582905,"move":"Q13","visits":12,"winrate":0.994409839,"pv":["Q13","E14","B1","H17"\]},{"scoreLead":11.8230171,"move":"G4","visits":10,"winrate":0.994366268,"pv":["G4","R14","D14","K17"\]},{"scoreLead":12.0693963,"move":"M14","visits":12,"winrate":0.994853911,"pv":["M14","R14","B1","E14","C16"\]},{"scoreLead":12.2992407,"move":"N14","visits":12,"winrate":0.994653804,"pv":["N14","Q14","B1","E14","Q17"\]},{"scoreLead":11.8962459,"move":"L14","visits":9,"winrate":0.994526713,"pv":["L14","R14","B1","E14"\]},{"scoreLead":12.54987,"move":"E13","visits":8,"winrate":0.994124437,"pv":["E13","R14","B1","J17"\]},{"scoreLead":12.3384158,"move":"K17","visits":8,"winrate":0.994672304,"pv":["K17","R14","D14"\]},{"scoreLead":12.3363502,"move":"L15","visits":7,"winrate":0.994902606,"pv":["L15","R14","B1","E14"\]}\],"id":"ef1d741f-7da7-44f1-a0a8-c0118cd1f585","rootInfo":{"scoreLead":13.5565909,"winrate":0.995147449,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.56
+Move     Black win%  Score lead  Visits  Variation
+Q14          99.6%      13.80      90  Q14 E14 P14 N15 J16
+Q17          99.5%      13.53      73  Q17 Q18 R18 E14 B1 Q16 R17 Q14
+B1           99.3%      13.16      61  B1 E14 Q17 Q18 R18 Q16 R17 Q14
+D14          99.6%      13.47      41  D14 R14 B1 K17 C14 B14
+R14          99.5%      13.36      31  R14 E14 B1 H17 C16
+O16          99.5%      13.14      14  O16 P16 R14 E14 R18
+J16          99.5%      12.74      21  J16 R14 B1 E14 Q17
+K16          99.5%      12.69      19  K16 R14 B1 E14 G15
+M15          99.5%      12.58      17  M15 R14 B1 E14 C16
+Q18          99.5%      12.61      20  Q18 E14 B1 H16
+]MFKR[pf][pc][bs][df][qf][nd][id][jd][le][pb];B[pf]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.83
+Move     Black win%  Score lead  Visits  Variation
+E14          99.5%      13.59      51  E14 P14 N15 L16
+P14          99.6%      13.69      70  P14 P13 O13 Q13 O12 D14 L16
+J17          99.5%      13.89      40  J17 P14 M16 N16 N17
+C1           99.6%      14.57      25  C1 D14 P14 Q13 P13
+K17          99.6%      14.08      30  K17 P14 O14 O15 N16 D14
+J16          99.5%      14.05      27  J16 P14 O14 O15 N16
+L16          99.6%      14.24      23  L16 M16 P14 L15 Q13 R14
+J4           99.5%      13.64      20  J4 H4 P14 Q13
+H17          99.5%      14.01      18  H17 P14 N15 L16
+M4           99.5%      13.95      22  M4 N4 P14 P13 O13
+]CR[ef][of][ic][cs][jc][id][kd][ip][hc][lp]MFKA[1][{"turnNumber":69,"moveInfos":[{"scoreLead":13.5933085,"move":"E14","visits":51,"winrate":0.995442825,"pv":["E14","P14","N15","L16"\]},{"scoreLead":13.68595,"move":"P14","visits":70,"winrate":0.995532157,"pv":["P14","P13","O13","Q13","O12","D14","L16"\]},{"scoreLead":13.8888696,"move":"J17","visits":40,"winrate":0.995488833,"pv":["J17","P14","M16","N16","N17"\]},{"scoreLead":14.5692571,"move":"C1","visits":25,"winrate":0.996451718,"pv":["C1","D14","P14","Q13","P13"\]},{"scoreLead":14.0779651,"move":"K17","visits":30,"winrate":0.995716013,"pv":["K17","P14","O14","O15","N16","D14"\]},{"scoreLead":14.0512066,"move":"J16","visits":27,"winrate":0.995441144,"pv":["J16","P14","O14","O15","N16"\]},{"scoreLead":14.2395128,"move":"L16","visits":23,"winrate":0.995702826,"pv":["L16","M16","P14","L15","Q13","R14"\]},{"scoreLead":13.6411252,"move":"J4","visits":20,"winrate":0.994653115,"pv":["J4","H4","P14","Q13"\]},{"scoreLead":14.0096977,"move":"H17","visits":18,"winrate":0.995093219,"pv":["H17","P14","N15","L16"\]},{"scoreLead":13.9497293,"move":"M4","visits":22,"winrate":0.99472101,"pv":["M4","N4","P14","P13","O13"\]},{"scoreLead":14.2056494,"move":"H16","visits":22,"winrate":0.995295088,"pv":["H16","P14","N15","D14"\]},{"scoreLead":13.9676217,"move":"K16","visits":10,"winrate":0.995596909,"pv":["K16","M15","P14","P13"\]},{"scoreLead":14.5313469,"move":"E15","visits":13,"winrate":0.996205637,"pv":["E15","F15","E14","C16","F16","G16"\]},{"scoreLead":14.2991929,"move":"H15","visits":11,"winrate":0.995230318,"pv":["H15","D14","P14","P13"\]},{"scoreLead":14.5724138,"move":"K15","visits":13,"winrate":0.995677201,"pv":["K15","P14","E14","B1"\]},{"scoreLead":15.1322645,"move":"H4","visits":12,"winrate":0.99576138,"pv":["H4","J4","E14","B1"\]},{"scoreLead":14.435065,"move":"J15","visits":12,"winrate":0.995645351,"pv":["J15","P14","E14","C16"\]},{"scoreLead":14.3148164,"move":"B17","visits":12,"winrate":0.995161737,"pv":["B17","E14","P14","P13"\]},{"scoreLead":14.8744776,"move":"G15","visits":13,"winrate":0.995424537,"pv":["G15","D14","P14","P13"\]},{"scoreLead":15.4018281,"move":"B1","visits":10,"winrate":0.997104899,"pv":["B1","D14","P14","Q13"\]},{"scoreLead":14.7908092,"move":"R18","visits":9,"winrate":0.996258184,"pv":["R18","P14","E14","B1"\]},{"scoreLead":14.5077631,"move":"F17","visits":7,"winrate":0.995472668,"pv":["F17","J17","H16"\]},{"scoreLead":14.962984,"move":"D14","visits":6,"winrate":0.996263194,"pv":["D14","E14","P14","P13"\]},{"scoreLead":14.5587945,"move":"H14","visits":6,"winrate":0.996271756,"pv":["H14","D14","P14"\]},{"scoreLead":15.0774072,"move":"G16","visits":4,"winrate":0.995513247,"pv":["G16","J16","F15"\]},{"scoreLead":14.3763554,"move":"N7","visits":4,"winrate":0.996442744,"pv":["N7","D14"\]},{"scoreLead":14.3606227,"move":"D13","visits":4,"winrate":0.996381892,"pv":["D13","P14"\]},{"scoreLead":14.6766239,"move":"M15","visits":4,"winrate":0.996716151,"pv":["M15","D14"\]},{"scoreLead":14.9419519,"move":"O13","visits":3,"winrate":0.99660291,"pv":["O13","D14"\]},{"scoreLead":14.9632352,"move":"L14","visits":3,"winrate":0.996759861,"pv":["L14","P14"\]},{"scoreLead":14.7632946,"move":"J14","visits":2,"winrate":0.996157999,"pv":["J14","J16"\]},{"scoreLead":14.8424504,"move":"C17","visits":2,"winrate":0.995849392,"pv":["C17","C18"\]},{"scoreLead":15.2594324,"move":"R17","visits":2,"winrate":0.99669485,"pv":["R17","S17"\]},{"scoreLead":14.9313594,"move":"K14","visits":2,"winrate":0.996117936,"pv":["K14","P14"\]},{"scoreLead":14.8717818,"move":"G17","visits":2,"winrate":0.995387064,"pv":["G17","J17"\]}\],"id":"45d741cf-091f-46dc-a287-d6506a3e3bdf","rootInfo":{"scoreLead":13.8293217,"winrate":0.995569347,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.83
+Move     Black win%  Score lead  Visits  Variation
+E14          99.5%      13.59      51  E14 P14 N15 L16
+P14          99.6%      13.69      70  P14 P13 O13 Q13 O12 D14 L16
+J17          99.5%      13.89      40  J17 P14 M16 N16 N17
+C1           99.6%      14.57      25  C1 D14 P14 Q13 P13
+K17          99.6%      14.08      30  K17 P14 O14 O15 N16 D14
+J16          99.5%      14.05      27  J16 P14 O14 O15 N16
+L16          99.6%      14.24      23  L16 M16 P14 L15 Q13 R14
+J4           99.5%      13.64      20  J4 H4 P14 Q13
+H17          99.5%      14.01      18  H17 P14 N15 L16
+M4           99.5%      13.95      22  M4 N4 P14 P13 O13
+]MFKR[ef][of][ic][cs][jc][id][kd][ip][hc][lp];W[ef]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.64
+Move     Black win%  Score lead  Visits  Variation
+P14          99.6%      13.92      54  P14 N15 J16 C1
+C16          99.6%      13.68      40  C16 P14 P13 O13 Q13 O12 N14
+O13          99.5%      13.79      52  O13 R18 B1 N14 J16 P14
+B1           99.5%      13.34      44  B1 P14 P13 O13 Q13 H17 F14
+H16          99.6%      13.79      29  H16 P14 Q13 J16 J15
+Q17          99.5%      13.54      38  Q17 P14 Q13 Q18 R18 H16
+J16          99.6%      13.68      24  J16 C1 G4 R18
+M15          99.5%      13.45      20  M15 P14 P13 O13
+F14          99.5%      12.98      17  F14 F13 F15 G13 E13
+G15          99.4%      13.00      15  G15 P14 P13 O13 Q13
+]CR[of][cd][ng][bs][hd][pc][id][le][ff][ge]MFKA[1][{"turnNumber":70,"moveInfos":[{"scoreLead":13.9153709,"move":"P14","visits":54,"winrate":0.995574762,"pv":["P14","N15","J16","C1"\]},{"scoreLead":13.6827583,"move":"C16","visits":40,"winrate":0.995935857,"pv":["C16","P14","P13","O13","Q13","O12","N14"\]},{"scoreLead":13.7872876,"move":"O13","visits":52,"winrate":0.995251744,"pv":["O13","R18","B1","N14","J16","P14"\]},{"scoreLead":13.3396291,"move":"B1","visits":44,"winrate":0.994670053,"pv":["B1","P14","P13","O13","Q13","H17","F14"\]},{"scoreLead":13.7852077,"move":"H16","visits":29,"winrate":0.996029861,"pv":["H16","P14","Q13","J16","J15"\]},{"scoreLead":13.5413043,"move":"Q17","visits":38,"winrate":0.995132178,"pv":["Q17","P14","Q13","Q18","R18","H16"\]},{"scoreLead":13.6826652,"move":"J16","visits":24,"winrate":0.996227409,"pv":["J16","C1","G4","R18"\]},{"scoreLead":13.445123,"move":"M15","visits":20,"winrate":0.995449284,"pv":["M15","P14","P13","O13"\]},{"scoreLead":12.9789792,"move":"F14","visits":17,"winrate":0.995167306,"pv":["F14","F13","F15","G13","E13"\]},{"scoreLead":13.0024274,"move":"G15","visits":15,"winrate":0.994493559,"pv":["G15","P14","P13","O13","Q13"\]},{"scoreLead":13.1176283,"move":"K16","visits":17,"winrate":0.995439576,"pv":["K16","G15","C16"\]},{"scoreLead":13.0805324,"move":"L15","visits":15,"winrate":0.995411742,"pv":["L15","P14","Q13","P13"\]},{"scoreLead":11.9781694,"move":"G4","visits":14,"winrate":0.993645306,"pv":["G4","P14","P13","O13","Q13"\]},{"scoreLead":12.8563793,"move":"M14","visits":13,"winrate":0.995156416,"pv":["M14","P14","Q13","P13","Q17"\]},{"scoreLead":12.7590871,"move":"L14","visits":10,"winrate":0.995396616,"pv":["L14","B17","Q17"\]},{"scoreLead":12.9080147,"move":"N14","visits":14,"winrate":0.99524744,"pv":["N14","P14","P13","O13","Q13"\]},{"scoreLead":12.6790846,"move":"M13","visits":13,"winrate":0.994162659,"pv":["M13","P14","P13","O13"\]},{"scoreLead":12.8876095,"move":"H15","visits":12,"winrate":0.994929675,"pv":["H15","P14","P13","O13"\]},{"scoreLead":12.4808755,"move":"Q16","visits":11,"winrate":0.993982638,"pv":["Q16","P16","O13","O14"\]},{"scoreLead":12.6050562,"move":"G16","visits":10,"winrate":0.994613833,"pv":["G16","P14","Q13","H16"\]},{"scoreLead":12.5839587,"move":"H14","visits":9,"winrate":0.994532688,"pv":["H14","P14","Q13"\]},{"scoreLead":12.9779005,"move":"O12","visits":9,"winrate":0.994484339,"pv":["O12","H16","F14"\]},{"scoreLead":12.8481359,"move":"J15","visits":5,"winrate":0.994908293,"pv":["J15","B17","B1"\]},{"scoreLead":12.4958879,"move":"B16","visits":8,"winrate":0.994952439,"pv":["B16","P14","P13","O13"\]},{"scoreLead":12.8271419,"move":"D14","visits":5,"winrate":0.994259398,"pv":["D14","D15","E15","E13","B1"\]},{"scoreLead":12.5996493,"move":"L13","visits":4,"winrate":0.99344436,"pv":["L13","P14"\]},{"scoreLead":12.4776758,"move":"L16","visits":3,"winrate":0.994047288,"pv":["L16","P14"\]},{"scoreLead":12.4447536,"move":"J17","visits":3,"winrate":0.994514008,"pv":["J17","H16"\]},{"scoreLead":12.3088729,"move":"G14","visits":2,"winrate":0.994181889,"pv":["G14","P14"\]},{"scoreLead":12.2048498,"move":"J14","visits":2,"winrate":0.993932007,"pv":["J14","P14"\]},{"scoreLead":12.982409,"move":"O16","visits":2,"winrate":0.994766321,"pv":["O16","P16"\]}\],"id":"99aa0cdd-b537-4601-a08b-f8a8fc484477","rootInfo":{"scoreLead":13.6427094,"winrate":0.995419989,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.64
+Move     Black win%  Score lead  Visits  Variation
+P14          99.6%      13.92      54  P14 N15 J16 C1
+C16          99.6%      13.68      40  C16 P14 P13 O13 Q13 O12 N14
+O13          99.5%      13.79      52  O13 R18 B1 N14 J16 P14
+B1           99.5%      13.34      44  B1 P14 P13 O13 Q13 H17 F14
+H16          99.6%      13.79      29  H16 P14 Q13 J16 J15
+Q17          99.5%      13.54      38  Q17 P14 Q13 Q18 R18 H16
+J16          99.6%      13.68      24  J16 C1 G4 R18
+M15          99.5%      13.45      20  M15 P14 P13 O13
+F14          99.5%      12.98      17  F14 F13 F15 G13 E13
+G15          99.4%      13.00      15  G15 P14 P13 O13 Q13
+]MFKR[of][cd][ng][bs][hd][pc][id][le][ff][ge])(;B[mc]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.41
+Move     Black win%  Score lead  Visits  Variation
+R6           99.4%      13.51     101  R6 N7 Q7 O8 Q5 S6 R7
+E14          99.6%      15.08      59  E14 O16 R6 Q7 R5 S6 R7
+N7           99.6%      14.88      43  N7 O16 R6 Q7 R5 S6
+P15          99.6%      14.89      32  P15 Q14 R6 R5 Q7 Q5
+Q15          99.6%      15.84      30  Q15 Q16 P16 P15 O15 P14 N16 M16 M15
+C1           99.7%      16.05      25  C1 D14 R6 Q7 R5
+L17          99.6%      15.45      27  L17 O16 R6 R5 Q7
+P14          99.6%      15.60      26  P14 P15 R6 Q7
+O15          99.6%      15.47      20  O15 Q15 R6 Q7
+Q7           99.7%      16.67      13  Q7 R6 N7 D14 M6
+]CR[qn][ef][mm][oe][pe][cs][kc][of][ne][pm]MFKA[1][{"turnNumber":61,"moveInfos":[{"scoreLead":13.5070829,"move":"R6","visits":101,"winrate":0.994478406,"pv":["R6","N7","Q7","O8","Q5","S6","R7"\]},{"scoreLead":15.0846862,"move":"E14","visits":59,"winrate":0.99575207,"pv":["E14","O16","R6","Q7","R5","S6","R7"\]},{"scoreLead":14.8763812,"move":"N7","visits":43,"winrate":0.995706953,"pv":["N7","O16","R6","Q7","R5","S6"\]},{"scoreLead":14.8862694,"move":"P15","visits":32,"winrate":0.995762412,"pv":["P15","Q14","R6","R5","Q7","Q5"\]},{"scoreLead":15.838605,"move":"Q15","visits":30,"winrate":0.996335711,"pv":["Q15","Q16","P16","P15","O15","P14","N16","M16","M15"\]},{"scoreLead":16.053237,"move":"C1","visits":25,"winrate":0.996807828,"pv":["C1","D14","R6","Q7","R5"\]},{"scoreLead":15.447238,"move":"L17","visits":27,"winrate":0.99605926,"pv":["L17","O16","R6","R5","Q7"\]},{"scoreLead":15.6002372,"move":"P14","visits":26,"winrate":0.996080365,"pv":["P14","P15","R6","Q7"\]},{"scoreLead":15.4693375,"move":"O15","visits":20,"winrate":0.996279856,"pv":["O15","Q15","R6","Q7"\]},{"scoreLead":16.666313,"move":"Q7","visits":13,"winrate":0.997192464,"pv":["Q7","R6","N7","D14","M6"\]},{"scoreLead":16.0917277,"move":"P13","visits":11,"winrate":0.996334953,"pv":["P13","P16","Q16","Q15"\]},{"scoreLead":15.9993315,"move":"K17","visits":11,"winrate":0.996436336,"pv":["K17","O16","R6"\]},{"scoreLead":16.171101,"move":"O16","visits":10,"winrate":0.996027396,"pv":["O16","N16","R6"\]},{"scoreLead":16.9884786,"move":"B1","visits":9,"winrate":0.997520058,"pv":["B1","D14","R6"\]},{"scoreLead":16.4856084,"move":"Q9","visits":8,"winrate":0.996789717,"pv":["Q9","D14","Q15"\]},{"scoreLead":16.5575057,"move":"E15","visits":7,"winrate":0.996367416,"pv":["E15","F15","R6","D15"\]},{"scoreLead":16.1860898,"move":"O14","visits":11,"winrate":0.99607359,"pv":["O14","P16","R6"\]},{"scoreLead":16.0377796,"move":"J16","visits":9,"winrate":0.996423692,"pv":["J16","L17","R6"\]},{"scoreLead":16.2911636,"move":"J17","visits":7,"winrate":0.996297056,"pv":["J17","L17","R6"\]},{"scoreLead":16.2660893,"move":"O13","visits":7,"winrate":0.996736216,"pv":["O13","O16","R17"\]},{"scoreLead":16.1185667,"move":"K16","visits":6,"winrate":0.996890088,"pv":["K16","O16","R17"\]},{"scoreLead":16.5086394,"move":"Q13","visits":6,"winrate":0.996163077,"pv":["Q13","P16","R6"\]},{"scoreLead":16.4106706,"move":"H16","visits":6,"winrate":0.996608407,"pv":["H16","K16","E14"\]},{"scoreLead":16.1358879,"move":"Q16","visits":6,"winrate":0.996446984,"pv":["Q16","R15","R6"\]},{"scoreLead":16.4669916,"move":"N16","visits":4,"winrate":0.996882084,"pv":["N16","M16","N15"\]},{"scoreLead":16.5782906,"move":"P12","visits":4,"winrate":0.997409739,"pv":["P12","P16"\]},{"scoreLead":16.5897403,"move":"H17","visits":3,"winrate":0.996810845,"pv":["H17","K17"\]},{"scoreLead":17.5140212,"move":"H4","visits":2,"winrate":0.997545003,"pv":["H4","J4"\]},{"scoreLead":16.5199652,"move":"L16","visits":2,"winrate":0.996605744,"pv":["L16","O16"\]},{"scoreLead":16.4086865,"move":"B17","visits":2,"winrate":0.996549973,"pv":["B17","D14"\]},{"scoreLead":16.5138813,"move":"N14","visits":2,"winrate":0.996529083,"pv":["N14","O16"\]},{"scoreLead":16.4790758,"move":"O12","visits":2,"winrate":0.996710079,"pv":["O12","O16"\]},{"scoreLead":17.5820961,"move":"D14","visits":1,"winrate":0.995916993,"pv":["D14"\]},{"scoreLead":16.9864216,"move":"D13","visits":1,"winrate":0.995595589,"pv":["D13"\]},{"scoreLead":16.9471874,"move":"N15","visits":1,"winrate":0.995133983,"pv":["N15"\]}\],"id":"1cd6395a-359c-4465-9936-261443b8c8c0","rootInfo":{"scoreLead":14.4130109,"winrate":0.995227615,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +14.41
+Move     Black win%  Score lead  Visits  Variation
+R6           99.4%      13.51     101  R6 N7 Q7 O8 Q5 S6 R7
+E14          99.6%      15.08      59  E14 O16 R6 Q7 R5 S6 R7
+N7           99.6%      14.88      43  N7 O16 R6 Q7 R5 S6
+P15          99.6%      14.89      32  P15 Q14 R6 R5 Q7 Q5
+Q15          99.6%      15.84      30  Q15 Q16 P16 P15 O15 P14 N16 M16 M15
+C1           99.7%      16.05      25  C1 D14 R6 Q7 R5
+L17          99.6%      15.45      27  L17 O16 R6 R5 Q7
+P14          99.6%      15.60      26  P14 P15 R6 Q7
+O15          99.6%      15.47      20  O15 Q15 R6 Q7
+Q7           99.7%      16.67      13  Q7 R6 N7 D14 M6
+]MFKR[qn][ef][mm][oe][pe][cs][kc][of][ne][pm];W[qn]C[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.56
+Move     Black win%  Score lead  Visits  Variation
+N7           99.6%      14.40      84  N7 Q7 O8 Q5 S6 R7 B1 S7
+R5           99.4%      13.56     105  R5 Q7 R7 E14 O16 Q5
+Q7           99.3%      12.30      78  Q7 R5 S6 R7 N7 S7 O8 P15
+R7           99.5%      13.93      56  R7 E14 O16 R17 S17 Q16
+B1           98.6%      11.45      23  B1 S6 R5 Q7 Q5 R7 S8 Q8
+D14          99.0%      12.13      18  D14 S6 R5 Q7 Q5 R7 S8 Q8
+O16          99.0%      12.74      20  O16 S6 R5 Q7 Q5 R7 S8 Q8
+P16          99.0%      12.43      16  P16 S6 R5 Q7 Q5 R7 S8
+Q15          99.1%      12.46      18  Q15 S6 R5 Q7 Q5 R7 S8
+L17          98.8%      12.01      18  L17 S6 R5 Q7 Q5 R7 S8 Q8
+]CR[mm][qo][pm][qm][bs][df][nd][od][pe][kc]MFKA[1][{"turnNumber":62,"moveInfos":[{"scoreLead":14.3963994,"move":"N7","visits":84,"winrate":0.995819497,"pv":["N7","Q7","O8","Q5","S6","R7","B1","S7"\]},{"scoreLead":13.5560259,"move":"R5","visits":105,"winrate":0.993974233,"pv":["R5","Q7","R7","E14","O16","Q5"\]},{"scoreLead":12.2972519,"move":"Q7","visits":78,"winrate":0.992773876,"pv":["Q7","R5","S6","R7","N7","S7","O8","P15"\]},{"scoreLead":13.9305615,"move":"R7","visits":56,"winrate":0.99549846,"pv":["R7","E14","O16","R17","S17","Q16"\]},{"scoreLead":11.4529512,"move":"B1","visits":23,"winrate":0.985797018,"pv":["B1","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":12.130282,"move":"D14","visits":18,"winrate":0.989580391,"pv":["D14","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":12.7414436,"move":"O16","visits":20,"winrate":0.990007203,"pv":["O16","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":12.4296608,"move":"P16","visits":16,"winrate":0.990224132,"pv":["P16","S6","R5","Q7","Q5","R7","S8"\]},{"scoreLead":12.4564954,"move":"Q15","visits":18,"winrate":0.990579519,"pv":["Q15","S6","R5","Q7","Q5","R7","S8"\]},{"scoreLead":12.0141341,"move":"L17","visits":18,"winrate":0.988369661,"pv":["L17","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":12.8784782,"move":"Q17","visits":8,"winrate":0.992764603,"pv":["Q17","S6","R5","Q7"\]},{"scoreLead":11.9085884,"move":"N15","visits":16,"winrate":0.988184265,"pv":["N15","S6","R5","Q7","Q5","R7","S8","Q8"\]},{"scoreLead":11.975893,"move":"L16","visits":13,"winrate":0.988202191,"pv":["L16","S6","R5","Q7","Q5","R7","S8"\]},{"scoreLead":11.6112767,"move":"Q14","visits":13,"winrate":0.987376025,"pv":["Q14","S6","R5","Q7","Q5","R7","S8"\]},{"scoreLead":13.0204893,"move":"D7","visits":13,"winrate":0.991827769,"pv":["D7","E7","R5"\]},{"scoreLead":12.4276719,"move":"K16","visits":5,"winrate":0.99101408,"pv":["K16","S6","R5","Q7"\]},{"scoreLead":12.5952145,"move":"S6","visits":5,"winrate":0.993636722,"pv":["S6","E14","B1"\]},{"scoreLead":12.3027132,"move":"K17","visits":3,"winrate":0.992336084,"pv":["K17","S6"\]},{"scoreLead":11.7654002,"move":"G4","visits":2,"winrate":0.992349558,"pv":["G4","S6"\]}\],"id":"92aff322-fd28-49d4-b4cc-d52e22b776d7","rootInfo":{"scoreLead":13.5606524,"winrate":0.994254897,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.4%    Black score lead: +13.56
+Move     Black win%  Score lead  Visits  Variation
+N7           99.6%      14.40      84  N7 Q7 O8 Q5 S6 R7 B1 S7
+R5           99.4%      13.56     105  R5 Q7 R7 E14 O16 Q5
+Q7           99.3%      12.30      78  Q7 R5 S6 R7 N7 S7 O8 P15
+R7           99.5%      13.93      56  R7 E14 O16 R17 S17 Q16
+B1           98.6%      11.45      23  B1 S6 R5 Q7 Q5 R7 S8 Q8
+D14          99.0%      12.13      18  D14 S6 R5 Q7 Q5 R7 S8 Q8
+O16          99.0%      12.74      20  O16 S6 R5 Q7 Q5 R7 S8 Q8
+P16          99.0%      12.43      16  P16 S6 R5 Q7 Q5 R7 S8
+Q15          99.1%      12.46      18  Q15 S6 R5 Q7 Q5 R7 S8
+L17          98.8%      12.01      18  L17 S6 R5 Q7 Q5 R7 S8 Q8
+]MFKR[mm][qo][pm][qm][bs][df][nd][od][pe][kc];B[mm]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +14.28
+Move     Black win%  Score lead  Visits  Variation
+Q7           99.6%      13.72     104  Q7 S6 R7 O8 Q5 B1 S7 D14
+O8           99.5%      13.64      57  O8 R5 Q7 R7 E14 O16
+R7           99.6%      15.32      47  R7 O8 Q8 Q7 P8 R5
+Q15          99.6%      14.22      48  Q15 Q16 P16 P15 N16 O15 R15 S15 S14 O16
+P15          99.6%      14.32      39  P15 Q14 Q7 O8 Q5 S6 R7
+E14          99.6%      15.78      27  E14 O8 O3 N4 P15
+C1           99.7%      15.86      28  C1 O8 O3 N4 Q15
+S6           99.7%      18.36      21  S6 R5 Q7 Q5 O3 N4 R7 P7
+O3           99.6%      15.24      25  O3 N4 Q7 O8 Q5 S6
+L17          99.6%      15.15      18  L17 O8 O3 N4
+]CR[pm][nl][qm][pe][oe][ef][cs][rn][nq][kc]MFKA[1][{"turnNumber":63,"moveInfos":[{"scoreLead":13.721728,"move":"Q7","visits":104,"winrate":0.995503475,"pv":["Q7","S6","R7","O8","Q5","B1","S7","D14"\]},{"scoreLead":13.6389375,"move":"O8","visits":57,"winrate":0.994568562,"pv":["O8","R5","Q7","R7","E14","O16"\]},{"scoreLead":15.3160906,"move":"R7","visits":47,"winrate":0.996144831,"pv":["R7","O8","Q8","Q7","P8","R5"\]},{"scoreLead":14.2235696,"move":"Q15","visits":48,"winrate":0.995519745,"pv":["Q15","Q16","P16","P15","N16","O15","R15","S15","S14","O16"\]},{"scoreLead":14.3162198,"move":"P15","visits":39,"winrate":0.995894273,"pv":["P15","Q14","Q7","O8","Q5","S6","R7"\]},{"scoreLead":15.7811181,"move":"E14","visits":27,"winrate":0.996443939,"pv":["E14","O8","O3","N4","P15"\]},{"scoreLead":15.8638068,"move":"C1","visits":28,"winrate":0.996941237,"pv":["C1","O8","O3","N4","Q15"\]},{"scoreLead":18.3634409,"move":"S6","visits":21,"winrate":0.997209872,"pv":["S6","R5","Q7","Q5","O3","N4","R7","P7"\]},{"scoreLead":15.2356875,"move":"O3","visits":25,"winrate":0.996123576,"pv":["O3","N4","Q7","O8","Q5","S6"\]},{"scoreLead":15.1507549,"move":"L17","visits":18,"winrate":0.995844936,"pv":["L17","O8","O3","N4"\]},{"scoreLead":15.1302334,"move":"K17","visits":12,"winrate":0.995544155,"pv":["K17","O8","O3","N4","P15"\]},{"scoreLead":14.9057665,"move":"O15","visits":11,"winrate":0.996218326,"pv":["O15","O8","O3","N4"\]},{"scoreLead":15.2070474,"move":"P14","visits":10,"winrate":0.995714424,"pv":["P14","O8","O3","N4"\]},{"scoreLead":16.5120052,"move":"R5","visits":7,"winrate":0.997384686,"pv":["R5","O8","P15"\]},{"scoreLead":14.7756616,"move":"Q16","visits":7,"winrate":0.995477394,"pv":["Q16","R15","Q7","O8"\]},{"scoreLead":16.1141978,"move":"O9","visits":10,"winrate":0.996689611,"pv":["O9","O8","O3","N4"\]},{"scoreLead":15.409154,"move":"K16","visits":8,"winrate":0.995243243,"pv":["K16","O8","O3"\]},{"scoreLead":18.3902409,"move":"M4","visits":7,"winrate":0.996514551,"pv":["M4","O8","N4","O3","P7"\]},{"scoreLead":16.151232,"move":"B1","visits":6,"winrate":0.997401211,"pv":["B1","O8","O3"\]},{"scoreLead":15.2458065,"move":"J16","visits":5,"winrate":0.995987733,"pv":["J16","O8","O3"\]},{"scoreLead":16.0205211,"move":"P13","visits":4,"winrate":0.996119855,"pv":["P13","O8","O3"\]},{"scoreLead":15.4906684,"move":"E15","visits":4,"winrate":0.994755564,"pv":["E15","F15","Q7"\]},{"scoreLead":15.1834814,"move":"J17","visits":3,"winrate":0.995904027,"pv":["J17","O8"\]},{"scoreLead":15.2750807,"move":"L16","visits":3,"winrate":0.996203612,"pv":["L16","O8"\]},{"scoreLead":16.0341398,"move":"H16","visits":2,"winrate":0.995772436,"pv":["H16","O8"\]},{"scoreLead":15.7234201,"move":"Q13","visits":1,"winrate":0.992903774,"pv":["Q13"\]}\],"id":"5631d146-925f-4c55-aab6-593bb3aa16b5","rootInfo":{"scoreLead":14.2800694,"winrate":0.995647908,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +14.28
+Move     Black win%  Score lead  Visits  Variation
+Q7           99.6%      13.72     104  Q7 S6 R7 O8 Q5 B1 S7 D14
+O8           99.5%      13.64      57  O8 R5 Q7 R7 E14 O16
+R7           99.6%      15.32      47  R7 O8 Q8 Q7 P8 R5
+Q15          99.6%      14.22      48  Q15 Q16 P16 P15 N16 O15 R15 S15 S14 O16
+P15          99.6%      14.32      39  P15 Q14 Q7 O8 Q5 S6 R7
+E14          99.6%      15.78      27  E14 O8 O3 N4 P15
+C1           99.7%      15.86      28  C1 O8 O3 N4 Q15
+S6           99.7%      18.36      21  S6 R5 Q7 Q5 O3 N4 R7 P7
+O3           99.6%      15.24      25  O3 N4 Q7 O8 Q5 S6
+L17          99.6%      15.15      18  L17 O8 O3 N4
+]MFKR[pm][nl][qm][pe][oe][ef][cs][rn][nq][kc];W[pm]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.55
+Move     Black win%  Score lead  Visits  Variation
+S6           99.6%      13.66     131  S6 R7 O8 Q5 B1 S7 D14 Q15
+O8           99.5%      13.56     179  O8 Q5 S6 R7 S7 E14 B1 P15 A2
+R7           99.4%      13.37      89  R7 P15 Q14 S6 P7 Q5 Q8
+Q8           99.2%      12.24      30  Q8 S6 P7 Q5 R7 P6 O8 Q7 D7 P8 D8
+P7           99.3%      11.59      20  P7 Q5 S6 E14 C16
+B1           97.4%       8.98       6  B1 S6 O8 Q5
+R5           98.8%      10.97      15  R5 R7 Q5 O8 Q8
+D7           96.6%      10.85       9  D7 S6 D8 D9 C9 E7 B9
+D14          97.9%       8.50       8  D14 S6 O8 Q5 O16
+O16          98.0%       8.87       7  O16 S6 O8 Q5 B1
+]CR[rn][nl][qm][pl][om][bs][qo][dm][df][nd]MFKA[1][{"turnNumber":64,"moveInfos":[{"scoreLead":13.6641278,"move":"S6","visits":131,"winrate":0.995593833,"pv":["S6","R7","O8","Q5","B1","S7","D14","Q15"\]},{"scoreLead":13.5588902,"move":"O8","visits":179,"winrate":0.995404603,"pv":["O8","Q5","S6","R7","S7","E14","B1","P15","A2"\]},{"scoreLead":13.3716025,"move":"R7","visits":89,"winrate":0.994003328,"pv":["R7","P15","Q14","S6","P7","Q5","Q8"\]},{"scoreLead":12.2371876,"move":"Q8","visits":30,"winrate":0.992428623,"pv":["Q8","S6","P7","Q5","R7","P6","O8","Q7","D7","P8","D8"\]},{"scoreLead":11.5943099,"move":"P7","visits":20,"winrate":0.992623971,"pv":["P7","Q5","S6","E14","C16"\]},{"scoreLead":8.97690009,"move":"B1","visits":6,"winrate":0.974358105,"pv":["B1","S6","O8","Q5"\]},{"scoreLead":10.9658598,"move":"R5","visits":15,"winrate":0.98795366,"pv":["R5","R7","Q5","O8","Q8"\]},{"scoreLead":10.8456709,"move":"D7","visits":9,"winrate":0.965784139,"pv":["D7","S6","D8","D9","C9","E7","B9"\]},{"scoreLead":8.50030016,"move":"D14","visits":8,"winrate":0.978652346,"pv":["D14","S6","O8","Q5","O16"\]},{"scoreLead":8.86635769,"move":"O16","visits":7,"winrate":0.979787624,"pv":["O16","S6","O8","Q5","B1"\]},{"scoreLead":8.96251325,"move":"P16","visits":6,"winrate":0.981611344,"pv":["P16","S6","O8","Q5","B1"\]},{"scoreLead":8.94172243,"move":"Q15","visits":5,"winrate":0.981575865,"pv":["Q15","S6","O8","Q5"\]},{"scoreLead":8.78394591,"move":"L17","visits":5,"winrate":0.979821888,"pv":["L17","S6","O8","Q5"\]},{"scoreLead":9.35261004,"move":"L16","visits":2,"winrate":0.983597311,"pv":["L16","S6"\]},{"scoreLead":9.00067234,"move":"N15","visits":1,"winrate":0.985085494,"pv":["N15"\]},{"scoreLead":9.98980522,"move":"S7","visits":1,"winrate":0.991156068,"pv":["S7"\]}\],"id":"6ea75e16-0b13-42f8-af91-bfb2faea014a","rootInfo":{"scoreLead":13.5472435,"winrate":0.995205262,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.55
+Move     Black win%  Score lead  Visits  Variation
+S6           99.6%      13.66     131  S6 R7 O8 Q5 B1 S7 D14 Q15
+O8           99.5%      13.56     179  O8 Q5 S6 R7 S7 E14 B1 P15 A2
+R7           99.4%      13.37      89  R7 P15 Q14 S6 P7 Q5 Q8
+Q8           99.2%      12.24      30  Q8 S6 P7 Q5 R7 P6 O8 Q7 D7 P8 D8
+P7           99.3%      11.59      20  P7 Q5 S6 E14 C16
+B1           97.4%       8.98       6  B1 S6 O8 Q5
+R5           98.8%      10.97      15  R5 R7 Q5 O8 Q8
+D7           96.6%      10.85       9  D7 S6 D8 D9 C9 E7 B9
+D14          97.9%       8.50       8  D14 S6 O8 Q5 O16
+O16          98.0%       8.87       7  O16 S6 O8 Q5 B1
+]MFKR[rn][nl][qm][pl][om][bs][qo][dm][df][nd];B[nl]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.57
+Move     Black win%  Score lead  Visits  Variation
+Q5           99.5%      13.16     221  Q5 S6 R7 D14 S7 B1 L17 O16
+P7           99.7%      15.55      68  P7 R7 S6 T6 S7 S8 Q5 T7 P6
+O3           99.5%      14.28      77  O3 N4 Q5 S6 E14 B1 P15
+Q15          99.6%      14.99      33  Q15 Q16 P16 P15 Q5 S6 O15 P14
+Q16          99.7%      15.46      19  Q16 R17 Q5 S6 Q14 S14
+S6           99.7%      18.95      12  S6 P7 R5 O16 R17
+R7           99.8%      18.41      10  R7 P7 Q8 R10 R9
+P15          99.7%      17.19      15  P15 P7 R14 O3 R5
+E15          99.7%      17.10      14  E15 P7 F15 O3 R5
+G3           99.6%      17.23      10  G3 P7 G2 B1 D7
+]CR[po][om][nq][pe][pd][rn][qm][oe][ee][gq]MFKA[1][{"turnNumber":65,"moveInfos":[{"scoreLead":13.1634044,"move":"Q5","visits":221,"winrate":0.995086673,"pv":["Q5","S6","R7","D14","S7","B1","L17","O16"\]},{"scoreLead":15.5450963,"move":"P7","visits":68,"winrate":0.996639415,"pv":["P7","R7","S6","T6","S7","S8","Q5","T7","P6"\]},{"scoreLead":14.2829344,"move":"O3","visits":77,"winrate":0.99548541,"pv":["O3","N4","Q5","S6","E14","B1","P15"\]},{"scoreLead":14.98969,"move":"Q15","visits":33,"winrate":0.996247903,"pv":["Q15","Q16","P16","P15","Q5","S6","O15","P14"\]},{"scoreLead":15.4564182,"move":"Q16","visits":19,"winrate":0.996505888,"pv":["Q16","R17","Q5","S6","Q14","S14"\]},{"scoreLead":18.9548554,"move":"S6","visits":12,"winrate":0.996732839,"pv":["S6","P7","R5","O16","R17"\]},{"scoreLead":18.409076,"move":"R7","visits":10,"winrate":0.998043225,"pv":["R7","P7","Q8","R10","R9"\]},{"scoreLead":17.1934742,"move":"P15","visits":15,"winrate":0.996663214,"pv":["P15","P7","R14","O3","R5"\]},{"scoreLead":17.1038005,"move":"E15","visits":14,"winrate":0.996912626,"pv":["E15","P7","F15","O3","R5"\]},{"scoreLead":17.2339223,"move":"G3","visits":10,"winrate":0.996356835,"pv":["G3","P7","G2","B1","D7"\]},{"scoreLead":17.2138614,"move":"Q8","visits":9,"winrate":0.997246027,"pv":["Q8","P7","R9","S8"\]},{"scoreLead":17.088248,"move":"R17","visits":7,"winrate":0.997431524,"pv":["R17","P7","Q16","O3"\]},{"scoreLead":18.9367006,"move":"C1","visits":5,"winrate":0.998221254,"pv":["C1","P7","R5"\]},{"scoreLead":18.5167725,"move":"Q14","visits":5,"winrate":0.997421335,"pv":["Q14","P7","Q16","O3"\]},{"scoreLead":18.4306525,"move":"R14","visits":4,"winrate":0.997461181,"pv":["R14","P7","Q16"\]},{"scoreLead":18.0008478,"move":"F15","visits":3,"winrate":0.997272254,"pv":["F15","P7","E15","O3","R5"\]},{"scoreLead":17.1061915,"move":"R15","visits":2,"winrate":0.996807475,"pv":["R15","Q16"\]}\],"id":"43231c1e-34e6-4244-8810-35183d0e177b","rootInfo":{"scoreLead":13.5721391,"winrate":0.995324814,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.57
+Move     Black win%  Score lead  Visits  Variation
+Q5           99.5%      13.16     221  Q5 S6 R7 D14 S7 B1 L17 O16
+P7           99.7%      15.55      68  P7 R7 S6 T6 S7 S8 Q5 T7 P6
+O3           99.5%      14.28      77  O3 N4 Q5 S6 E14 B1 P15
+Q15          99.6%      14.99      33  Q15 Q16 P16 P15 Q5 S6 O15 P14
+Q16          99.7%      15.46      19  Q16 R17 Q5 S6 Q14 S14
+S6           99.7%      18.95      12  S6 P7 R5 O16 R17
+R7           99.8%      18.41      10  R7 P7 Q8 R10 R9
+P15          99.7%      17.19      15  P15 P7 R14 O3 R5
+E15          99.7%      17.10      14  E15 P7 F15 O3 R5
+G3           99.6%      17.23      10  G3 P7 G2 B1 D7
+]MFKR[po][om][nq][pe][pd][rn][qm][oe][ee][gq];W[po]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.15
+Move     Black win%  Score lead  Visits  Variation
+S6           99.5%      13.15     407  S6 R7 D14 S7 B1 L17 O16 R17
+P7           98.7%       9.24      12  P7 P6 S6 R9 Q9
+S7           98.5%       9.22      12  S7 R10 Q8 Q15
+D14          98.0%       8.25      11  D14 S6 B1 Q15 R15
+P16          98.1%       8.40      10  P16 S6 O17 C1
+Q15          97.8%       8.02       9  Q15 S6 B1 P15
+D7           95.0%       9.90       8  D7 S6 D8 D9 C9 E7 B9
+O16          98.2%       8.70       7  O16 S6 B1 E14
+L17          97.8%       7.91       6  L17 S6 B1 E14
+L16          97.8%       7.92       6  L16 S6 B1 E14
+]CR[rn][om][rm][df][od][pe][dm][nd][kc][kd]MFKA[1][{"turnNumber":66,"moveInfos":[{"scoreLead":13.1475751,"move":"S6","visits":407,"winrate":0.995086401,"pv":["S6","R7","D14","S7","B1","L17","O16","R17"\]},{"scoreLead":9.23595591,"move":"P7","visits":12,"winrate":0.987048892,"pv":["P7","P6","S6","R9","Q9"\]},{"scoreLead":9.21971049,"move":"S7","visits":12,"winrate":0.984903595,"pv":["S7","R10","Q8","Q15"\]},{"scoreLead":8.2480997,"move":"D14","visits":11,"winrate":0.979620596,"pv":["D14","S6","B1","Q15","R15"\]},{"scoreLead":8.39780609,"move":"P16","visits":10,"winrate":0.981082491,"pv":["P16","S6","O17","C1"\]},{"scoreLead":8.02173677,"move":"Q15","visits":9,"winrate":0.977679177,"pv":["Q15","S6","B1","P15"\]},{"scoreLead":9.89642173,"move":"D7","visits":8,"winrate":0.950384546,"pv":["D7","S6","D8","D9","C9","E7","B9"\]},{"scoreLead":8.70268911,"move":"O16","visits":7,"winrate":0.982172379,"pv":["O16","S6","B1","E14"\]},{"scoreLead":7.91421107,"move":"L17","visits":6,"winrate":0.977567558,"pv":["L17","S6","B1","E14"\]},{"scoreLead":7.91614189,"move":"L16","visits":6,"winrate":0.977742232,"pv":["L16","S6","B1","E14"\]},{"scoreLead":7.93415976,"move":"N15","visits":5,"winrate":0.975618239,"pv":["N15","S6","B1","E14"\]},{"scoreLead":7.92513625,"move":"Q14","visits":5,"winrate":0.977226137,"pv":["Q14","S6","B1","E14"\]},{"scoreLead":8.22720038,"move":"B1","visits":3,"winrate":0.966218361,"pv":["B1","S6","A2"\]},{"scoreLead":7.75805796,"move":"Q17","visits":3,"winrate":0.976091897,"pv":["Q17","S6","B1"\]},{"scoreLead":7.64827995,"move":"Q16","visits":3,"winrate":0.972098628,"pv":["Q16","S6","B1"\]},{"scoreLead":7.68824664,"move":"K16","visits":3,"winrate":0.973574011,"pv":["K16","S6","B1"\]},{"scoreLead":7.14463745,"move":"G4","visits":2,"winrate":0.968494919,"pv":["G4","S6"\]},{"scoreLead":7.97087162,"move":"K17","visits":2,"winrate":0.977131327,"pv":["K17","S6"\]}\],"id":"4a6c540f-4b2b-422e-b580-0cde153e6ae3","rootInfo":{"scoreLead":13.1494637,"winrate":0.995081049,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.15
+Move     Black win%  Score lead  Visits  Variation
+S6           99.5%      13.15     407  S6 R7 D14 S7 B1 L17 O16 R17
+P7           98.7%       9.24      12  P7 P6 S6 R9 Q9
+S7           98.5%       9.22      12  S7 R10 Q8 Q15
+D14          98.0%       8.25      11  D14 S6 B1 Q15 R15
+P16          98.1%       8.40      10  P16 S6 O17 C1
+Q15          97.8%       8.02       9  Q15 S6 B1 P15
+D7           95.0%       9.90       8  D7 S6 D8 D9 C9 E7 B9
+O16          98.2%       8.70       7  O16 S6 B1 E14
+L17          97.8%       7.91       6  L17 S6 B1 E14
+L16          97.8%       7.92       6  L16 S6 B1 E14
+]MFKR[rn][om][rm][df][od][pe][dm][nd][kc][kd];B[rn]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.30
+Move     Black win%  Score lead  Visits  Variation
+R7           99.4%      12.85     102  R7 D14 S7 B1 Q15
+E14          99.5%      13.47      70  E14 O16 R7 S7 C1
+C1           99.6%      13.81      62  C1 O16 R7 S7 E14
+P15          99.5%      13.17      60  P15 Q14 R7 B1 S7
+Q15          99.6%      13.66      39  Q15 Q16 P16 P15 O15 P14 N16 M16 M15 L16
+L17          99.5%      13.83      26  L17 O16 R17 S17 Q16
+H4           99.5%      13.65      23  H4 J4 R7 S7
+B1           99.7%      14.68      12  B1 O16 E14 P16
+D7           99.7%      14.95      10  D7 O16 R7 S7
+P14          99.5%      14.10      10  P14 B1 E14 C16
+]CR[qm][ef][cs][oe][pe][kc][hp][bs][dm][of]MFKA[1][{"turnNumber":67,"moveInfos":[{"scoreLead":12.8476012,"move":"R7","visits":102,"winrate":0.994419484,"pv":["R7","D14","S7","B1","Q15"\]},{"scoreLead":13.469376,"move":"E14","visits":70,"winrate":0.995105516,"pv":["E14","O16","R7","S7","C1"\]},{"scoreLead":13.8098847,"move":"C1","visits":62,"winrate":0.996404427,"pv":["C1","O16","R7","S7","E14"\]},{"scoreLead":13.1728156,"move":"P15","visits":60,"winrate":0.995222974,"pv":["P15","Q14","R7","B1","S7"\]},{"scoreLead":13.65593,"move":"Q15","visits":39,"winrate":0.995543097,"pv":["Q15","Q16","P16","P15","O15","P14","N16","M16","M15","L16"\]},{"scoreLead":13.8257748,"move":"L17","visits":26,"winrate":0.9953403,"pv":["L17","O16","R17","S17","Q16"\]},{"scoreLead":13.6532747,"move":"H4","visits":23,"winrate":0.995233379,"pv":["H4","J4","R7","S7"\]},{"scoreLead":14.6774707,"move":"B1","visits":12,"winrate":0.997040641,"pv":["B1","O16","E14","P16"\]},{"scoreLead":14.9539079,"move":"D7","visits":10,"winrate":0.997255983,"pv":["D7","O16","R7","S7"\]},{"scoreLead":14.1013921,"move":"P14","visits":10,"winrate":0.995358341,"pv":["P14","B1","E14","C16"\]},{"scoreLead":14.1778117,"move":"J16","visits":11,"winrate":0.995084089,"pv":["J16","L17","R7"\]},{"scoreLead":14.1720085,"move":"K16","visits":10,"winrate":0.995700846,"pv":["K16","O16","R17","S17"\]},{"scoreLead":14.0771069,"move":"O15","visits":8,"winrate":0.996288977,"pv":["O15","D14","Q15"\]},{"scoreLead":14.0683786,"move":"K17","visits":8,"winrate":0.995818016,"pv":["K17","O16","R7"\]},{"scoreLead":14.5202063,"move":"D14","visits":8,"winrate":0.995283517,"pv":["D14","E14","R7"\]},{"scoreLead":14.8639156,"move":"E15","visits":7,"winrate":0.99583445,"pv":["E15","F15","E14","C16"\]},{"scoreLead":14.0395565,"move":"J17","visits":6,"winrate":0.995503937,"pv":["J17","O16","R17"\]},{"scoreLead":14.072257,"move":"B17","visits":6,"winrate":0.995902143,"pv":["B17","B1","E14","H16"\]},{"scoreLead":14.3571675,"move":"D13","visits":6,"winrate":0.996153441,"pv":["D13","O16","R17"\]},{"scoreLead":14.5887676,"move":"Q16","visits":6,"winrate":0.996215643,"pv":["Q16","R17","Q14","S14"\]},{"scoreLead":14.0460635,"move":"H16","visits":5,"winrate":0.996276849,"pv":["H16","K16"\]},{"scoreLead":14.5086263,"move":"L16","visits":4,"winrate":0.996072889,"pv":["L16","O16","R17"\]},{"scoreLead":15.3931243,"move":"M4","visits":4,"winrate":0.996378668,"pv":["M4","B1","E14"\]},{"scoreLead":14.6411968,"move":"H17","visits":4,"winrate":0.995656964,"pv":["H17","K17","E14"\]},{"scoreLead":14.458589,"move":"K15","visits":3,"winrate":0.996221479,"pv":["K15","O16"\]},{"scoreLead":14.9151012,"move":"O16","visits":2,"winrate":0.996198814,"pv":["O16","N16"\]},{"scoreLead":14.9819021,"move":"L15","visits":1,"winrate":0.993822795,"pv":["L15"\]},{"scoreLead":14.7537994,"move":"P13","visits":1,"winrate":0.993708438,"pv":["P13"\]}\],"id":"66c477f5-2c62-46b2-a413-401e7221bcc0","rootInfo":{"scoreLead":13.2977986,"winrate":0.995119,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.30
+Move     Black win%  Score lead  Visits  Variation
+R7           99.4%      12.85     102  R7 D14 S7 B1 Q15
+E14          99.5%      13.47      70  E14 O16 R7 S7 C1
+C1           99.6%      13.81      62  C1 O16 R7 S7 E14
+P15          99.5%      13.17      60  P15 Q14 R7 B1 S7
+Q15          99.6%      13.66      39  Q15 Q16 P16 P15 O15 P14 N16 M16 M15 L16
+L17          99.5%      13.83      26  L17 O16 R17 S17 Q16
+H4           99.5%      13.65      23  H4 J4 R7 S7
+B1           99.7%      14.68      12  B1 O16 E14 P16
+D7           99.7%      14.95      10  D7 O16 R7 S7
+P14          99.5%      14.10      10  P14 B1 E14 C16
+]MFKR[qm][ef][cs][oe][pe][kc][hp][bs][dm][of];W[qm]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.85
+Move     Black win%  Score lead  Visits  Variation
+D14          99.5%      12.96      75  D14 S7 B1 Q15 R15 Q14
+S7           99.5%      13.10      82  S7 P15 Q14 E14 C16
+B1           99.3%      12.59      61  B1 S7 D14 Q15 R15 Q14
+O16          99.5%      12.89      67  O16 S7 B1 E14 P16 G14
+L17          99.4%      12.22      43  L17 S7 D14 C17 C14 B14
+P16          99.5%      12.78      14  P16 S7 B1 Q16
+L16          99.5%      12.27      14  L16 S7 B1 E14 C16
+G4           99.4%      11.23      12  G4 S7 O16 R17
+Q15          99.5%      12.24      12  Q15 S7 D14
+Q17          99.5%      12.21      13  Q17 S7 D14
+]CR[df][rm][bs][nd][kc][od][kd][gp][pe][pc]MFKA[1][{"turnNumber":68,"moveInfos":[{"scoreLead":12.9563123,"move":"D14","visits":75,"winrate":0.995157152,"pv":["D14","S7","B1","Q15","R15","Q14"\]},{"scoreLead":13.1036826,"move":"S7","visits":82,"winrate":0.995291878,"pv":["S7","P15","Q14","E14","C16"\]},{"scoreLead":12.5900303,"move":"B1","visits":61,"winrate":0.992736068,"pv":["B1","S7","D14","Q15","R15","Q14"\]},{"scoreLead":12.8920795,"move":"O16","visits":67,"winrate":0.995192465,"pv":["O16","S7","B1","E14","P16","G14"\]},{"scoreLead":12.2163272,"move":"L17","visits":43,"winrate":0.994125194,"pv":["L17","S7","D14","C17","C14","B14"\]},{"scoreLead":12.779258,"move":"P16","visits":14,"winrate":0.995167954,"pv":["P16","S7","B1","Q16"\]},{"scoreLead":12.2684259,"move":"L16","visits":14,"winrate":0.994967149,"pv":["L16","S7","B1","E14","C16"\]},{"scoreLead":11.2327109,"move":"G4","visits":12,"winrate":0.993667958,"pv":["G4","S7","O16","R17"\]},{"scoreLead":12.2365711,"move":"Q15","visits":12,"winrate":0.995033806,"pv":["Q15","S7","D14"\]},{"scoreLead":12.2134706,"move":"Q17","visits":13,"winrate":0.995453447,"pv":["Q17","S7","D14"\]},{"scoreLead":12.2625429,"move":"N15","visits":12,"winrate":0.994868124,"pv":["N15","S7","B1","E14"\]},{"scoreLead":12.0607036,"move":"K16","visits":13,"winrate":0.994624339,"pv":["K16","S7","D14","S1"\]},{"scoreLead":12.1312954,"move":"M16","visits":13,"winrate":0.994412671,"pv":["M16","S7","B1","E14","C16"\]},{"scoreLead":11.7897569,"move":"Q14","visits":10,"winrate":0.994864572,"pv":["Q14","S7","D14"\]},{"scoreLead":11.7666179,"move":"K17","visits":11,"winrate":0.994583423,"pv":["K17","E14","B1","S7"\]},{"scoreLead":12.0510068,"move":"M15","visits":11,"winrate":0.994371847,"pv":["M15","S7","B1","E14"\]},{"scoreLead":12.2185708,"move":"E13","visits":10,"winrate":0.994370671,"pv":["E13","S7","B1","L17"\]},{"scoreLead":12.5604795,"move":"D7","visits":8,"winrate":0.993298963,"pv":["D7","D8","B1"\]},{"scoreLead":12.1618167,"move":"E14","visits":7,"winrate":0.994436763,"pv":["E14","S7","L17"\]},{"scoreLead":11.8507459,"move":"J16","visits":11,"winrate":0.994258939,"pv":["J16","S7","B1","E14"\]},{"scoreLead":11.5083865,"move":"Q16","visits":5,"winrate":0.993387894,"pv":["Q16","S7","B1"\]},{"scoreLead":11.5564735,"move":"M14","visits":4,"winrate":0.993399496,"pv":["M14","S7","B1"\]},{"scoreLead":11.5108997,"move":"P15","visits":3,"winrate":0.994003775,"pv":["P15","S7","B1"\]},{"scoreLead":11.5981675,"move":"N14","visits":2,"winrate":0.993928298,"pv":["N14","S7"\]},{"scoreLead":11.4525375,"move":"Q13","visits":1,"winrate":0.996000774,"pv":["Q13"\]}\],"id":"1db6eadf-6f7b-4755-95c0-ed1635169b9e","rootInfo":{"scoreLead":12.8453187,"winrate":0.994749482,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.85
+Move     Black win%  Score lead  Visits  Variation
+D14          99.5%      12.96      75  D14 S7 B1 Q15 R15 Q14
+S7           99.5%      13.10      82  S7 P15 Q14 E14 C16
+B1           99.3%      12.59      61  B1 S7 D14 Q15 R15 Q14
+O16          99.5%      12.89      67  O16 S7 B1 E14 P16 G14
+L17          99.4%      12.22      43  L17 S7 D14 C17 C14 B14
+P16          99.5%      12.78      14  P16 S7 B1 Q16
+L16          99.5%      12.27      14  L16 S7 B1 E14 C16
+G4           99.4%      11.23      12  G4 S7 O16 R17
+Q15          99.5%      12.24      12  Q15 S7 D14
+Q17          99.5%      12.21      13  Q17 S7 D14
+]MFKR[df][rm][bs][nd][kc][od][kd][gp][pe][pc];B[rm]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.18
+Move     Black win%  Score lead  Visits  Variation
+C1           99.6%      13.51      62  C1 O16 E14 G4 R17 S17
+E14          99.5%      13.20      83  E14 O16 R17 S17 S18 S16
+P15          99.5%      12.80      81  P15 Q14 P14 Q13 L17 B1
+Q15          99.5%      13.19      48  Q15 Q16 P16 P15 N16 O15 R15 S15 S14 O16
+L17          99.5%      13.35      34  L17 O16 R17 S17 Q16 R18
+H4           99.5%      13.21      19  H4 J4 E14 O16
+B1           99.7%      14.50      11  B1 O16 R17 S17
+E15          99.5%      13.50      20  E15 F15 E14 C16 B15 F14
+P14          99.5%      13.67      17  P14 B1 E14 N15
+K17          99.5%      13.69      14  K17 O16 R17 S17 Q16
+]CR[cs][ef][oe][pe][kc][hp][bs][ee][of][jc]MFKA[1][{"turnNumber":69,"moveInfos":[{"scoreLead":13.5075699,"move":"C1","visits":62,"winrate":0.996025454,"pv":["C1","O16","E14","G4","R17","S17"\]},{"scoreLead":13.20409,"move":"E14","visits":83,"winrate":0.995040238,"pv":["E14","O16","R17","S17","S18","S16"\]},{"scoreLead":12.797485,"move":"P15","visits":81,"winrate":0.995015007,"pv":["P15","Q14","P14","Q13","L17","B1"\]},{"scoreLead":13.1854021,"move":"Q15","visits":48,"winrate":0.995093986,"pv":["Q15","Q16","P16","P15","N16","O15","R15","S15","S14","O16"\]},{"scoreLead":13.3467184,"move":"L17","visits":34,"winrate":0.99503889,"pv":["L17","O16","R17","S17","Q16","R18"\]},{"scoreLead":13.2084322,"move":"H4","visits":19,"winrate":0.995259355,"pv":["H4","J4","E14","O16"\]},{"scoreLead":14.4970491,"move":"B1","visits":11,"winrate":0.997053323,"pv":["B1","O16","R17","S17"\]},{"scoreLead":13.4987465,"move":"E15","visits":20,"winrate":0.995220369,"pv":["E15","F15","E14","C16","B15","F14"\]},{"scoreLead":13.6652439,"move":"P14","visits":17,"winrate":0.99512736,"pv":["P14","B1","E14","N15"\]},{"scoreLead":13.6863633,"move":"K17","visits":14,"winrate":0.995466931,"pv":["K17","O16","R17","S17","Q16"\]},{"scoreLead":13.515928,"move":"O15","visits":13,"winrate":0.996062731,"pv":["O15","B1","Q15","R15"\]},{"scoreLead":13.6694472,"move":"K16","visits":10,"winrate":0.995426623,"pv":["K16","O16","R17","S17"\]},{"scoreLead":13.7458593,"move":"J16","visits":8,"winrate":0.9946897,"pv":["J16","L17","E14"\]},{"scoreLead":13.6116097,"move":"B17","visits":19,"winrate":0.995404991,"pv":["B17","D14","D15","E15","E14","F14"\]},{"scoreLead":13.7609205,"move":"J17","visits":12,"winrate":0.995186626,"pv":["J17","L17","P15","Q14"\]},{"scoreLead":13.966266,"move":"D14","visits":8,"winrate":0.99532938,"pv":["D14","E14","P15","Q14"\]},{"scoreLead":13.7572412,"move":"D13","visits":6,"winrate":0.995869443,"pv":["D13","O16","R17"\]},{"scoreLead":14.7937582,"move":"D7","visits":9,"winrate":0.997142531,"pv":["D7","O16","R17","S17"\]},{"scoreLead":13.6651565,"move":"H16","visits":8,"winrate":0.995441926,"pv":["H16","K17","E14"\]},{"scoreLead":13.8731485,"move":"L16","visits":8,"winrate":0.99518127,"pv":["L16","O16","P16"\]},{"scoreLead":13.980164,"move":"H17","visits":5,"winrate":0.994858305,"pv":["H17","K17","E14"\]},{"scoreLead":14.1213894,"move":"F17","visits":1,"winrate":0.992792471,"pv":["F17"\]},{"scoreLead":14.0969667,"move":"Q16","visits":6,"winrate":0.996144325,"pv":["Q16","R17","Q14","S14"\]},{"scoreLead":14.1019445,"move":"L15","visits":4,"winrate":0.996305934,"pv":["L15","P16"\]},{"scoreLead":14.2875825,"move":"C17","visits":3,"winrate":0.99536071,"pv":["C17","C18","C1"\]},{"scoreLead":14.0490851,"move":"K15","visits":2,"winrate":0.995262295,"pv":["K15","O16"\]},{"scoreLead":14.0602992,"move":"J15","visits":2,"winrate":0.995394442,"pv":["J15","D14"\]},{"scoreLead":14.2562189,"move":"O16","visits":1,"winrate":0.993885332,"pv":["O16"\]}\],"id":"da109227-af00-431b-b864-6271e50e88c8","rootInfo":{"scoreLead":13.1824008,"winrate":0.995243007,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.18
+Move     Black win%  Score lead  Visits  Variation
+C1           99.6%      13.51      62  C1 O16 E14 G4 R17 S17
+E14          99.5%      13.20      83  E14 O16 R17 S17 S18 S16
+P15          99.5%      12.80      81  P15 Q14 P14 Q13 L17 B1
+Q15          99.5%      13.19      48  Q15 Q16 P16 P15 N16 O15 R15 S15 S14 O16
+L17          99.5%      13.35      34  L17 O16 R17 S17 Q16 R18
+H4           99.5%      13.21      19  H4 J4 E14 O16
+B1           99.7%      14.50      11  B1 O16 R17 S17
+E15          99.5%      13.50      20  E15 F15 E14 C16 B15 F14
+P14          99.5%      13.67      17  P14 B1 E14 N15
+K17          99.5%      13.69      14  K17 O16 R17 S17 Q16
+]MFKR[cs][ef][oe][pe][kc][hp][bs][ee][of][jc];W[oe]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.83
+Move     Black win%  Score lead  Visits  Variation
+Q14          99.6%      13.03      96  Q14 E14 B1 P14 Q13 P13
+Q17          99.6%      12.76      57  Q17 Q18 R18 Q16 R17 Q14 S14
+B1           99.3%      12.62      62  B1 R14 D14 L17 C14
+R14          99.5%      12.77      36  R14 E14 B1 H17 C16
+D14          99.5%      12.68      40  D14 R14 B1 L17 C14
+L17          99.5%      11.98      19  L17 R14 B1 E14 C16
+N15          99.5%      11.97      19  N15 R14 B1 E14 C16
+K17          99.5%      11.81      18  K17 R14 B1 E14 Q17
+K16          99.5%      11.84      17  K16 R14 B1 E14 C16
+D7           99.4%      12.40      17  D7 C1 E7 F7 F8 D8
+]CR[pf][pc][bs][qf][df][kc][me][jc][jd][dm]MFKA[1][{"turnNumber":70,"moveInfos":[{"scoreLead":13.0271988,"move":"Q14","visits":96,"winrate":0.995586819,"pv":["Q14","E14","B1","P14","Q13","P13"\]},{"scoreLead":12.7630006,"move":"Q17","visits":57,"winrate":0.995559804,"pv":["Q17","Q18","R18","Q16","R17","Q14","S14"\]},{"scoreLead":12.6155006,"move":"B1","visits":62,"winrate":0.992535335,"pv":["B1","R14","D14","L17","C14"\]},{"scoreLead":12.7725396,"move":"R14","visits":36,"winrate":0.99533624,"pv":["R14","E14","B1","H17","C16"\]},{"scoreLead":12.6766736,"move":"D14","visits":40,"winrate":0.995483221,"pv":["D14","R14","B1","L17","C14"\]},{"scoreLead":11.9756841,"move":"L17","visits":19,"winrate":0.995021908,"pv":["L17","R14","B1","E14","C16"\]},{"scoreLead":11.9656343,"move":"N15","visits":19,"winrate":0.994556262,"pv":["N15","R14","B1","E14","C16"\]},{"scoreLead":11.8102853,"move":"K17","visits":18,"winrate":0.994519364,"pv":["K17","R14","B1","E14","Q17"\]},{"scoreLead":11.8433153,"move":"K16","visits":17,"winrate":0.994680162,"pv":["K16","R14","B1","E14","C16"\]},{"scoreLead":12.3967501,"move":"D7","visits":17,"winrate":0.99404172,"pv":["D7","C1","E7","F7","F8","D8"\]},{"scoreLead":11.768226,"move":"L16","visits":16,"winrate":0.99399162,"pv":["L16","R14","B1","E14","C16"\]},{"scoreLead":11.8651317,"move":"R13","visits":14,"winrate":0.995004522,"pv":["R13","E14","C16"\]},{"scoreLead":11.7377461,"move":"Q13","visits":14,"winrate":0.99460209,"pv":["Q13","E14","B1","L17"\]},{"scoreLead":11.1674218,"move":"G4","visits":15,"winrate":0.993858391,"pv":["G4","R14","B1","E14","A2"\]},{"scoreLead":11.732777,"move":"J16","visits":12,"winrate":0.994230911,"pv":["J16","R14","B1","E14","Q17"\]},{"scoreLead":11.644177,"move":"N14","visits":11,"winrate":0.993200026,"pv":["N14","Q14","B1","E14","A2"\]},{"scoreLead":11.365929,"move":"M16","visits":10,"winrate":0.994131196,"pv":["M16","R14","B1","E14","C16"\]},{"scoreLead":11.5749272,"move":"M15","visits":10,"winrate":0.994057565,"pv":["M15","R14","B1","E14","C16"\]},{"scoreLead":11.6792718,"move":"Q18","visits":8,"winrate":0.994737452,"pv":["Q18","P18","Q14"\]},{"scoreLead":11.3965779,"move":"Q15","visits":6,"winrate":0.994369325,"pv":["Q15","Q14","R14"\]},{"scoreLead":11.5556944,"move":"M14","visits":5,"winrate":0.992903144,"pv":["M14","R14","B1"\]},{"scoreLead":11.3870296,"move":"R18","visits":4,"winrate":0.993769081,"pv":["R18","R14","B1"\]},{"scoreLead":11.9513245,"move":"E14","visits":4,"winrate":0.994380169,"pv":["E14","R14"\]},{"scoreLead":11.9904526,"move":"E13","visits":4,"winrate":0.994051491,"pv":["E13","Q14"\]}\],"id":"5661636f-0c90-43d1-851b-bc96ad9c4f9f","rootInfo":{"scoreLead":12.828928,"winrate":0.99508913,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.83
+Move     Black win%  Score lead  Visits  Variation
+Q14          99.6%      13.03      96  Q14 E14 B1 P14 Q13 P13
+Q17          99.6%      12.76      57  Q17 Q18 R18 Q16 R17 Q14 S14
+B1           99.3%      12.62      62  B1 R14 D14 L17 C14
+R14          99.5%      12.77      36  R14 E14 B1 H17 C16
+D14          99.5%      12.68      40  D14 R14 B1 L17 C14
+L17          99.5%      11.98      19  L17 R14 B1 E14 C16
+N15          99.5%      11.97      19  N15 R14 B1 E14 C16
+K17          99.5%      11.81      18  K17 R14 B1 E14 Q17
+K16          99.5%      11.84      17  K16 R14 B1 E14 C16
+D7           99.4%      12.40      17  D7 C1 E7 F7 F8 D8
+]MFKR[pf][pc][bs][qf][df][kc][me][jc][jd][dm];B[pf]C[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +13.12
+Move     Black win%  Score lead  Visits  Variation
+E14          99.5%      12.90      66  E14 L16 B17 Q17
+P14          99.5%      12.99      78  P14 Q13 P13 Q17 Q18 R18
+C1           99.6%      13.38      48  C1 G4 P14 Q13 P13
+L17          99.5%      13.17      46  L17 M16 P14 P13 O13
+M16          99.6%      13.77      19  M16 B1 E14 N16
+H4           99.5%      13.11      25  H4 J4 P14 Q13 P13
+K17          99.5%      13.20      20  K17 N15 P14 Q13 P13 Q12
+K16          99.5%      13.22      20  K16 N15 P14 Q13 P13
+J17          99.5%      13.40      20  J17 L17 P14 Q13 J15
+J16          99.5%      13.44      17  J16 L16 E14 C16
+]CR[ef][of][cs][kc][ld][hp][jc][jd][ic][id]MFKA[1][{"turnNumber":71,"moveInfos":[{"scoreLead":12.9002012,"move":"E14","visits":66,"winrate":0.995371937,"pv":["E14","L16","B17","Q17"\]},{"scoreLead":12.9851265,"move":"P14","visits":78,"winrate":0.995304219,"pv":["P14","Q13","P13","Q17","Q18","R18"\]},{"scoreLead":13.3774307,"move":"C1","visits":48,"winrate":0.996157161,"pv":["C1","G4","P14","Q13","P13"\]},{"scoreLead":13.1708974,"move":"L17","visits":46,"winrate":0.995254804,"pv":["L17","M16","P14","P13","O13"\]},{"scoreLead":13.7707419,"move":"M16","visits":19,"winrate":0.995998658,"pv":["M16","B1","E14","N16"\]},{"scoreLead":13.1099533,"move":"H4","visits":25,"winrate":0.995023331,"pv":["H4","J4","P14","Q13","P13"\]},{"scoreLead":13.2045764,"move":"K17","visits":20,"winrate":0.995371176,"pv":["K17","N15","P14","Q13","P13","Q12"\]},{"scoreLead":13.2192126,"move":"K16","visits":20,"winrate":0.995486105,"pv":["K16","N15","P14","Q13","P13"\]},{"scoreLead":13.3997257,"move":"J17","visits":20,"winrate":0.995070904,"pv":["J17","L17","P14","Q13","J15"\]},{"scoreLead":13.4369304,"move":"J16","visits":17,"winrate":0.995241544,"pv":["J16","L16","E14","C16"\]},{"scoreLead":13.471955,"move":"L16","visits":15,"winrate":0.995673485,"pv":["L16","N15","P14","Q13"\]},{"scoreLead":14.2108041,"move":"B1","visits":12,"winrate":0.997086152,"pv":["B1","L16","P14"\]},{"scoreLead":14.0319985,"move":"E15","visits":15,"winrate":0.995522754,"pv":["E15","F15","E14","C16","B15","F14"\]},{"scoreLead":13.8816577,"move":"R18","visits":10,"winrate":0.99616193,"pv":["R18","B1","E14"\]},{"scoreLead":13.6926805,"move":"B17","visits":10,"winrate":0.995290355,"pv":["B17","D14","D15","E15"\]},{"scoreLead":13.7652719,"move":"L15","visits":9,"winrate":0.995545424,"pv":["L15","B1","E14"\]},{"scoreLead":14.0982939,"move":"D14","visits":7,"winrate":0.995841263,"pv":["D14","E14","P14","Q13"\]},{"scoreLead":13.5881323,"move":"H16","visits":6,"winrate":0.995376102,"pv":["H16","K16","E14"\]},{"scoreLead":13.957932,"move":"K15","visits":17,"winrate":0.995656742,"pv":["K15","K17","E14","N15"\]},{"scoreLead":13.8713956,"move":"J15","visits":12,"winrate":0.995299133,"pv":["J15","D14","J17","K17"\]},{"scoreLead":13.7618599,"move":"D13","visits":7,"winrate":0.996257354,"pv":["D13","L17","R18"\]},{"scoreLead":14.069801,"move":"H15","visits":6,"winrate":0.99545488,"pv":["H15","D14","P14","Q13"\]},{"scoreLead":14.1026931,"move":"H17","visits":4,"winrate":0.995263213,"pv":["H17","K17","E14"\]},{"scoreLead":14.0941342,"move":"C17","visits":4,"winrate":0.995039022,"pv":["C17","C18","C16"\]},{"scoreLead":13.7937299,"move":"F17","visits":3,"winrate":0.99547188,"pv":["F17","K17"\]},{"scoreLead":14.1944561,"move":"H14","visits":1,"winrate":0.99377911,"pv":["H14"\]},{"scoreLead":14.6835308,"move":"D7","visits":5,"winrate":0.997573285,"pv":["D7","L16","E14"\]},{"scoreLead":14.076539,"move":"L14","visits":4,"winrate":0.996734723,"pv":["L14","P14"\]},{"scoreLead":14.5552587,"move":"G15","visits":3,"winrate":0.995240585,"pv":["G15","D14","P14"\]},{"scoreLead":14.0909072,"move":"K14","visits":2,"winrate":0.995845764,"pv":["K14","K16"\]},{"scoreLead":14.3503664,"move":"J14","visits":2,"winrate":0.996009218,"pv":["J14","D14"\]}\],"id":"c0ab0f4c-d5d3-4a08-bb01-ab5c18a471c3","rootInfo":{"scoreLead":13.1183984,"winrate":0.99545728,"currentPlayer":"W","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.5%    Black score lead: +13.12
+Move     Black win%  Score lead  Visits  Variation
+E14          99.5%      12.90      66  E14 L16 B17 Q17
+P14          99.5%      12.99      78  P14 Q13 P13 Q17 Q18 R18
+C1           99.6%      13.38      48  C1 G4 P14 Q13 P13
+L17          99.5%      13.17      46  L17 M16 P14 P13 O13
+M16          99.6%      13.77      19  M16 B1 E14 N16
+H4           99.5%      13.11      25  H4 J4 P14 Q13 P13
+K17          99.5%      13.20      20  K17 N15 P14 Q13 P13 Q12
+K16          99.5%      13.22      20  K16 N15 P14 Q13 P13
+J17          99.5%      13.40      20  J17 L17 P14 Q13 J15
+J16          99.5%      13.44      17  J16 L16 E14 C16
+]MFKR[ef][of][cs][kc][ld][hp][jc][jd][ic][id];W[ef]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.90
+Move     Black win%  Score lead  Visits  Variation
+L16          99.5%      13.00      47  L16 B17 Q17 J17
+B1           99.5%      12.89      52  B1 P14 P13 O13 Q13 H17
+C16          99.6%      12.94      47  C16 P14 Q13 P13 Q17
+Q17          99.6%      13.05      44  Q17 Q18 R18 P14 Q13 M16
+N15          99.5%      12.76      35  N15 P14 Q13 L17 Q17
+P14          99.6%      12.94      23  P14 O14 L16 N16
+M16          99.6%      12.93      20  M16 P14 Q13 P13
+K16          99.6%      12.93      19  K16 C1 G4 B17
+L17          99.6%      12.67      20  L17 C1 C16
+H16          99.6%      12.81      17  H16 P14 Q13 P13 Q17
+]CR[kd][bs][cd][pc][me][of][ld][jd][kc][hd]MFKA[1][{"turnNumber":72,"moveInfos":[{"scoreLead":12.9999149,"move":"L16","visits":47,"winrate":0.995460209,"pv":["L16","B17","Q17","J17"\]},{"scoreLead":12.8935211,"move":"B1","visits":52,"winrate":0.994704236,"pv":["B1","P14","P13","O13","Q13","H17"\]},{"scoreLead":12.9448312,"move":"C16","visits":47,"winrate":0.995851901,"pv":["C16","P14","Q13","P13","Q17"\]},{"scoreLead":13.0488938,"move":"Q17","visits":44,"winrate":0.995630275,"pv":["Q17","Q18","R18","P14","Q13","M16"\]},{"scoreLead":12.7621759,"move":"N15","visits":35,"winrate":0.995199264,"pv":["N15","P14","Q13","L17","Q17"\]},{"scoreLead":12.9395746,"move":"P14","visits":23,"winrate":0.995608001,"pv":["P14","O14","L16","N16"\]},{"scoreLead":12.9273178,"move":"M16","visits":20,"winrate":0.995571443,"pv":["M16","P14","Q13","P13"\]},{"scoreLead":12.9338974,"move":"K16","visits":19,"winrate":0.995977623,"pv":["K16","C1","G4","B17"\]},{"scoreLead":12.6686585,"move":"L17","visits":20,"winrate":0.995900395,"pv":["L17","C1","C16"\]},{"scoreLead":12.8057466,"move":"H16","visits":17,"winrate":0.995990699,"pv":["H16","P14","Q13","P13","Q17"\]},{"scoreLead":12.9225823,"move":"J16","visits":18,"winrate":0.995912777,"pv":["J16","C1","G4","R18"\]},{"scoreLead":12.7611649,"move":"O13","visits":19,"winrate":0.995214002,"pv":["O13","M16","B1","J17"\]},{"scoreLead":12.63742,"move":"K17","visits":21,"winrate":0.995667862,"pv":["K17","B17","B1","J16","K16"\]},{"scoreLead":12.2171624,"move":"F14","visits":16,"winrate":0.99512272,"pv":["F14","F13","F15","G13","C16"\]},{"scoreLead":12.6760574,"move":"M14","visits":16,"winrate":0.995459321,"pv":["M14","P14","Q13","P13","Q12"\]},{"scoreLead":12.5122633,"move":"M15","visits":13,"winrate":0.995166231,"pv":["M15","L17","M17"\]},{"scoreLead":11.4570144,"move":"G4","visits":10,"winrate":0.993958722,"pv":["G4","P14","Q13","P13"\]},{"scoreLead":12.1154704,"move":"G15","visits":11,"winrate":0.99480961,"pv":["G15","P14","Q13","P13"\]},{"scoreLead":11.9842527,"move":"G16","visits":11,"winrate":0.995158363,"pv":["G16","P14","Q13","P13"\]},{"scoreLead":12.3824684,"move":"N14","visits":10,"winrate":0.994876422,"pv":["N14","P14","Q13"\]},{"scoreLead":12.3675388,"move":"J17","visits":12,"winrate":0.995495983,"pv":["J17","C1","G4"\]},{"scoreLead":11.8960819,"move":"B16","visits":8,"winrate":0.994657573,"pv":["B16","P14","P13"\]},{"scoreLead":11.8552802,"move":"H15","visits":6,"winrate":0.99422792,"pv":["H15","P14","Q13"\]},{"scoreLead":12.0844497,"move":"M13","visits":5,"winrate":0.993699358,"pv":["M13","P14","Q13"\]},{"scoreLead":12.2113729,"move":"K15","visits":4,"winrate":0.993806689,"pv":["K15","C1"\]},{"scoreLead":12.5332712,"move":"D14","visits":3,"winrate":0.99516808,"pv":["D14","D15","E15"\]},{"scoreLead":12.1308571,"move":"J15","visits":4,"winrate":0.993706698,"pv":["J15","P14"\]},{"scoreLead":11.8566892,"move":"L14","visits":3,"winrate":0.993042712,"pv":["L14","P14"\]}\],"id":"b93003f8-add2-4103-82bb-a94d77874852","rootInfo":{"scoreLead":12.8997362,"winrate":0.995393786,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.90
+Move     Black win%  Score lead  Visits  Variation
+L16          99.5%      13.00      47  L16 B17 Q17 J17
+B1           99.5%      12.89      52  B1 P14 P13 O13 Q13 H17
+C16          99.6%      12.94      47  C16 P14 Q13 P13 Q17
+Q17          99.6%      13.05      44  Q17 Q18 R18 P14 Q13 M16
+N15          99.5%      12.76      35  N15 P14 Q13 L17 Q17
+P14          99.6%      12.94      23  P14 O14 L16 N16
+M16          99.6%      12.93      20  M16 P14 Q13 P13
+K16          99.6%      12.93      19  K16 C1 G4 B17
+L17          99.6%      12.67      20  L17 C1 C16
+H16          99.6%      12.81      17  H16 P14 Q13 P13 Q17
+]MFKR[kd][bs][cd][pc][me][of][ld][jd][kc][hd]
+;B[kd]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.21
+Move     Black win%  Score lead  Visits  Variation
+J17          99.5%      12.78      37  J17 C16 P14 P13 O13 Q13
+P14          99.5%      12.96      56  P14 Q13 P13 Q17 Q18
+B17          99.5%      13.15      51  B17 Q17 P14 Q13 Q18
+C1           99.6%      13.56      42  C1 Q17 P14 Q13 P13 P18
+R18          99.6%      13.37      33  R18 B1 J17 J15
+G15          99.5%      13.04      34  G15 G17 P14 Q13
+G14          99.6%      13.33      24  G14 Q17 P14 Q13
+H4           99.5%      13.23      22  H4 J4 G3 G2 G4 J2
+J15          99.4%      13.17      20  J15 C16 B15 F14
+L18          99.6%      13.26      16  L18 L17 M18 J17
+]CR[ic][of][bc][cs][qb][ge][gf][hp][ie][kb]MFKA[1][{"turnNumber":73,"moveInfos":[{"scoreLead":12.7844142,"move":"J17","visits":37,"winrate":0.99502407,"pv":["J17","C16","P14","P13","O13","Q13"\]},{"scoreLead":12.9558993,"move":"P14","visits":56,"winrate":0.995072315,"pv":["P14","Q13","P13","Q17","Q18"\]},{"scoreLead":13.1538049,"move":"B17","visits":51,"winrate":0.995443685,"pv":["B17","Q17","P14","Q13","Q18"\]},{"scoreLead":13.5638502,"move":"C1","visits":42,"winrate":0.996284024,"pv":["C1","Q17","P14","Q13","P13","P18"\]},{"scoreLead":13.3701308,"move":"R18","visits":33,"winrate":0.99564925,"pv":["R18","B1","J17","J15"\]},{"scoreLead":13.0443005,"move":"G15","visits":34,"winrate":0.995267105,"pv":["G15","G17","P14","Q13"\]},{"scoreLead":13.3318583,"move":"G14","visits":24,"winrate":0.995561402,"pv":["G14","Q17","P14","Q13"\]},{"scoreLead":13.2327198,"move":"H4","visits":22,"winrate":0.994721293,"pv":["H4","J4","G3","G2","G4","J2"\]},{"scoreLead":13.1728247,"move":"J15","visits":20,"winrate":0.994155998,"pv":["J15","C16","B15","F14"\]},{"scoreLead":13.2616398,"move":"L18","visits":16,"winrate":0.995685606,"pv":["L18","L17","M18","J17"\]},{"scoreLead":13.5653424,"move":"H15","visits":15,"winrate":0.994694916,"pv":["H15","F14","F15","D14"\]},{"scoreLead":13.1967039,"move":"K15","visits":15,"winrate":0.995057447,"pv":["K15","L15","B17","Q17"\]},{"scoreLead":14.3596745,"move":"B1","visits":12,"winrate":0.996982922,"pv":["B1","Q17","P14","Q13"\]},{"scoreLead":13.6247071,"move":"H14","visits":12,"winrate":0.99527469,"pv":["H14","H16","C1","G4"\]},{"scoreLead":14.0230767,"move":"R17","visits":11,"winrate":0.996164276,"pv":["R17","S17","S18","Q17"\]},{"scoreLead":13.4913473,"move":"H17","visits":10,"winrate":0.994325917,"pv":["H17","C16","P14"\]},{"scoreLead":13.5345819,"move":"J14","visits":6,"winrate":0.995766769,"pv":["J14","Q17","P14"\]},{"scoreLead":13.5674863,"move":"J16","visits":11,"winrate":0.994793948,"pv":["J16","F14","P14"\]},{"scoreLead":13.7203305,"move":"N16","visits":10,"winrate":0.996247765,"pv":["N16","M16","N18","N15","M18"\]},{"scoreLead":13.4733297,"move":"L14","visits":9,"winrate":0.995286021,"pv":["L14","H16","C1"\]},{"scoreLead":14.007066,"move":"H16","visits":8,"winrate":0.994492001,"pv":["H16","F14","F15","D14"\]},{"scoreLead":13.8773523,"move":"H13","visits":7,"winrate":0.995801288,"pv":["H13","Q17","P14"\]},{"scoreLead":13.8576641,"move":"J13","visits":7,"winrate":0.995556411,"pv":["J13","Q17","P14"\]},{"scoreLead":13.8847822,"move":"N15","visits":7,"winrate":0.995767448,"pv":["N15","C16","B15"\]},{"scoreLead":14.1979002,"move":"P9","visits":7,"winrate":0.995922491,"pv":["P9","B1","J17"\]},{"scoreLead":13.8872897,"move":"G13","visits":5,"winrate":0.995837873,"pv":["G13","B1","H16"\]},{"scoreLead":14.0553538,"move":"C17","visits":5,"winrate":0.996040991,"pv":["C17","C18","B17"\]},{"scoreLead":13.7671668,"move":"K13","visits":4,"winrate":0.996259547,"pv":["K13","Q17"\]},{"scoreLead":13.8327701,"move":"K14","visits":3,"winrate":0.99581701,"pv":["K14","Q17"\]},{"scoreLead":13.8388972,"move":"B16","visits":3,"winrate":0.995828469,"pv":["B16","Q17"\]},{"scoreLead":13.7395943,"move":"M14","visits":3,"winrate":0.995972249,"pv":["M14","C16"\]},{"scoreLead":13.8738298,"move":"L13","visits":2,"winrate":0.995030289,"pv":["L13","B1"\]},{"scoreLead":13.9885626,"move":"F15","visits":1,"winrate":0.993802936,"pv":["F15"\]},{"scoreLead":14.0953811,"move":"K16","visits":2,"winrate":0.995002932,"pv":["K16","K15"\]},{"scoreLead":15.306962,"move":"D7","visits":2,"winrate":0.997787328,"pv":["D7","Q17"\]},{"scoreLead":14.3041477,"move":"O13","visits":1,"winrate":0.994101112,"pv":["O13"\]},{"scoreLead":15.1924486,"move":"M4","visits":1,"winrate":0.994535631,"pv":["M4"\]}\],"id":"1f585663-225e-4701-b49b-f5c97b3bd651","rootInfo":{"scoreLead":13.2055393,"winrate":0.995433073,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.21
+Move     Black win%  Score lead  Visits  Variation
+J17          99.5%      12.78      37  J17 C16 P14 P13 O13 Q13
+P14          99.5%      12.96      56  P14 Q13 P13 Q17 Q18
+B17          99.5%      13.15      51  B17 Q17 P14 Q13 Q18
+C1           99.6%      13.56      42  C1 Q17 P14 Q13 P13 P18
+R18          99.6%      13.37      33  R18 B1 J17 J15
+G15          99.5%      13.04      34  G15 G17 P14 Q13
+G14          99.6%      13.33      24  G14 Q17 P14 Q13
+H4           99.5%      13.23      22  H4 J4 G3 G2 G4 J2
+J15          99.4%      13.17      20  J15 C16 B15 F14
+L18          99.6%      13.26      16  L18 L17 M18 J17
+]MFKR[ic][of][bc][cs][qb][ge][gf][hp][ie][kb];W[ic]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.80
+Move     Black win%  Score lead  Visits  Variation
+C16          99.5%      13.01      61  C16 P14 P13 O13 Q13 N14 M13
+Q17          99.4%      12.94      45  Q17 Q18 R18 P14 Q13 B17
+F14          99.4%      12.67      37  F14 F13 F15 G13 H14 B17
+B1           99.3%      12.28      36  B1 P14 P13 O13 Q13 B17
+P14          99.5%      13.14      30  P14 B17 G17 J15 F14
+N15          99.4%      12.80      21  N15 P14 Q13 P13 Q12
+O13          99.5%      12.77      23  O13 B17 G17 R18 B1
+G17          99.5%      12.51      23  G17 P14 P13 O13 Q13
+J15          99.5%      12.58      18  J15 L18 L17 M18 N18
+G16          99.4%      12.10      21  G16 P14 P13 O13 Q13
+]CR[cd][pc][ff][bs][of][me][ng][gc][ie][gd]MFKA[1][{"turnNumber":74,"moveInfos":[{"scoreLead":13.0086482,"move":"C16","visits":61,"winrate":0.995443371,"pv":["C16","P14","P13","O13","Q13","N14","M13"\]},{"scoreLead":12.9427042,"move":"Q17","visits":45,"winrate":0.994437901,"pv":["Q17","Q18","R18","P14","Q13","B17"\]},{"scoreLead":12.6711008,"move":"F14","visits":37,"winrate":0.994450518,"pv":["F14","F13","F15","G13","H14","B17"\]},{"scoreLead":12.2807819,"move":"B1","visits":36,"winrate":0.992961536,"pv":["B1","P14","P13","O13","Q13","B17"\]},{"scoreLead":13.1381859,"move":"P14","visits":30,"winrate":0.995197559,"pv":["P14","B17","G17","J15","F14"\]},{"scoreLead":12.7950791,"move":"N15","visits":21,"winrate":0.994405841,"pv":["N15","P14","Q13","P13","Q12"\]},{"scoreLead":12.7696063,"move":"O13","visits":23,"winrate":0.994796073,"pv":["O13","B17","G17","R18","B1"\]},{"scoreLead":12.5114782,"move":"G17","visits":23,"winrate":0.994537796,"pv":["G17","P14","P13","O13","Q13"\]},{"scoreLead":12.58384,"move":"J15","visits":18,"winrate":0.994743685,"pv":["J15","L18","L17","M18","N18"\]},{"scoreLead":12.1049171,"move":"G16","visits":21,"winrate":0.994085495,"pv":["G16","P14","P13","O13","Q13"\]},{"scoreLead":12.4446026,"move":"M14","visits":17,"winrate":0.994534053,"pv":["M14","L18","L17","P14"\]},{"scoreLead":12.188925,"move":"L14","visits":20,"winrate":0.994427293,"pv":["L14","L18","L17","P14"\]},{"scoreLead":12.2252109,"move":"K14","visits":16,"winrate":0.994269872,"pv":["K14","L18","L17","P14"\]},{"scoreLead":11.6860693,"move":"H16","visits":15,"winrate":0.99260074,"pv":["H16","J16","J15","K15","H17","K16"\]},{"scoreLead":12.1446239,"move":"K15","visits":13,"winrate":0.993778462,"pv":["K15","L18","L17","P14"\]},{"scoreLead":12.349479,"move":"M13","visits":13,"winrate":0.993974826,"pv":["M13","B17","G17","N15"\]},{"scoreLead":11.9286297,"move":"B16","visits":13,"winrate":0.994259699,"pv":["B16","P14","P13","O13"\]},{"scoreLead":11.8495625,"move":"G15","visits":12,"winrate":0.993995178,"pv":["G15","P14","P13","O13"\]},{"scoreLead":12.5370459,"move":"N14","visits":10,"winrate":0.994511257,"pv":["N14","N15","M14"\]},{"scoreLead":11.9866892,"move":"L13","visits":8,"winrate":0.993617364,"pv":["L13","B17","G17"\]},{"scoreLead":11.9138413,"move":"Q16","visits":9,"winrate":0.992335632,"pv":["Q16","P16","N15","P14","Q13"\]},{"scoreLead":12.0595635,"move":"J16","visits":8,"winrate":0.993214945,"pv":["J16","H16","J15","K17"\]},{"scoreLead":12.0663728,"move":"K18","visits":8,"winrate":0.992740196,"pv":["K18","B17","G15"\]},{"scoreLead":11.7389581,"move":"Q18","visits":6,"winrate":0.992875615,"pv":["Q18","P18","Q17"\]},{"scoreLead":12.3686039,"move":"D7","visits":6,"winrate":0.992623487,"pv":["D7","E7","B1"\]},{"scoreLead":11.9022046,"move":"J14","visits":4,"winrate":0.992225533,"pv":["J14","P14"\]},{"scoreLead":11.8480452,"move":"K17","visits":3,"winrate":0.992875815,"pv":["K17","P14"\]},{"scoreLead":11.0064436,"move":"G4","visits":3,"winrate":0.991246019,"pv":["G4","P14"\]},{"scoreLead":11.6032831,"move":"K13","visits":3,"winrate":0.991701938,"pv":["K13","P14"\]},{"scoreLead":11.5931582,"move":"H15","visits":3,"winrate":0.992456227,"pv":["H15","J15"\]},{"scoreLead":11.7183534,"move":"H14","visits":3,"winrate":0.992745548,"pv":["H14","P14"\]},{"scoreLead":12.0808671,"move":"D14","visits":2,"winrate":0.993493563,"pv":["D14","D15"\]},{"scoreLead":11.2990857,"move":"G14","visits":2,"winrate":0.992636452,"pv":["G14","P14"\]},{"scoreLead":11.2060347,"move":"F15","visits":1,"winrate":0.995158961,"pv":["F15"\]},{"scoreLead":11.1141586,"move":"F13","visits":1,"winrate":0.995149747,"pv":["F13"\]}\],"id":"625958a1-e3f0-49c6-8055-2af10d80695d","rootInfo":{"scoreLead":12.8019651,"winrate":0.994669417,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +12.80
+Move     Black win%  Score lead  Visits  Variation
+C16          99.5%      13.01      61  C16 P14 P13 O13 Q13 N14 M13
+Q17          99.4%      12.94      45  Q17 Q18 R18 P14 Q13 B17
+F14          99.4%      12.67      37  F14 F13 F15 G13 H14 B17
+B1           99.3%      12.28      36  B1 P14 P13 O13 Q13 B17
+P14          99.5%      13.14      30  P14 B17 G17 J15 F14
+N15          99.4%      12.80      21  N15 P14 Q13 P13 Q12
+O13          99.5%      12.77      23  O13 B17 G17 R18 B1
+G17          99.5%      12.51      23  G17 P14 P13 O13 Q13
+J15          99.5%      12.58      18  J15 L18 L17 M18 N18
+G16          99.4%      12.10      21  G16 P14 P13 O13 Q13
+]MFKR[cd][pc][ff][bs][of][me][ng][gc][ie][gd];B[cd]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.14
+Move     Black win%  Score lead  Visits  Variation
+P14          99.5%      12.84      85  P14 P13 O13 Q13 N14 D15 K16
+B15          99.5%      13.33      60  B15 F14 F13 F15 E13 Q17
+L18          99.6%      13.02      51  L18 Q17 P18 L17 P14
+C1           99.6%      13.59      48  C1 Q17 Q18 R18 L18 L17
+D15          99.5%      13.42      27  D15 G17 P14 Q13 P13
+J15          99.5%      13.10      26  J15 P14 N16 M16
+H4           99.4%      13.18      22  H4 J4 P14 Q13 B15
+R18          99.6%      13.51      15  R18 B1 P14 Q13
+B16          99.6%      13.11      18  B16 B17 P14 P13 O13
+B1           99.7%      14.48      15  B1 Q17 Q18 R18 L18 L17
+]CR[of][be][kb][cs][de][ie][hp][qb][bd][bs]MFKA[1][{"turnNumber":75,"moveInfos":[{"scoreLead":12.8358859,"move":"P14","visits":85,"winrate":0.995075863,"pv":["P14","P13","O13","Q13","N14","D15","K16"\]},{"scoreLead":13.3336347,"move":"B15","visits":60,"winrate":0.995284399,"pv":["B15","F14","F13","F15","E13","Q17"\]},{"scoreLead":13.0234576,"move":"L18","visits":51,"winrate":0.995663523,"pv":["L18","Q17","P18","L17","P14"\]},{"scoreLead":13.5949217,"move":"C1","visits":48,"winrate":0.996303826,"pv":["C1","Q17","Q18","R18","L18","L17"\]},{"scoreLead":13.4166956,"move":"D15","visits":27,"winrate":0.995279371,"pv":["D15","G17","P14","Q13","P13"\]},{"scoreLead":13.0974974,"move":"J15","visits":26,"winrate":0.995287727,"pv":["J15","P14","N16","M16"\]},{"scoreLead":13.1816426,"move":"H4","visits":22,"winrate":0.994447978,"pv":["H4","J4","P14","Q13","B15"\]},{"scoreLead":13.5074001,"move":"R18","visits":15,"winrate":0.995563828,"pv":["R18","B1","P14","Q13"\]},{"scoreLead":13.1065302,"move":"B16","visits":18,"winrate":0.995628474,"pv":["B16","B17","P14","P13","O13"\]},{"scoreLead":14.4787785,"move":"B1","visits":15,"winrate":0.997028395,"pv":["B1","Q17","Q18","R18","L18","L17"\]},{"scoreLead":13.6276516,"move":"J14","visits":16,"winrate":0.995215361,"pv":["J14","Q17","Q18","R18"\]},{"scoreLead":13.4943631,"move":"K15","visits":15,"winrate":0.995278991,"pv":["K15","P14","B15","N15"\]},{"scoreLead":13.8188469,"move":"N15","visits":18,"winrate":0.995996381,"pv":["N15","Q17","Q18","R18","B15"\]},{"scoreLead":13.6410167,"move":"H15","visits":15,"winrate":0.995382364,"pv":["H15","D15","P14","Q13"\]},{"scoreLead":13.7974506,"move":"H14","visits":9,"winrate":0.996034198,"pv":["H14","D15","P14"\]},{"scoreLead":13.6571879,"move":"L14","visits":10,"winrate":0.99571764,"pv":["L14","P14","N16","M16"\]},{"scoreLead":14.2697673,"move":"L17","visits":9,"winrate":0.996028435,"pv":["L17","K16","M17","M16"\]},{"scoreLead":13.9681976,"move":"J13","visits":9,"winrate":0.995482524,"pv":["J13","D15","P14"\]},{"scoreLead":13.8559522,"move":"F17","visits":7,"winrate":0.995993981,"pv":["F17","D15","D14"\]},{"scoreLead":13.965213,"move":"P9","visits":5,"winrate":0.996157387,"pv":["P9","B1","P14"\]},{"scoreLead":14.2425992,"move":"K13","visits":4,"winrate":0.996770838,"pv":["K13","Q17"\]},{"scoreLead":13.9583664,"move":"G17","visits":4,"winrate":0.996172624,"pv":["G17","D15","P14"\]},{"scoreLead":13.9211644,"move":"M14","visits":4,"winrate":0.996275107,"pv":["M14","P14"\]},{"scoreLead":14.840679,"move":"M17","visits":4,"winrate":0.995835716,"pv":["M17","M16","N18"\]},{"scoreLead":14.7396895,"move":"Q15","visits":4,"winrate":0.994184064,"pv":["Q15","R15","P14"\]},{"scoreLead":14.5595058,"move":"L13","visits":4,"winrate":0.996043371,"pv":["L13","P14","B15"\]},{"scoreLead":14.4169088,"move":"G16","visits":4,"winrate":0.996378904,"pv":["G16","D15","P14"\]},{"scoreLead":15.0002601,"move":"R17","visits":3,"winrate":0.996029249,"pv":["R17","Q16","Q17"\]},{"scoreLead":14.6240049,"move":"M4","visits":2,"winrate":0.995769696,"pv":["M4","B1"\]},{"scoreLead":14.468236,"move":"N16","visits":1,"winrate":0.994255637,"pv":["N16"\]}\],"id":"8469c2f3-9c19-48f9-a3ba-429628070eef","rootInfo":{"scoreLead":13.1427713,"winrate":0.995400198,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.14
+Move     Black win%  Score lead  Visits  Variation
+P14          99.5%      12.84      85  P14 P13 O13 Q13 N14 D15 K16
+B15          99.5%      13.33      60  B15 F14 F13 F15 E13 Q17
+L18          99.6%      13.02      51  L18 Q17 P18 L17 P14
+C1           99.6%      13.59      48  C1 Q17 Q18 R18 L18 L17
+D15          99.5%      13.42      27  D15 G17 P14 Q13 P13
+J15          99.5%      13.10      26  J15 P14 N16 M16
+H4           99.4%      13.18      22  H4 J4 P14 Q13 B15
+R18          99.6%      13.51      15  R18 B1 P14 Q13
+B16          99.6%      13.11      18  B16 B17 P14 P13 O13
+B1           99.7%      14.48      15  B1 Q17 Q18 R18 L18 L17
+]MFKR[of][be][kb][cs][de][ie][hp][qb][bd][bs];W[of]C[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.06
+Move     Black win%  Score lead  Visits  Variation
+P13          99.5%      13.26     108  P13 O13 Q13 N14 B1 B15 M13
+Q13          99.5%      13.15     110  Q13 P13 Q17 P18 Q12 L18 L17
+Q17          99.4%      12.10      54  Q17 Q18 R18 Q13 Q15 P16 P13
+B1           99.1%      11.55      31  B1 Q13 R14 N13 D15 R13
+D15          99.5%      11.95      26  D15 Q13 R14 N13 B1 R13
+B15          99.4%      11.44      21  B15 Q13 R14 N13 B1 R13
+J16          99.4%      11.93      21  J16 H16 J15 K17 H15
+D7           99.2%      11.74      16  D7 Q13 D8 D9 C9 E7
+Q15          99.3%      11.34      20  Q15 P13 Q13 B15 F14
+K17          99.4%      11.63      19  K17 Q13 R14 O12 J16
+]CR[og][pg][pc][bs][de][be][id][dm][pe][jc]MFKA[1][{"turnNumber":76,"moveInfos":[{"scoreLead":13.2634994,"move":"P13","visits":108,"winrate":0.995395495,"pv":["P13","O13","Q13","N14","B1","B15","M13"\]},{"scoreLead":13.1490503,"move":"Q13","visits":110,"winrate":0.995334432,"pv":["Q13","P13","Q17","P18","Q12","L18","L17"\]},{"scoreLead":12.1047874,"move":"Q17","visits":54,"winrate":0.994487036,"pv":["Q17","Q18","R18","Q13","Q15","P16","P13"\]},{"scoreLead":11.5513452,"move":"B1","visits":31,"winrate":0.990736754,"pv":["B1","Q13","R14","N13","D15","R13"\]},{"scoreLead":11.9451809,"move":"D15","visits":26,"winrate":0.994772222,"pv":["D15","Q13","R14","N13","B1","R13"\]},{"scoreLead":11.4428973,"move":"B15","visits":21,"winrate":0.994235753,"pv":["B15","Q13","R14","N13","B1","R13"\]},{"scoreLead":11.9332316,"move":"J16","visits":21,"winrate":0.994383254,"pv":["J16","H16","J15","K17","H15"\]},{"scoreLead":11.7435775,"move":"D7","visits":16,"winrate":0.992211363,"pv":["D7","Q13","D8","D9","C9","E7"\]},{"scoreLead":11.34381,"move":"Q15","visits":20,"winrate":0.993008575,"pv":["Q15","P13","Q13","B15","F14"\]},{"scoreLead":11.6264223,"move":"K17","visits":19,"winrate":0.993816335,"pv":["K17","Q13","R14","O12","J16"\]},{"scoreLead":11.5757536,"move":"C14","visits":16,"winrate":0.993630028,"pv":["C14","Q13","R14","N13","B1","R13"\]},{"scoreLead":11.0441891,"move":"Q16","visits":15,"winrate":0.99334993,"pv":["Q16","P16","Q13","L18","D15"\]},{"scoreLead":11.4489794,"move":"J15","visits":11,"winrate":0.993977808,"pv":["J15","Q13","R14","N13"\]},{"scoreLead":11.1540335,"move":"Q18","visits":11,"winrate":0.993810882,"pv":["Q18","P18","Q13","P13"\]},{"scoreLead":11.3729634,"move":"F14","visits":11,"winrate":0.993687885,"pv":["F14","Q13","R14","N13","B1"\]},{"scoreLead":10.8533077,"move":"K18","visits":1,"winrate":0.994958448,"pv":["K18"\]},{"scoreLead":10.9872717,"move":"N15","visits":11,"winrate":0.992542756,"pv":["N15","Q13","R14","O13","B1","J15"\]},{"scoreLead":10.4133959,"move":"G4","visits":8,"winrate":0.992215932,"pv":["G4","Q13","R14","O12"\]},{"scoreLead":11.1914045,"move":"H16","visits":4,"winrate":0.993180343,"pv":["H16","J16","P13"\]}\],"id":"f22cf08c-52d8-4a2d-a7b9-21bc3530c950","rootInfo":{"scoreLead":13.0616551,"winrate":0.995178344,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.5%    Black score lead: +13.06
+Move     Black win%  Score lead  Visits  Variation
+P13          99.5%      13.26     108  P13 O13 Q13 N14 B1 B15 M13
+Q13          99.5%      13.15     110  Q13 P13 Q17 P18 Q12 L18 L17
+Q17          99.4%      12.10      54  Q17 Q18 R18 Q13 Q15 P16 P13
+B1           99.1%      11.55      31  B1 Q13 R14 N13 D15 R13
+D15          99.5%      11.95      26  D15 Q13 R14 N13 B1 R13
+B15          99.4%      11.44      21  B15 Q13 R14 N13 B1 R13
+J16          99.4%      11.93      21  J16 H16 J15 K17 H15
+D7           99.2%      11.74      16  D7 Q13 D8 D9 C9 E7
+Q15          99.3%      11.34      20  Q15 P13 Q13 B15 F14
+K17          99.4%      11.63      19  K17 Q13 R14 O12 J16
+]MFKR[og][pg][pc][bs][de][be][id][dm][pe][jc];B[og]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.33
+Move     Black win%  Score lead  Visits  Variation
+O13          99.5%      13.02      87  O13 Q13 N14 D15 C1 K17
+L18          99.6%      13.70      43  L18 O13 B15 L17 R17
+R18          99.6%      13.30      34  R18 O13 N15 M14 L18
+Q13          99.5%      13.26      38  Q13 R14 O13 P12 O12 P11 B15 N14
+C1           99.6%      13.70      29  C1 O13 R18 S18 R17 S17
+B15          99.5%      13.73      29  B15 O13 R18 F14 E13
+B16          99.5%      13.11      24  B16 B17 O13 Q13 N14 M13
+N14          99.5%      13.54      20  N14 O13 R18 O14 N16
+M17          99.6%      13.89      18  M17 M16 L17 N16 O13
+N15          99.5%      13.37      13  N15 O13 R18 M14 L18
+]CR[ng][kb][qb][pg][cs][be][bd][mf][lc][me]MFKA[1][{"turnNumber":77,"moveInfos":[{"scoreLead":13.0164663,"move":"O13","visits":87,"winrate":0.995499648,"pv":["O13","Q13","N14","D15","C1","K17"\]},{"scoreLead":13.7024099,"move":"L18","visits":43,"winrate":0.995760675,"pv":["L18","O13","B15","L17","R17"\]},{"scoreLead":13.2975052,"move":"R18","visits":34,"winrate":0.995540057,"pv":["R18","O13","N15","M14","L18"\]},{"scoreLead":13.2555409,"move":"Q13","visits":38,"winrate":0.995164399,"pv":["Q13","R14","O13","P12","O12","P11","B15","N14"\]},{"scoreLead":13.6977087,"move":"C1","visits":29,"winrate":0.996078977,"pv":["C1","O13","R18","S18","R17","S17"\]},{"scoreLead":13.7312273,"move":"B15","visits":29,"winrate":0.995403316,"pv":["B15","O13","R18","F14","E13"\]},{"scoreLead":13.107298,"move":"B16","visits":24,"winrate":0.995289863,"pv":["B16","B17","O13","Q13","N14","M13"\]},{"scoreLead":13.5444812,"move":"N14","visits":20,"winrate":0.995212629,"pv":["N14","O13","R18","O14","N16"\]},{"scoreLead":13.8875034,"move":"M17","visits":18,"winrate":0.996102075,"pv":["M17","M16","L17","N16","O13"\]},{"scoreLead":13.367235,"move":"N15","visits":13,"winrate":0.99530519,"pv":["N15","O13","R18","M14","L18"\]},{"scoreLead":15.5386398,"move":"R17","visits":13,"winrate":0.995536385,"pv":["R17","Q16","Q17","P16","S16"\]},{"scoreLead":13.979908,"move":"L17","visits":11,"winrate":0.99516687,"pv":["L17","M17","O13","Q13","L18"\]},{"scoreLead":13.5478783,"move":"H4","visits":19,"winrate":0.994817008,"pv":["H4","J4","O13","Q13","B15"\]},{"scoreLead":13.7160251,"move":"D15","visits":18,"winrate":0.995335209,"pv":["D15","O13","R18","B1","N15"\]},{"scoreLead":14.3667001,"move":"N16","visits":12,"winrate":0.995886766,"pv":["N16","M16","N18","O16","Q15"\]},{"scoreLead":14.0048254,"move":"K15","visits":12,"winrate":0.995300973,"pv":["K15","O13","R18","K16"\]},{"scoreLead":13.8068291,"move":"J15","visits":10,"winrate":0.995068676,"pv":["J15","O13","R18","N15"\]},{"scoreLead":14.8387028,"move":"Q15","visits":11,"winrate":0.995640223,"pv":["Q15","R15","L18","O13"\]},{"scoreLead":14.5383535,"move":"B1","visits":10,"winrate":0.996963351,"pv":["B1","O13","R17","S17"\]},{"scoreLead":14.311767,"move":"F17","visits":9,"winrate":0.994921637,"pv":["F17","O13","R18"\]},{"scoreLead":13.9216521,"move":"K16","visits":8,"winrate":0.995150569,"pv":["K16","L17","L15"\]},{"scoreLead":14.1990305,"move":"G3","visits":8,"winrate":0.994407656,"pv":["G3","G4","G2","G5"\]},{"scoreLead":13.8978266,"move":"Q18","visits":7,"winrate":0.996478711,"pv":["Q18","R17","L18","L17"\]},{"scoreLead":14.9330626,"move":"L14","visits":6,"winrate":0.994831995,"pv":["L14","O13","N15"\]},{"scoreLead":14.0120858,"move":"J14","visits":5,"winrate":0.994983025,"pv":["J14","O13","R18"\]},{"scoreLead":14.045536,"move":"H15","visits":5,"winrate":0.994889339,"pv":["H15","O13","R18"\]},{"scoreLead":13.9210741,"move":"M14","visits":4,"winrate":0.996065289,"pv":["M14","O13"\]},{"scoreLead":14.4584553,"move":"H14","visits":3,"winrate":0.995187697,"pv":["H14","O13","R18"\]},{"scoreLead":14.2466853,"move":"G17","visits":3,"winrate":0.996370461,"pv":["G17","O13"\]},{"scoreLead":14.8189156,"move":"N13","visits":2,"winrate":0.994959185,"pv":["N13","Q13"\]},{"scoreLead":15.0733901,"move":"M18","visits":2,"winrate":0.996159261,"pv":["M18","N18"\]},{"scoreLead":14.2893705,"move":"P9","visits":1,"winrate":0.993897734,"pv":["P9"\]}\],"id":"4dfd558d-7ba8-4a2d-8fbf-e4a8485d3b47","rootInfo":{"scoreLead":13.3287008,"winrate":0.995531307,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.33
+Move     Black win%  Score lead  Visits  Variation
+O13          99.5%      13.02      87  O13 Q13 N14 D15 C1 K17
+L18          99.6%      13.70      43  L18 O13 B15 L17 R17
+R18          99.6%      13.30      34  R18 O13 N15 M14 L18
+Q13          99.5%      13.26      38  Q13 R14 O13 P12 O12 P11 B15 N14
+C1           99.6%      13.70      29  C1 O13 R18 S18 R17 S17
+B15          99.5%      13.73      29  B15 O13 R18 F14 E13
+B16          99.5%      13.11      24  B16 B17 O13 Q13 N14 M13
+N14          99.5%      13.54      20  N14 O13 R18 O14 N16
+M17          99.6%      13.89      18  M17 M16 L17 N16 O13
+N15          99.5%      13.37      13  N15 O13 R18 M14 L18
+]MFKR[ng][kb][qb][pg][cs][be][bd][mf][lc][me];W[ng]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.16
+Move     Black win%  Score lead  Visits  Variation
+Q13          99.6%      13.27     248  Q13 N14 D15 K16 L15 L17 M17
+Q15          99.4%      12.26      96  Q15 O12 Q12 B15 O14 O15 N14
+P12          99.3%      11.90      37  P12 O12 Q15 P11 O14 O15 N14
+Q12          99.2%      11.02      24  Q12 Q15 R15 R17 Q16 Q17
+Q16          99.2%      10.77      24  Q16 P16 Q13 O12 K17 J16
+Q17          99.2%      10.76      21  Q17 Q15 P18 R15 D15
+R15          98.7%       9.44      15  R15 B15 O12 N12 N13
+P18          98.4%       8.76      10  P18 Q18 O18
+P6           98.5%       8.66      10  P6 Q13 P12 Q15
+P7           98.6%       8.76       9  P7 Q13 P6 C1
+]CR[pg][pe][oh][ph][pd][pc][qe][ob][on][om]MFKA[1][{"turnNumber":78,"moveInfos":[{"scoreLead":13.270424,"move":"Q13","visits":248,"winrate":0.995864057,"pv":["Q13","N14","D15","K16","L15","L17","M17"\]},{"scoreLead":12.2596206,"move":"Q15","visits":96,"winrate":0.994055072,"pv":["Q15","O12","Q12","B15","O14","O15","N14"\]},{"scoreLead":11.8952505,"move":"P12","visits":37,"winrate":0.993423699,"pv":["P12","O12","Q15","P11","O14","O15","N14"\]},{"scoreLead":11.0234197,"move":"Q12","visits":24,"winrate":0.991725015,"pv":["Q12","Q15","R15","R17","Q16","Q17"\]},{"scoreLead":10.770314,"move":"Q16","visits":24,"winrate":0.991832166,"pv":["Q16","P16","Q13","O12","K17","J16"\]},{"scoreLead":10.7606537,"move":"Q17","visits":21,"winrate":0.992497228,"pv":["Q17","Q15","P18","R15","D15"\]},{"scoreLead":9.44109082,"move":"R15","visits":15,"winrate":0.987042183,"pv":["R15","B15","O12","N12","N13"\]},{"scoreLead":8.75876446,"move":"P18","visits":10,"winrate":0.983617609,"pv":["P18","Q18","O18"\]},{"scoreLead":8.66300751,"move":"P6","visits":10,"winrate":0.984891092,"pv":["P6","Q13","P12","Q15"\]},{"scoreLead":8.75641743,"move":"P7","visits":9,"winrate":0.986347935,"pv":["P7","Q13","P6","C1"\]},{"scoreLead":8.32469207,"move":"R14","visits":8,"winrate":0.980614738,"pv":["R14","P12","Q13","N14"\]},{"scoreLead":8.96093709,"move":"D7","visits":3,"winrate":0.960666602,"pv":["D7","Q15","D8"\]},{"scoreLead":7.76007655,"move":"R13","visits":2,"winrate":0.977307669,"pv":["R13","P12"\]},{"scoreLead":7.56403305,"move":"Q18","visits":2,"winrate":0.979048954,"pv":["Q18","Q15"\]},{"scoreLead":6.85882281,"move":"H16","visits":2,"winrate":0.973255303,"pv":["H16","Q15"\]},{"scoreLead":6.45157051,"move":"B1","visits":1,"winrate":0.95248053,"pv":["B1"\]},{"scoreLead":6.74376106,"move":"J16","visits":1,"winrate":0.973787534,"pv":["J16"\]},{"scoreLead":5.95693827,"move":"O16","visits":1,"winrate":0.942938983,"pv":["O16"\]}\],"id":"6be4ea4b-9eaa-4427-ab46-917b017b637d","rootInfo":{"scoreLead":13.1597531,"winrate":0.995659964,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.16
+Move     Black win%  Score lead  Visits  Variation
+Q13          99.6%      13.27     248  Q13 N14 D15 K16 L15 L17 M17
+Q15          99.4%      12.26      96  Q15 O12 Q12 B15 O14 O15 N14
+P12          99.3%      11.90      37  P12 O12 Q15 P11 O14 O15 N14
+Q12          99.2%      11.02      24  Q12 Q15 R15 R17 Q16 Q17
+Q16          99.2%      10.77      24  Q16 P16 Q13 O12 K17 J16
+Q17          99.2%      10.76      21  Q17 Q15 P18 R15 D15
+R15          98.7%       9.44      15  R15 B15 O12 N12 N13
+P18          98.4%       8.76      10  P18 Q18 O18
+P6           98.5%       8.66      10  P6 Q13 P12 Q15
+P7           98.6%       8.76       9  P7 Q13 P6 C1
+]MFKR[pg][pe][oh][ph][pd][pc][qe][ob][on][om];B[pg]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.31
+Move     Black win%  Score lead  Visits  Variation
+N14          99.6%      13.15      66  N14 D15 K16 L15 D14
+B15          99.5%      13.54      52  B15 O12 L18 L17 N13
+L18          99.6%      13.10      56  L18 O12 N13 N15 M17
+C1           99.7%      13.58      32  C1 O12 L18 L17 M18 N18
+O12          99.6%      13.15      32  O12 Q17 Q18 R18 B15
+D15          99.6%      13.77      26  D15 O12 N13 N15 N12
+J15          99.5%      13.09      28  J15 O12 N13 N15 L14 O14
+N15          99.6%      13.24      24  N15 B1 B15 F14 F13
+B16          99.6%      13.23      28  B16 B17 N14 B1 J15 M13
+H4           99.5%      13.44      21  H4 J4 N14 M13
+]CR[mf][be][kb][cs][nh][de][ie][me][bd][hp]MFKA[1][{"turnNumber":79,"moveInfos":[{"scoreLead":13.1525498,"move":"N14","visits":66,"winrate":0.995935916,"pv":["N14","D15","K16","L15","D14"\]},{"scoreLead":13.5357325,"move":"B15","visits":52,"winrate":0.995278845,"pv":["B15","O12","L18","L17","N13"\]},{"scoreLead":13.1001974,"move":"L18","visits":56,"winrate":0.996135565,"pv":["L18","O12","N13","N15","M17"\]},{"scoreLead":13.5754692,"move":"C1","visits":32,"winrate":0.996511488,"pv":["C1","O12","L18","L17","M18","N18"\]},{"scoreLead":13.1456316,"move":"O12","visits":32,"winrate":0.995588372,"pv":["O12","Q17","Q18","R18","B15"\]},{"scoreLead":13.7709421,"move":"D15","visits":26,"winrate":0.995807116,"pv":["D15","O12","N13","N15","N12"\]},{"scoreLead":13.093525,"move":"J15","visits":28,"winrate":0.994933953,"pv":["J15","O12","N13","N15","L14","O14"\]},{"scoreLead":13.2438796,"move":"N15","visits":24,"winrate":0.995556393,"pv":["N15","B1","B15","F14","F13"\]},{"scoreLead":13.225554,"move":"B16","visits":28,"winrate":0.99567321,"pv":["B16","B17","N14","B1","J15","M13"\]},{"scoreLead":13.4395644,"move":"H4","visits":21,"winrate":0.995084713,"pv":["H4","J4","N14","M13"\]},{"scoreLead":13.7205819,"move":"K15","visits":16,"winrate":0.995693356,"pv":["K15","L15","L18","L17"\]},{"scoreLead":13.6676597,"move":"J14","visits":14,"winrate":0.995507693,"pv":["J14","O12","N13","N15","B15"\]},{"scoreLead":13.934049,"move":"R18","visits":11,"winrate":0.996173557,"pv":["R18","O12","N13","N12"\]},{"scoreLead":13.88871,"move":"L17","visits":9,"winrate":0.996366699,"pv":["L17","M17","L18","O12"\]},{"scoreLead":14.3869154,"move":"B1","visits":7,"winrate":0.997070233,"pv":["B1","O12","L18","L17"\]},{"scoreLead":14.656717,"move":"M17","visits":14,"winrate":0.996481362,"pv":["M17","M16","L17","N16","K16"\]},{"scoreLead":14.0816662,"move":"H15","visits":14,"winrate":0.995527441,"pv":["H15","O12","N13","N15","B15"\]},{"scoreLead":14.1488299,"move":"H14","visits":11,"winrate":0.995829257,"pv":["H14","O12","N13","N15"\]},{"scoreLead":13.9411425,"move":"L14","visits":10,"winrate":0.995957,"pv":["L14","O12","N13","K15"\]},{"scoreLead":14.1373026,"move":"F17","visits":10,"winrate":0.995851785,"pv":["F17","D15","D14"\]},{"scoreLead":13.7740896,"move":"K13","visits":10,"winrate":0.995628503,"pv":["K13","O12","N13","J16"\]},{"scoreLead":13.9011126,"move":"L13","visits":4,"winrate":0.995699058,"pv":["L13","O12","N13"\]},{"scoreLead":14.3008529,"move":"J13","visits":4,"winrate":0.997031382,"pv":["J13","B15"\]},{"scoreLead":13.6789467,"move":"N12","visits":4,"winrate":0.996443723,"pv":["N12","B15"\]},{"scoreLead":14.1988305,"move":"G17","visits":3,"winrate":0.996585896,"pv":["G17","O12"\]},{"scoreLead":14.7770565,"move":"Q15","visits":3,"winrate":0.993248176,"pv":["Q15","R15","N14"\]},{"scoreLead":13.9794502,"move":"O11","visits":1,"winrate":0.993647179,"pv":["O11"\]},{"scoreLead":16.2927679,"move":"R17","visits":4,"winrate":0.99634941,"pv":["R17","Q16","Q17","P16"\]}\],"id":"7be569ae-594a-47c4-9636-d7d138fcc830","rootInfo":{"scoreLead":13.3126507,"winrate":0.995809984,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.31
+Move     Black win%  Score lead  Visits  Variation
+N14          99.6%      13.15      66  N14 D15 K16 L15 D14
+B15          99.5%      13.54      52  B15 O12 L18 L17 N13
+L18          99.6%      13.10      56  L18 O12 N13 N15 M17
+C1           99.7%      13.58      32  C1 O12 L18 L17 M18 N18
+O12          99.6%      13.15      32  O12 Q17 Q18 R18 B15
+D15          99.6%      13.77      26  D15 O12 N13 N15 N12
+J15          99.5%      13.09      28  J15 O12 N13 N15 L14 O14
+N15          99.6%      13.24      24  N15 B1 B15 F14 F13
+B16          99.6%      13.23      28  B16 B17 N14 B1 J15 M13
+H4           99.5%      13.44      21  H4 J4 N14 M13
+]MFKR[mf][be][kb][cs][nh][de][ie][me][bd][hp];W[mf]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.14
+Move     Black win%  Score lead  Visits  Variation
+D15          99.6%      13.48      67  D15 K16 L15 L17 M17 L18 B1
+M13          99.6%      13.03      65  M13 M14 K15 L13 B1 H16
+B1           99.5%      13.19      66  B1 B15 M13 M14 K15 G15 H16
+B15          99.6%      13.16      47  B15 K16 L15 L17 M17 L18
+Q17          99.5%      12.87      27  Q17 Q18 R18 B15 M13
+C14          99.6%      12.88      25  C14 K16 L15 L17 M17
+K17          99.4%      12.83      23  K17 J16 M14 M13 L14 L13
+K18          99.5%      12.66      23  K18 J15 M13 L15
+J16          99.5%      12.49      17  J16 H16 J15 K17 L17 H15
+K15          99.6%      12.88      17  K15 L18 B1 B15 H16
+]CR[de][lg][bs][be][pc][cf][jc][jb][id][je]MFKA[1][{"turnNumber":80,"moveInfos":[{"scoreLead":13.4817997,"move":"D15","visits":67,"winrate":0.996182539,"pv":["D15","K16","L15","L17","M17","L18","B1"\]},{"scoreLead":13.0284966,"move":"M13","visits":65,"winrate":0.995578648,"pv":["M13","M14","K15","L13","B1","H16"\]},{"scoreLead":13.1855092,"move":"B1","visits":66,"winrate":0.995029736,"pv":["B1","B15","M13","M14","K15","G15","H16"\]},{"scoreLead":13.1642181,"move":"B15","visits":47,"winrate":0.996342304,"pv":["B15","K16","L15","L17","M17","L18"\]},{"scoreLead":12.8739543,"move":"Q17","visits":27,"winrate":0.995267454,"pv":["Q17","Q18","R18","B15","M13"\]},{"scoreLead":12.8767711,"move":"C14","visits":25,"winrate":0.996048181,"pv":["C14","K16","L15","L17","M17"\]},{"scoreLead":12.8260416,"move":"K17","visits":23,"winrate":0.994440547,"pv":["K17","J16","M14","M13","L14","L13"\]},{"scoreLead":12.6644019,"move":"K18","visits":23,"winrate":0.99546399,"pv":["K18","J15","M13","L15"\]},{"scoreLead":12.4898278,"move":"J16","visits":17,"winrate":0.994560265,"pv":["J16","H16","J15","K17","L17","H15"\]},{"scoreLead":12.884312,"move":"K15","visits":17,"winrate":0.995807392,"pv":["K15","L18","B1","B15","H16"\]},{"scoreLead":12.6096672,"move":"J15","visits":19,"winrate":0.995926812,"pv":["J15","L18","B1","B15","H17"\]},{"scoreLead":12.5411662,"move":"K14","visits":18,"winrate":0.995579472,"pv":["K14","L18","B1","B15","G17"\]},{"scoreLead":12.3796408,"move":"F14","visits":16,"winrate":0.995125472,"pv":["F14","F13","G14","J15"\]},{"scoreLead":12.4984383,"move":"L14","visits":16,"winrate":0.995195748,"pv":["L14","L18","B1","B15","F14"\]},{"scoreLead":11.7781507,"move":"M14","visits":13,"winrate":0.994125864,"pv":["M14","M13","L13","M12","B1"\]},{"scoreLead":11.3351144,"move":"G4","visits":11,"winrate":0.993182215,"pv":["G4","B15","M13","M14"\]},{"scoreLead":12.1677042,"move":"K13","visits":8,"winrate":0.995191289,"pv":["K13","B15","M13"\]},{"scoreLead":12.2833276,"move":"D7","visits":9,"winrate":0.994528954,"pv":["D7","E7","M13"\]},{"scoreLead":11.8913673,"move":"H15","visits":7,"winrate":0.994594126,"pv":["H15","J15","J16","K16","H16"\]},{"scoreLead":11.9802658,"move":"G17","visits":6,"winrate":0.994398647,"pv":["G17","J15","M13"\]},{"scoreLead":12.0994756,"move":"J14","visits":4,"winrate":0.993836961,"pv":["J14","C1"\]},{"scoreLead":11.8166723,"move":"N15","visits":4,"winrate":0.993672899,"pv":["N15","B15"\]},{"scoreLead":11.3775381,"move":"L18","visits":3,"winrate":0.993132176,"pv":["L18","J15","L14"\]},{"scoreLead":12.1424433,"move":"F13","visits":3,"winrate":0.994352188,"pv":["F13","K16"\]}\],"id":"d9f4808b-b92b-4ff2-8bf1-9216741574f6","rootInfo":{"scoreLead":13.1418188,"winrate":0.995655944,"currentPlayer":"B","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.14
+Move     Black win%  Score lead  Visits  Variation
+D15          99.6%      13.48      67  D15 K16 L15 L17 M17 L18 B1
+M13          99.6%      13.03      65  M13 M14 K15 L13 B1 H16
+B1           99.5%      13.19      66  B1 B15 M13 M14 K15 G15 H16
+B15          99.6%      13.16      47  B15 K16 L15 L17 M17 L18
+Q17          99.5%      12.87      27  Q17 Q18 R18 B15 M13
+C14          99.6%      12.88      25  C14 K16 L15 L17 M17
+K17          99.4%      12.83      23  K17 J16 M14 M13 L14 L13
+K18          99.5%      12.66      23  K18 J15 M13 L15
+J16          99.5%      12.49      17  J16 H16 J15 K17 L17 H15
+K15          99.6%      12.88      17  K15 L18 B1 B15 H16
+]MFKR[de][lg][bs][be][pc][cf][jc][jb][id][je];B[de]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.49
+Move     Black win%  Score lead  Visits  Variation
+C1           99.6%      13.17      75  C1 K17 J16 L14 D14
+K16          99.6%      13.26      66  K16 L15 L17 M17 L18 B1 K13 L13
+L18          99.7%      14.18      46  L18 B1 C13 D14 D13 Q17
+L17          99.6%      13.63      54  L17 M17 L18 B1 D14
+D14          99.6%      13.64      30  D14 C14 C1 G4 K16
+K15          99.6%      13.42      31  K15 M14 M13 L14 M16 B1
+B1           99.7%      13.93      22  B1 K17 J16 M14 M13
+J15          99.6%      13.70      22  J15 K17 C1 G4
+H4           99.5%      13.97      23  H4 J4 G3 G2 G4 J2
+C13          99.6%      14.11      18  C13 B1 J15 K14
+]CR[cs][jd][kb][kc][df][je][bs][ie][hp][cg]MFKA[1][{"turnNumber":81,"moveInfos":[{"scoreLead":13.1662742,"move":"C1","visits":75,"winrate":0.996195718,"pv":["C1","K17","J16","L14","D14"\]},{"scoreLead":13.2610476,"move":"K16","visits":66,"winrate":0.996054973,"pv":["K16","L15","L17","M17","L18","B1","K13","L13"\]},{"scoreLead":14.1811072,"move":"L18","visits":46,"winrate":0.996935275,"pv":["L18","B1","C13","D14","D13","Q17"\]},{"scoreLead":13.6283601,"move":"L17","visits":54,"winrate":0.996061942,"pv":["L17","M17","L18","B1","D14"\]},{"scoreLead":13.6394917,"move":"D14","visits":30,"winrate":0.996438832,"pv":["D14","C14","C1","G4","K16"\]},{"scoreLead":13.4221701,"move":"K15","visits":31,"winrate":0.995887843,"pv":["K15","M14","M13","L14","M16","B1"\]},{"scoreLead":13.933798,"move":"B1","visits":22,"winrate":0.997091601,"pv":["B1","K17","J16","M14","M13"\]},{"scoreLead":13.7010708,"move":"J15","visits":22,"winrate":0.996456897,"pv":["J15","K17","C1","G4"\]},{"scoreLead":13.9677421,"move":"H4","visits":23,"winrate":0.99546164,"pv":["H4","J4","G3","G2","G4","J2"\]},{"scoreLead":14.1055562,"move":"C13","visits":18,"winrate":0.996103973,"pv":["C13","B1","J15","K14"\]},{"scoreLead":13.660826,"move":"K13","visits":10,"winrate":0.995730675,"pv":["K13","B1","D14"\]},{"scoreLead":14.4192263,"move":"R18","visits":17,"winrate":0.99643772,"pv":["R18","B1","L17","K16"\]},{"scoreLead":14.1314887,"move":"J14","visits":16,"winrate":0.996312442,"pv":["J14","B1","K15","D14"\]},{"scoreLead":14.1152388,"move":"O11","visits":11,"winrate":0.996221162,"pv":["O11","B1","K16","L15"\]},{"scoreLead":14.0136634,"move":"O12","visits":7,"winrate":0.995992656,"pv":["O12","B1","D14"\]},{"scoreLead":14.6325906,"move":"D7","visits":13,"winrate":0.99740248,"pv":["D7","K17","D14","C14"\]},{"scoreLead":14.4571732,"move":"H15","visits":8,"winrate":0.995362163,"pv":["H15","K17","D14"\]},{"scoreLead":14.9499496,"move":"K14","visits":7,"winrate":0.995631882,"pv":["K14","J16","K16","K15"\]},{"scoreLead":14.0759587,"move":"L14","visits":7,"winrate":0.996592555,"pv":["L14","K15","L18"\]},{"scoreLead":15.0016415,"move":"M4","visits":6,"winrate":0.995613046,"pv":["M4","B1","D14"\]},{"scoreLead":14.3999667,"move":"J13","visits":5,"winrate":0.995311754,"pv":["J13","B1","D14"\]},{"scoreLead":14.2283162,"move":"Q18","visits":2,"winrate":0.995849123,"pv":["Q18","B1"\]},{"scoreLead":14.4872965,"move":"H14","visits":5,"winrate":0.996730004,"pv":["H14","B1","C13"\]},{"scoreLead":15.0982835,"move":"Q15","visits":5,"winrate":0.994439313,"pv":["Q15","R15","C1"\]},{"scoreLead":14.7944918,"move":"K18","visits":4,"winrate":0.996626932,"pv":["K18","B1","K15"\]},{"scoreLead":14.2572247,"move":"L13","visits":3,"winrate":0.996637531,"pv":["L13","L14"\]},{"scoreLead":14.9167337,"move":"K12","visits":1,"winrate":0.994386818,"pv":["K12"\]}\],"id":"8aef4726-66dd-447f-a619-eff44413c210","rootInfo":{"scoreLead":13.4936007,"winrate":0.996272809,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.49
+Move     Black win%  Score lead  Visits  Variation
+C1           99.6%      13.17      75  C1 K17 J16 L14 D14
+K16          99.6%      13.26      66  K16 L15 L17 M17 L18 B1 K13 L13
+L18          99.7%      14.18      46  L18 B1 C13 D14 D13 Q17
+L17          99.6%      13.63      54  L17 M17 L18 B1 D14
+D14          99.6%      13.64      30  D14 C14 C1 G4 K16
+K15          99.6%      13.42      31  K15 M14 M13 L14 M16 B1
+B1           99.7%      13.93      22  B1 K17 J16 M14 M13
+J15          99.6%      13.70      22  J15 K17 C1 G4
+H4           99.5%      13.97      23  H4 J4 G3 G2 G4 J2
+C13          99.6%      14.11      18  C13 B1 J15 K14
+]MFKR[cs][jd][kb][kc][df][je][bs][ie][hp][cg];W[cs]C[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.27
+Move     Black win%  Score lead  Visits  Variation
+K18          99.6%      13.36      63  K18 J15 G4 K14 J18 C13
+K17          99.6%      13.39      76  K17 J16 M14 M13 L14 D14
+M13          99.6%      13.07      48  M13 M14 K17 J16 L14 K16
+G4           99.7%      13.30      36  G4 K16 L15 L17 M17 L18
+Q17          99.6%      13.12      35  Q17 Q18 R18 Q16 R17 L18
+D1           99.6%      13.19      41  D1 B1 K17 J16 M14 M13
+J16          99.6%      12.65      26  J16 H16 J15 L17 M17
+L18          99.5%      12.70      28  L18 J15 L14 R18 R17
+C13          99.6%      12.59      23  C13 K16 L15 L17
+B1           99.5%      12.96      12  B1 A1 D1 B1 K18
+]CR[jb][jc][lg][gp][pc][ds][id][kb][cg][bs]MFKA[1][{"turnNumber":82,"moveInfos":[{"scoreLead":13.363753,"move":"K18","visits":63,"winrate":0.995771813,"pv":["K18","J15","G4","K14","J18","C13"\]},{"scoreLead":13.3915618,"move":"K17","visits":76,"winrate":0.995759068,"pv":["K17","J16","M14","M13","L14","D14"\]},{"scoreLead":13.0653332,"move":"M13","visits":48,"winrate":0.996233276,"pv":["M13","M14","K17","J16","L14","K16"\]},{"scoreLead":13.3013925,"move":"G4","visits":36,"winrate":0.996711339,"pv":["G4","K16","L15","L17","M17","L18"\]},{"scoreLead":13.1228012,"move":"Q17","visits":35,"winrate":0.996069516,"pv":["Q17","Q18","R18","Q16","R17","L18"\]},{"scoreLead":13.1888771,"move":"D1","visits":41,"winrate":0.996441761,"pv":["D1","B1","K17","J16","M14","M13"\]},{"scoreLead":12.6527004,"move":"J16","visits":26,"winrate":0.995606159,"pv":["J16","H16","J15","L17","M17"\]},{"scoreLead":12.7005516,"move":"L18","visits":28,"winrate":0.995158901,"pv":["L18","J15","L14","R18","R17"\]},{"scoreLead":12.5907384,"move":"C13","visits":23,"winrate":0.99609186,"pv":["C13","K16","L15","L17"\]},{"scoreLead":12.9553806,"move":"B1","visits":12,"winrate":0.995432735,"pv":["B1","A1","D1","B1","K18"\]},{"scoreLead":12.502724,"move":"A2","visits":21,"winrate":0.995357593,"pv":["A2","A1","D1","B1","K18"\]},{"scoreLead":12.6025479,"move":"D14","visits":17,"winrate":0.995598745,"pv":["D14","K16","L15","L17"\]},{"scoreLead":12.6850064,"move":"K15","visits":17,"winrate":0.995388864,"pv":["K15","L18","G4","C13"\]},{"scoreLead":12.2211234,"move":"Q18","visits":12,"winrate":0.994719323,"pv":["Q18","P18","K18","J15"\]},{"scoreLead":12.0873588,"move":"N15","visits":11,"winrate":0.994820059,"pv":["N15","L18","G4","C13"\]},{"scoreLead":11.8342446,"move":"M14","visits":10,"winrate":0.99525793,"pv":["M14","M13","K17","D14"\]},{"scoreLead":11.1161525,"move":"O12","visits":9,"winrate":0.994559656,"pv":["O12","N12","O11","K16"\]},{"scoreLead":11.5544766,"move":"Q16","visits":8,"winrate":0.994633426,"pv":["Q16","P16","K17","J16"\]},{"scoreLead":12.1236423,"move":"L14","visits":7,"winrate":0.994037983,"pv":["L14","L18","G4"\]},{"scoreLead":11.9612091,"move":"J15","visits":5,"winrate":0.995261486,"pv":["J15","L18","G4"\]},{"scoreLead":12.0283001,"move":"K14","visits":3,"winrate":0.99460164,"pv":["K14","D14"\]},{"scoreLead":11.4881804,"move":"L17","visits":4,"winrate":0.993483109,"pv":["L17","J15","K14"\]},{"scoreLead":11.5096455,"move":"P7","visits":1,"winrate":0.995602223,"pv":["P7"\]}\],"id":"5a009271-b346-4e98-a584-6436a633ab0e","rootInfo":{"scoreLead":13.2653475,"winrate":0.995929933,"currentPlayer":"B","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.27
+Move     Black win%  Score lead  Visits  Variation
+K18          99.6%      13.36      63  K18 J15 G4 K14 J18 C13
+K17          99.6%      13.39      76  K17 J16 M14 M13 L14 D14
+M13          99.6%      13.07      48  M13 M14 K17 J16 L14 K16
+G4           99.7%      13.30      36  G4 K16 L15 L17 M17 L18
+Q17          99.6%      13.12      35  Q17 Q18 R18 Q16 R17 L18
+D1           99.6%      13.19      41  D1 B1 K17 J16 M14 M13
+J16          99.6%      12.65      26  J16 H16 J15 L17 M17
+L18          99.5%      12.70      28  L18 J15 L14 R18 R17
+C13          99.6%      12.59      23  C13 K16 L15 L17
+B1           99.5%      12.96      12  B1 A1 D1 B1 K18
+]MFKR[jb][jc][lg][gp][pc][ds][id][kb][cg][bs];B[jb]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.50
+Move     Black win%  Score lead  Visits  Variation
+G4           99.6%      13.00      54  G4 G3 J15 M13 L15
+J15          99.6%      13.18      73  J15 G4 K14 J18 H17 H18
+D14          99.5%      13.57      53  D14 C14 J15 G4 K14 J18
+H4           99.6%      14.35      39  H4 J4 G3 G2 G4 D1 H2
+G3           99.6%      13.51      37  G3 G2 G4 D1 B1 J2 J15
+C13          99.7%      14.81      16  C13 D14 D13 E13 E12
+J14          99.6%      13.85      19  J14 M13 M14 L14
+J18          99.6%      14.28      20  J18 M13 M14 K15
+R18          99.6%      13.79      17  R18 J15 D14 C14
+K17          99.6%      14.20      16  K17 L17 J18 K15
+]CR[gp][ie][df][hp][gq][cg][if][ib][qb][jc]MFKA[1][{"turnNumber":83,"moveInfos":[{"scoreLead":13.0045729,"move":"G4","visits":54,"winrate":0.995913974,"pv":["G4","G3","J15","M13","L15"\]},{"scoreLead":13.1788645,"move":"J15","visits":73,"winrate":0.996058471,"pv":["J15","G4","K14","J18","H17","H18"\]},{"scoreLead":13.5740095,"move":"D14","visits":53,"winrate":0.995403765,"pv":["D14","C14","J15","G4","K14","J18"\]},{"scoreLead":14.3500066,"move":"H4","visits":39,"winrate":0.995764625,"pv":["H4","J4","G3","G2","G4","D1","H2"\]},{"scoreLead":13.5108924,"move":"G3","visits":37,"winrate":0.995735992,"pv":["G3","G2","G4","D1","B1","J2","J15"\]},{"scoreLead":14.8140689,"move":"C13","visits":16,"winrate":0.996819129,"pv":["C13","D14","D13","E13","E12"\]},{"scoreLead":13.8477331,"move":"J14","visits":19,"winrate":0.996113897,"pv":["J14","M13","M14","L14"\]},{"scoreLead":14.284385,"move":"J18","visits":20,"winrate":0.996186759,"pv":["J18","M13","M14","K15"\]},{"scoreLead":13.7928254,"move":"R18","visits":17,"winrate":0.996128517,"pv":["R18","J15","D14","C14"\]},{"scoreLead":14.2016126,"move":"K17","visits":16,"winrate":0.995984,"pv":["K17","L17","J18","K15"\]},{"scoreLead":14.1249655,"move":"H15","visits":17,"winrate":0.995380512,"pv":["H15","D14","K17"\]},{"scoreLead":13.9727697,"move":"J5","visits":15,"winrate":0.994777743,"pv":["J5","D14","J3","G4","H2"\]},{"scoreLead":14.1377144,"move":"O11","visits":20,"winrate":0.996479317,"pv":["O11","G4","J15","D14"\]},{"scoreLead":14.506199,"move":"H14","visits":14,"winrate":0.995538001,"pv":["H14","D14","J18","K15"\]},{"scoreLead":14.0603252,"move":"K15","visits":14,"winrate":0.995811664,"pv":["K15","L15","L14","K14","J14"\]},{"scoreLead":14.6621063,"move":"M4","visits":13,"winrate":0.996587928,"pv":["M4","D14","J15","K14"\]},{"scoreLead":14.6612568,"move":"M18","visits":12,"winrate":0.99579649,"pv":["M18","N18","K17","L18","D14"\]},{"scoreLead":14.2664627,"move":"K14","visits":9,"winrate":0.99585243,"pv":["K14","J15","D14","C14"\]},{"scoreLead":14.5436068,"move":"K13","visits":9,"winrate":0.996070059,"pv":["K13","J15","D14","C14"\]},{"scoreLead":14.6985341,"move":"G15","visits":8,"winrate":0.996098498,"pv":["G15","D14","K17"\]},{"scoreLead":14.0415022,"move":"J13","visits":7,"winrate":0.996606443,"pv":["J13","J15","H15"\]},{"scoreLead":14.744143,"move":"Q15","visits":7,"winrate":0.994820958,"pv":["Q15","R15","J15","M13"\]},{"scoreLead":13.8417538,"move":"O12","visits":5,"winrate":0.997325385,"pv":["O12","D14"\]},{"scoreLead":13.8044762,"move":"J4","visits":3,"winrate":0.995548222,"pv":["J4","H4"\]},{"scoreLead":14.5727905,"move":"H13","visits":5,"winrate":0.996589797,"pv":["H13","G4","C13"\]},{"scoreLead":14.2584187,"move":"F17","visits":3,"winrate":0.996860396,"pv":["F17","D14"\]},{"scoreLead":14.6585521,"move":"L14","visits":3,"winrate":0.99708219,"pv":["L14","M13"\]},{"scoreLead":14.7903576,"move":"G14","visits":2,"winrate":0.996765443,"pv":["G14","D14"\]},{"scoreLead":14.8698611,"move":"D13","visits":2,"winrate":0.997050755,"pv":["D13","G4"\]},{"scoreLead":14.6495619,"move":"G17","visits":1,"winrate":0.995226413,"pv":["G17"\]},{"scoreLead":15.0111122,"move":"P9","visits":1,"winrate":0.99552491,"pv":["P9"\]}\],"id":"05d4f729-17c6-41ba-a291-1f51118f50ff","rootInfo":{"scoreLead":13.5007023,"winrate":0.995887875,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.50
+Move     Black win%  Score lead  Visits  Variation
+G4           99.6%      13.00      54  G4 G3 J15 M13 L15
+J15          99.6%      13.18      73  J15 G4 K14 J18 H17 H18
+D14          99.5%      13.57      53  D14 C14 J15 G4 K14 J18
+H4           99.6%      14.35      39  H4 J4 G3 G2 G4 D1 H2
+G3           99.6%      13.51      37  G3 G2 G4 D1 B1 J2 J15
+C13          99.7%      14.81      16  C13 D14 D13 E13 E12
+J14          99.6%      13.85      19  J14 M13 M14 L14
+J18          99.6%      14.28      20  J18 M13 M14 K15
+R18          99.6%      13.79      17  R18 J15 D14 C14
+K17          99.6%      14.20      16  K17 L17 J18 K15
+]MFKR[gp][ie][df][hp][gq][cg][if][ib][qb][jc];W[gp]C[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.30
+Move     Black win%  Score lead  Visits  Variation
+G3           99.6%      13.36      84  G3 J15 M13 L15 K16 K15 J16
+D14          99.6%      13.58      73  D14 J15 M13 L15 K16 K15
+D1           99.6%      13.18      65  D1 B1 G3 J15 M13 L15 K16
+M13          99.5%      12.58      46  M13 O12 Q17 G3 D1 B1
+Q17          99.5%      12.85      38  Q17 Q18 R18 G3 G2 F2
+C13          99.6%      12.98      31  C13 G3 D1 B1 G2 H2 J2
+J15          99.5%      12.79      30  J15 D14 C14 G3 D1 B1
+B1           99.5%      12.79      29  B1 A1 D1 B1 G3 J15 M13
+K15          99.5%      12.77      24  K15 G3 G2 F2 F1 D14
+A2           99.6%      12.26      26  A2 A1 D1 B1 G3 J15 M13
+]CR[gq][df][ds][lg][pc][cg][ie][bs][je][ar]MFKA[1][{"turnNumber":84,"moveInfos":[{"scoreLead":13.3605996,"move":"G3","visits":84,"winrate":0.996173555,"pv":["G3","J15","M13","L15","K16","K15","J16"\]},{"scoreLead":13.5750081,"move":"D14","visits":73,"winrate":0.995989279,"pv":["D14","J15","M13","L15","K16","K15"\]},{"scoreLead":13.1842981,"move":"D1","visits":65,"winrate":0.995903188,"pv":["D1","B1","G3","J15","M13","L15","K16"\]},{"scoreLead":12.5770049,"move":"M13","visits":46,"winrate":0.995022961,"pv":["M13","O12","Q17","G3","D1","B1"\]},{"scoreLead":12.8533364,"move":"Q17","visits":38,"winrate":0.994999235,"pv":["Q17","Q18","R18","G3","G2","F2"\]},{"scoreLead":12.9828969,"move":"C13","visits":31,"winrate":0.995732943,"pv":["C13","G3","D1","B1","G2","H2","J2"\]},{"scoreLead":12.7889331,"move":"J15","visits":30,"winrate":0.995250915,"pv":["J15","D14","C14","G3","D1","B1"\]},{"scoreLead":12.7896115,"move":"B1","visits":29,"winrate":0.995487921,"pv":["B1","A1","D1","B1","G3","J15","M13"\]},{"scoreLead":12.7710401,"move":"K15","visits":24,"winrate":0.995050276,"pv":["K15","G3","G2","F2","F1","D14"\]},{"scoreLead":12.258416,"move":"A2","visits":26,"winrate":0.995644059,"pv":["A2","A1","D1","B1","G3","J15","M13"\]},{"scoreLead":12.4736851,"move":"J2","visits":22,"winrate":0.995372383,"pv":["J2","J15","M13","L15"\]},{"scoreLead":11.9892932,"move":"K14","visits":13,"winrate":0.994080952,"pv":["K14","G3","G2","D14"\]},{"scoreLead":12.0649063,"move":"L14","visits":13,"winrate":0.994195501,"pv":["L14","G3","G2","D14"\]},{"scoreLead":12.0772157,"move":"Q16","visits":9,"winrate":0.995275551,"pv":["Q16","O17","N16","R18"\]},{"scoreLead":10.9840987,"move":"O12","visits":5,"winrate":0.99467026,"pv":["O12","N12","O11"\]},{"scoreLead":11.5542263,"move":"K13","visits":3,"winrate":0.992721821,"pv":["K13","G3"\]},{"scoreLead":10.933704,"move":"Q18","visits":2,"winrate":0.992751249,"pv":["Q18","G3"\]}\],"id":"164dd772-3534-43ac-ac99-db25439ed8a9","rootInfo":{"scoreLead":13.3033162,"winrate":0.99592802,"currentPlayer":"B","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.30
+Move     Black win%  Score lead  Visits  Variation
+G3           99.6%      13.36      84  G3 J15 M13 L15 K16 K15 J16
+D14          99.6%      13.58      73  D14 J15 M13 L15 K16 K15
+D1           99.6%      13.18      65  D1 B1 G3 J15 M13 L15 K16
+M13          99.5%      12.58      46  M13 O12 Q17 G3 D1 B1
+Q17          99.5%      12.85      38  Q17 Q18 R18 G3 G2 F2
+C13          99.6%      12.98      31  C13 G3 D1 B1 G2 H2 J2
+J15          99.5%      12.79      30  J15 D14 C14 G3 D1 B1
+B1           99.5%      12.79      29  B1 A1 D1 B1 G3 J15 M13
+K15          99.5%      12.77      24  K15 G3 G2 F2 F1 D14
+A2           99.6%      12.26      26  A2 A1 D1 B1 G3 J15 M13
+]MFKR[gq][df][ds][lg][pc][cg][ie][bs][je][ar]
+;B[gq]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.48
+Move     Black win%  Score lead  Visits  Variation
+J15          99.6%      13.16      82  J15 L14 R18 R17 S18 P16 O16
+D14          99.6%      13.39      62  D14 C14 J15 M13 O12 Q17 Q18
+C13          99.7%      14.96      23  C13 D14 D13 E13 F14 E12
+J18          99.7%      14.18      31  J18 M13 O12 Q17 P18
+J14          99.7%      13.80      30  J14 M13 O12 Q17 D14
+R18          99.7%      13.65      26  R18 R17 J15 K14 S18
+K17          99.6%      14.23      22  K17 L17 J18 M13 M14
+H15          99.7%      14.19      23  H15 D14 K14 K15
+H14          99.7%      14.34      17  H14 D14 J18 K15 F17
+O11          99.7%      13.84      14  O11 J15 D14 C14
+]CR[ie][df][cg][ib][if][qb][jc][he][hf][ni]MFKA[1][{"turnNumber":85,"moveInfos":[{"scoreLead":13.1590692,"move":"J15","visits":82,"winrate":0.99595383,"pv":["J15","L14","R18","R17","S18","P16","O16"\]},{"scoreLead":13.3937135,"move":"D14","visits":62,"winrate":0.996296757,"pv":["D14","C14","J15","M13","O12","Q17","Q18"\]},{"scoreLead":14.9584978,"move":"C13","visits":23,"winrate":0.996759216,"pv":["C13","D14","D13","E13","F14","E12"\]},{"scoreLead":14.1822858,"move":"J18","visits":31,"winrate":0.996609017,"pv":["J18","M13","O12","Q17","P18"\]},{"scoreLead":13.8048234,"move":"J14","visits":30,"winrate":0.996558528,"pv":["J14","M13","O12","Q17","D14"\]},{"scoreLead":13.6518693,"move":"R18","visits":26,"winrate":0.996648996,"pv":["R18","R17","J15","K14","S18"\]},{"scoreLead":14.2347115,"move":"K17","visits":22,"winrate":0.996451805,"pv":["K17","L17","J18","M13","M14"\]},{"scoreLead":14.1926361,"move":"H15","visits":23,"winrate":0.996686656,"pv":["H15","D14","K14","K15"\]},{"scoreLead":14.3375915,"move":"H14","visits":17,"winrate":0.996813359,"pv":["H14","D14","J18","K15","F17"\]},{"scoreLead":13.8384649,"move":"O11","visits":14,"winrate":0.996696615,"pv":["O11","J15","D14","C14"\]},{"scoreLead":14.1183378,"move":"K15","visits":15,"winrate":0.996210911,"pv":["K15","L15","L14","K16"\]},{"scoreLead":14.6241244,"move":"M4","visits":17,"winrate":0.995961123,"pv":["M4","D14","J15","M13"\]},{"scoreLead":14.1679232,"move":"J13","visits":12,"winrate":0.99616664,"pv":["J13","D14","J15","J18"\]},{"scoreLead":14.657058,"move":"Q15","visits":12,"winrate":0.995474569,"pv":["Q15","R15","J15","M13","L15"\]},{"scoreLead":14.6701753,"move":"M18","visits":11,"winrate":0.996007962,"pv":["M18","N18","K17","L18","D14"\]},{"scoreLead":14.155982,"move":"F17","visits":11,"winrate":0.99633802,"pv":["F17","M13","M14"\]},{"scoreLead":14.2936042,"move":"J5","visits":10,"winrate":0.996823949,"pv":["J5","D14","K4","H4"\]},{"scoreLead":14.05272,"move":"O12","visits":9,"winrate":0.996883475,"pv":["O12","J15","H15"\]},{"scoreLead":14.5630096,"move":"K13","visits":9,"winrate":0.996366553,"pv":["K13","J15","D14","C14"\]},{"scoreLead":14.4606228,"move":"G15","visits":8,"winrate":0.996937625,"pv":["G15","D14","J18","K17"\]},{"scoreLead":14.1473616,"move":"K14","visits":8,"winrate":0.996155179,"pv":["K14","J15","D14","C14"\]},{"scoreLead":14.5583667,"move":"H13","visits":11,"winrate":0.997281046,"pv":["H13","D14","J15","K15"\]},{"scoreLead":14.5588317,"move":"D13","visits":9,"winrate":0.997084531,"pv":["D13","C13","J15"\]},{"scoreLead":14.748634,"move":"G14","visits":7,"winrate":0.99715861,"pv":["G14","D14","J15"\]},{"scoreLead":14.590997,"move":"G17","visits":6,"winrate":0.996987028,"pv":["G17","M13","O12"\]},{"scoreLead":14.9136042,"move":"K5","visits":6,"winrate":0.996877411,"pv":["K5","D14","K3"\]},{"scoreLead":14.4928355,"move":"C12","visits":6,"winrate":0.997471022,"pv":["C12","Q17","Q18"\]},{"scoreLead":14.3584336,"move":"H16","visits":4,"winrate":0.996645134,"pv":["H16","M13","M14"\]},{"scoreLead":14.2984283,"move":"P9","visits":3,"winrate":0.997230379,"pv":["P9","D14"\]},{"scoreLead":14.6828322,"move":"G16","visits":3,"winrate":0.997284297,"pv":["G16","D14"\]},{"scoreLead":14.4878591,"move":"L13","visits":3,"winrate":0.997039574,"pv":["L13","K15"\]},{"scoreLead":14.83115,"move":"L14","visits":2,"winrate":0.996680624,"pv":["L14","M13"\]},{"scoreLead":15.2883332,"move":"F16","visits":2,"winrate":0.997008544,"pv":["F16","D14"\]}\],"id":"b602a57e-c558-43c9-8c7b-2c5dbda6eab5","rootInfo":{"scoreLead":13.4787795,"winrate":0.996201719,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.48
+Move     Black win%  Score lead  Visits  Variation
+J15          99.6%      13.16      82  J15 L14 R18 R17 S18 P16 O16
+D14          99.6%      13.39      62  D14 C14 J15 M13 O12 Q17 Q18
+C13          99.7%      14.96      23  C13 D14 D13 E13 F14 E12
+J18          99.7%      14.18      31  J18 M13 O12 Q17 P18
+J14          99.7%      13.80      30  J14 M13 O12 Q17 D14
+R18          99.7%      13.65      26  R18 R17 J15 K14 S18
+K17          99.6%      14.23      22  K17 L17 J18 M13 M14
+H15          99.7%      14.19      23  H15 D14 K14 K15
+H14          99.7%      14.34      17  H14 D14 J18 K15 F17
+O11          99.7%      13.84      14  O11 J15 D14 C14
+]MFKR[ie][df][cg][ib][if][qb][jc][he][hf][ni];W[ie]C[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.25
+Move     Black win%  Score lead  Visits  Variation
+K14          99.6%      13.50      67  K14 J14 K13 R18 R17 S18
+L14          99.6%      13.71      65  L14 R18 R17 S18 P16 O16 P18 Q17 Q18
+M13          99.5%      12.50      65  M13 L15 K16 K15 J16 H16 H15 G16
+D14          99.7%      13.40      62  D14 K14 J18 H17 H18 M4
+C13          99.7%      13.15      39  C13 K14 J18 J5 M13 O12
+D1           99.6%      13.00      34  D1 B1 M13 O12 Q17
+Q17          99.5%      11.88      22  Q17 Q18 R18 Q16 R17 K14
+M14          99.5%      12.47      26  M14 M13 L14 D14 C14 J13
+K15          99.5%      12.24      24  K15 J14 K13 K14 L14 L13
+J18          99.6%      12.19      24  J18 D14 C14 D12 B15
+]CR[jf][kf][lg][df][cg][ds][pc][lf][je][ib]MFKA[1][{"turnNumber":86,"moveInfos":[{"scoreLead":13.5035789,"move":"K14","visits":67,"winrate":0.996078738,"pv":["K14","J14","K13","R18","R17","S18"\]},{"scoreLead":13.7127329,"move":"L14","visits":65,"winrate":0.996206632,"pv":["L14","R18","R17","S18","P16","O16","P18","Q17","Q18"\]},{"scoreLead":12.4960594,"move":"M13","visits":65,"winrate":0.995334892,"pv":["M13","L15","K16","K15","J16","H16","H15","G16"\]},{"scoreLead":13.398484,"move":"D14","visits":62,"winrate":0.997014897,"pv":["D14","K14","J18","H17","H18","M4"\]},{"scoreLead":13.150436,"move":"C13","visits":39,"winrate":0.996978674,"pv":["C13","K14","J18","J5","M13","O12"\]},{"scoreLead":12.9980833,"move":"D1","visits":34,"winrate":0.995874749,"pv":["D1","B1","M13","O12","Q17"\]},{"scoreLead":11.8819257,"move":"Q17","visits":22,"winrate":0.994899246,"pv":["Q17","Q18","R18","Q16","R17","K14"\]},{"scoreLead":12.4703613,"move":"M14","visits":26,"winrate":0.995168228,"pv":["M14","M13","L14","D14","C14","J13"\]},{"scoreLead":12.2384262,"move":"K15","visits":24,"winrate":0.995038695,"pv":["K15","J14","K13","K14","L14","L13"\]},{"scoreLead":12.188587,"move":"J18","visits":24,"winrate":0.995925951,"pv":["J18","D14","C14","D12","B15"\]},{"scoreLead":12.3361427,"move":"A2","visits":17,"winrate":0.99549221,"pv":["A2","A1","M13","L15","K16"\]},{"scoreLead":12.5545664,"move":"K16","visits":16,"winrate":0.994816891,"pv":["K16","D14","C14","C13"\]},{"scoreLead":12.242149,"move":"Q18","visits":14,"winrate":0.995006029,"pv":["Q18","P18","L14","R17"\]},{"scoreLead":12.6152228,"move":"B1","visits":12,"winrate":0.995307842,"pv":["B1","A1","K14","J14"\]},{"scoreLead":11.8523151,"move":"F7","visits":10,"winrate":0.994527463,"pv":["F7","K14","J18","J5"\]},{"scoreLead":11.8909656,"move":"Q16","visits":3,"winrate":0.994953095,"pv":["Q16","P16"\]},{"scoreLead":11.1564107,"move":"O12","visits":7,"winrate":0.994395475,"pv":["O12","N12","O11","L13"\]},{"scoreLead":10.9576994,"move":"L13","visits":6,"winrate":0.993142607,"pv":["L13","L14","J18","D14"\]}\],"id":"7bf34d94-ed7b-4793-b573-8885109bfb45","rootInfo":{"scoreLead":13.2492981,"winrate":0.996109754,"currentPlayer":"B","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.25
+Move     Black win%  Score lead  Visits  Variation
+K14          99.6%      13.50      67  K14 J14 K13 R18 R17 S18
+L14          99.6%      13.71      65  L14 R18 R17 S18 P16 O16 P18 Q17 Q18
+M13          99.5%      12.50      65  M13 L15 K16 K15 J16 H16 H15 G16
+D14          99.7%      13.40      62  D14 K14 J18 H17 H18 M4
+C13          99.7%      13.15      39  C13 K14 J18 J5 M13 O12
+D1           99.6%      13.00      34  D1 B1 M13 O12 Q17
+Q17          99.5%      11.88      22  Q17 Q18 R18 Q16 R17 K14
+M14          99.5%      12.47      26  M14 M13 L14 D14 C14 J13
+K15          99.5%      12.24      24  K15 J14 K13 K14 L14 L13
+J18          99.6%      12.19      24  J18 D14 C14 D12 B15
+]MFKR[jf][kf][lg][df][cg][ds][pc][lf][je][ib];B[kf]C[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.81
+Move     Black win%  Score lead  Visits  Variation
+D14          99.6%      13.37      80  D14 C14 R18 R17 S18 P16 O16 P18 Q17 Q18
+R18          99.6%      13.96      81  R18 R17 D14 C14 S18 P16 O16 P18 Q17 Q18
+C13          99.6%      15.18      37  C13 D14 D13 E13 F14 E12 G12
+J13          99.7%      13.75      45  J13 Q17 P18 D14 R18
+J18          99.6%      13.77      37  J18 Q17 P18 N15 M15 M16
+O11          99.6%      13.75      36  O11 Q17 D14 C14 C13
+K13          99.6%      13.55      28  K13 L13 R18 R17 S18 P16
+K17          99.6%      14.16      20  K17 L17 R18 R17 S18 P16
+J5           99.6%      14.26      15  J5 Q17 Q18 R18
+M4           99.6%      14.45      21  M4 Q17 Q18 R18
+]CR[df][qb][cg][ig][ib][ni][jg][jc][io][lp]MFKA[1][{"turnNumber":87,"moveInfos":[{"scoreLead":13.367022,"move":"D14","visits":80,"winrate":0.996008121,"pv":["D14","C14","R18","R17","S18","P16","O16","P18","Q17","Q18"\]},{"scoreLead":13.9593634,"move":"R18","visits":81,"winrate":0.996382636,"pv":["R18","R17","D14","C14","S18","P16","O16","P18","Q17","Q18"\]},{"scoreLead":15.1755862,"move":"C13","visits":37,"winrate":0.996312064,"pv":["C13","D14","D13","E13","F14","E12","G12"\]},{"scoreLead":13.7518777,"move":"J13","visits":45,"winrate":0.996550227,"pv":["J13","Q17","P18","D14","R18"\]},{"scoreLead":13.7708543,"move":"J18","visits":37,"winrate":0.996312315,"pv":["J18","Q17","P18","N15","M15","M16"\]},{"scoreLead":13.7468421,"move":"O11","visits":36,"winrate":0.996286388,"pv":["O11","Q17","D14","C14","C13"\]},{"scoreLead":13.5491088,"move":"K13","visits":28,"winrate":0.996003936,"pv":["K13","L13","R18","R17","S18","P16"\]},{"scoreLead":14.1619244,"move":"K17","visits":20,"winrate":0.996082776,"pv":["K17","L17","R18","R17","S18","P16"\]},{"scoreLead":14.2592417,"move":"J5","visits":15,"winrate":0.996179101,"pv":["J5","Q17","Q18","R18"\]},{"scoreLead":14.4450718,"move":"M4","visits":21,"winrate":0.99619531,"pv":["M4","Q17","Q18","R18"\]},{"scoreLead":14.412672,"move":"D13","visits":15,"winrate":0.997042353,"pv":["D13","Q17","P18","C13","C12"\]},{"scoreLead":14.7589164,"move":"M18","visits":14,"winrate":0.996046891,"pv":["M18","N18","K17","L18","D14","C14"\]},{"scoreLead":14.8509278,"move":"Q15","visits":13,"winrate":0.995375203,"pv":["Q15","R15","R18","R17","S18"\]},{"scoreLead":14.2312729,"move":"O12","visits":11,"winrate":0.99678902,"pv":["O12","Q17","D14","C14"\]},{"scoreLead":14.2580786,"move":"H13","visits":10,"winrate":0.996466853,"pv":["H13","D14","R18","R17"\]},{"scoreLead":14.0913823,"move":"L12","visits":10,"winrate":0.996106876,"pv":["L12","K13","K17"\]},{"scoreLead":14.1300827,"move":"O17","visits":9,"winrate":0.997068601,"pv":["O17","D14","R18","J13"\]},{"scoreLead":14.1697886,"move":"P9","visits":8,"winrate":0.996390047,"pv":["P9","D14","K17"\]},{"scoreLead":14.51227,"move":"C12","visits":4,"winrate":0.99635413,"pv":["C12","Q17","Q18"\]},{"scoreLead":14.1286784,"move":"K14","visits":5,"winrate":0.995835061,"pv":["K14","L13","D14"\]},{"scoreLead":14.7281915,"move":"J12","visits":4,"winrate":0.997080768,"pv":["J12","D14","R18"\]},{"scoreLead":14.6211828,"move":"K15","visits":3,"winrate":0.994552183,"pv":["K15","L15","D14"\]},{"scoreLead":14.0818153,"move":"N16","visits":3,"winrate":0.997176562,"pv":["N16","O17"\]},{"scoreLead":15.7337606,"move":"L17","visits":3,"winrate":0.994756557,"pv":["L17","K17","K16"\]},{"scoreLead":14.2832986,"move":"N11","visits":2,"winrate":0.996951845,"pv":["N11","D14"\]}\],"id":"5e1cb459-0f84-4eb8-b40d-3242a1c57222","rootInfo":{"scoreLead":13.8051277,"winrate":0.99623183,"currentPlayer":"W","visits":515}}]MFKT[KataGo analysis (515 visits)
+Black win rate: 99.6%    Black score lead: +13.81
+Move     Black win%  Score lead  Visits  Variation
+D14          99.6%      13.37      80  D14 C14 R18 R17 S18 P16 O16 P18 Q17 Q18
+R18          99.6%      13.96      81  R18 R17 D14 C14 S18 P16 O16 P18 Q17 Q18
+C13          99.6%      15.18      37  C13 D14 D13 E13 F14 E12 G12
+J13          99.7%      13.75      45  J13 Q17 P18 D14 R18
+J18          99.6%      13.77      37  J18 Q17 P18 N15 M15 M16
+O11          99.6%      13.75      36  O11 Q17 D14 C14 C13
+K13          99.6%      13.55      28  K13 L13 R18 R17 S18 P16
+K17          99.6%      14.16      20  K17 L17 R18 R17 S18 P16
+J5           99.6%      14.26      15  J5 Q17 Q18 R18
+M4           99.6%      14.45      21  M4 Q17 Q18 R18
+]MFKR[df][qb][cg][ig][ib][ni][jg][jc][io][lp];W[df]C[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.55
+Move     Black win%  Score lead  Visits  Variation
+C14          99.7%      13.74     179  C14 C12 C13 D12 Q17 P18 Q18
+D1           99.2%      11.34      42  D1 B15 B1 B16 G17 J18 Q17
+A2           99.6%      12.77      36  A2 A1 C14 R18 R17 S18 P16 O16 P18
+B15          99.5%      11.67      29  B15 C14 Q17 P18 B14 B13
+M13          99.3%      11.32      24  M13 B15 O12 R18 S17
+Q16          99.5%      12.42      27  Q16 O17 N16 R18 C14
+P7           99.4%      11.71      25  P7 P6 C14 C13 B15 R18 R17 S18
+F15          99.3%      11.34      23  F15 B16 B15 C14 B17 F14
+B1           99.1%      10.98      20  B1 B15 D1 B16 G17 J18 Q17
+E7           99.1%      11.12      20  E7 B15 D7 F7 F8 D8 G7 F6 H4
+]CR[cf][ds][ar][be][lg][pd][om][fe][bs][em]MFKA[1][{"turnNumber":88,"moveInfos":[{"scoreLead":13.7449402,"move":"C14","visits":179,"winrate":0.99667204,"pv":["C14","C12","C13","D12","Q17","P18","Q18"\]},{"scoreLead":11.3414812,"move":"D1","visits":42,"winrate":0.991546098,"pv":["D1","B15","B1","B16","G17","J18","Q17"\]},{"scoreLead":12.7665435,"move":"A2","visits":36,"winrate":0.996083324,"pv":["A2","A1","C14","R18","R17","S18","P16","O16","P18"\]},{"scoreLead":11.6749974,"move":"B15","visits":29,"winrate":0.99494276,"pv":["B15","C14","Q17","P18","B14","B13"\]},{"scoreLead":11.3212216,"move":"M13","visits":24,"winrate":0.992957107,"pv":["M13","B15","O12","R18","S17"\]},{"scoreLead":12.4167104,"move":"Q16","visits":27,"winrate":0.994946122,"pv":["Q16","O17","N16","R18","C14"\]},{"scoreLead":11.710257,"move":"P7","visits":25,"winrate":0.993527805,"pv":["P7","P6","C14","C13","B15","R18","R17","S18"\]},{"scoreLead":11.3419454,"move":"F15","visits":23,"winrate":0.992984838,"pv":["F15","B16","B15","C14","B17","F14"\]},{"scoreLead":10.9836602,"move":"B1","visits":20,"winrate":0.991014265,"pv":["B1","B15","D1","B16","G17","J18","Q17"\]},{"scoreLead":11.1204657,"move":"E7","visits":20,"winrate":0.990576925,"pv":["E7","B15","D7","F7","F8","D8","G7","F6","H4"\]},{"scoreLead":10.8360552,"move":"Q17","visits":14,"winrate":0.991086841,"pv":["Q17","B15","P18","B16"\]},{"scoreLead":10.2350323,"move":"O12","visits":12,"winrate":0.991451438,"pv":["O12","N12","C14","O11","P12","K13"\]},{"scoreLead":10.398391,"move":"F14","visits":12,"winrate":0.991032778,"pv":["F14","B16","C14"\]},{"scoreLead":10.6414471,"move":"J13","visits":10,"winrate":0.990718877,"pv":["J13","B15","F15","H13","F14"\]},{"scoreLead":10.0857882,"move":"M12","visits":9,"winrate":0.989958364,"pv":["M12","B15","O12","R18"\]},{"scoreLead":10.7064727,"move":"D7","visits":8,"winrate":0.977218646,"pv":["D7","B15","D8","D9","C9"\]},{"scoreLead":10.0222971,"move":"B14","visits":7,"winrate":0.993237201,"pv":["B14","R18","R17","S18","P16"\]},{"scoreLead":9.55650119,"move":"F7","visits":6,"winrate":0.987255704,"pv":["F7","B15","Q17","P18"\]},{"scoreLead":10.4684138,"move":"H14","visits":5,"winrate":0.989464585,"pv":["H14","B15","F15","J14"\]},{"scoreLead":10.1198633,"move":"G15","visits":3,"winrate":0.988162203,"pv":["G15","B15","G13"\]},{"scoreLead":7.84726238,"move":"O15","visits":1,"winrate":0.980756662,"pv":["O15"\]},{"scoreLead":9.10790157,"move":"O16","visits":1,"winrate":0.985037526,"pv":["O16"\]}\],"id":"e113a701-7905-48b3-a57f-ba94c549975e","rootInfo":{"scoreLead":13.5482393,"winrate":0.996315301,"currentPlayer":"B","visits":514}}]MFKT[KataGo analysis (514 visits)
+Black win rate: 99.6%    Black score lead: +13.55
+Move     Black win%  Score lead  Visits  Variation
+C14          99.7%      13.74     179  C14 C12 C13 D12 Q17 P18 Q18
+D1           99.2%      11.34      42  D1 B15 B1 B16 G17 J18 Q17
+A2           99.6%      12.77      36  A2 A1 C14 R18 R17 S18 P16 O16 P18
+B15          99.5%      11.67      29  B15 C14 Q17 P18 B14 B13
+M13          99.3%      11.32      24  M13 B15 O12 R18 S17
+Q16          99.5%      12.42      27  Q16 O17 N16 R18 C14
+P7           99.4%      11.71      25  P7 P6 C14 C13 B15 R18 R17 S18
+F15          99.3%      11.34      23  F15 B16 B15 C14 B17 F14
+B1           99.1%      10.98      20  B1 B15 D1 B16 G17 J18 Q17
+E7           99.1%      11.12      20  E7 B15 D7 F7 F8 D8 G7 F6 H4
+]MFKR[cf][ds][ar][be][lg][pd][om][fe][bs][em]))
