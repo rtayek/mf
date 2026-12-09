@@ -70,18 +70,9 @@ final class KataGoPanel {
                 status.setText("Analysis failed");
                 result.setText(error.getCause() == null ? error.toString() : error.getCause().toString());
             } else {
-                panel.lastMoves = KataGoHeatmap.candidates(analysis, board.position().width(), board.position().height());
-                board.setHeatmap(showHeatmap.isSelected() ? panel.lastMoves : java.util.List.of());
+                controller.recordAnalysis(analysis);
+                panel.display(controller, analysis, showHeatmap.isSelected(), result);
                 status.setText("Analysis complete: " + analysis.visits() + " visits. Navigate to refresh.");
-                panel.positionSnapshot = controller.snapshot();
-                panel.currentCandidates = analysis.moves().subList(0, Math.min(10, analysis.moves().size()));
-                candidates.getItems().setAll(panel.currentCandidates.stream().map(move ->
-                        String.format(Locale.ROOT, "%-5s  Black %5.1f%%  Visits %4d  %s",
-                                move.move(), move.blackWinRate() * 100, move.visits(),
-                                String.join(" ", move.variation()))).toList());
-                result.setText(String.format(Locale.ROOT,
-                        "Black win rate: %.1f%%    Black score lead: %+.2f",
-                        analysis.blackWinRate() * 100, analysis.blackScoreLead()));
             }
         });
         start.setOnAction(e -> {
@@ -103,27 +94,24 @@ final class KataGoPanel {
         });
         stop.setOnAction(e -> {
             panel.stop();
+            panel.restore(controller, showHeatmap.isSelected(), status, result);
             start.setDisable(false);
             stop.setDisable(true);
-            status.setText("Stopped");
         });
         GameController.Observer observer = (c, change) -> {
-            if (change == GameController.Change.SAVED) return;
+            if (change == GameController.Change.SAVED || change == GameController.Change.ANALYZED) return;
             if (panel.running) panel.refresh(c, status, result);
-            else {
-                panel.clearHeatmap();
-                panel.clearPreview();
-                panel.progress.setVisible(false);
-                status.setText("Position changed. Select Start Auto Analysis.");
-                result.clear();
-            }
+            else panel.restore(c, showHeatmap.isSelected(), status, result);
         };
         controller.addObserver(observer);
         window.setOnHidden(e -> {
             controller.removeObserver(observer);
             panel.stop();
+            KataGoSgf.read(controller.current()).ifPresent(analysis -> board.setHeatmap(
+                    KataGoHeatmap.candidates(analysis, board.position().width(), board.position().height())));
         });
         owner.addEventHandler(javafx.stage.WindowEvent.WINDOW_HIDDEN, e -> window.close());
+        panel.restore(controller, showHeatmap.isSelected(), status, result);
         window.show();
     }
 
@@ -136,18 +124,30 @@ final class KataGoPanel {
                 Path.of("C:/Program Files/NVIDIA/CUDNN/v9.28/bin/13.5/x64"));
     }
 
-    private String describe(KataGoAnalysis result) {
-        StringBuilder out = new StringBuilder();
-        out.append(String.format(Locale.ROOT, "Black win rate: %.1f%%    Black score lead: %+.2f%n%n",
-                result.blackWinRate() * 100, result.blackScoreLead()));
-        out.append("Move     Black win%  Score lead  Visits  Variation\n");
-        for (int i = 0; i < Math.min(10, result.moves().size()); i++) {
-            var move = result.moves().get(i);
-            out.append(String.format(Locale.ROOT, "%-8s %8.1f%% %10.2f %7d  %s%n",
-                    move.move(), move.blackWinRate() * 100, move.blackScoreLead(),
-                    move.visits(), String.join(" ", move.variation())));
-        }
-        return out.toString();
+    private void display(GameController controller, KataGoAnalysis analysis, boolean showHeatmap, TextArea result) {
+        lastMoves = KataGoHeatmap.candidates(analysis, board.position().width(), board.position().height());
+        board.setHeatmap(showHeatmap ? lastMoves : java.util.List.of());
+        positionSnapshot = controller.snapshot();
+        currentCandidates = analysis.moves().subList(0, Math.min(10, analysis.moves().size()));
+        candidatesList.getItems().setAll(currentCandidates.stream().map(move ->
+                String.format(Locale.ROOT, "%-5s  Black %5.1f%%  Visits %4d  %s",
+                        move.move(), move.blackWinRate() * 100, move.visits(),
+                        String.join(" ", move.variation()))).toList());
+        result.setText(String.format(Locale.ROOT,
+                "Black win rate: %.1f%%    Black score lead: %+.2f",
+                analysis.blackWinRate() * 100, analysis.blackScoreLead()));
+    }
+
+    private void restore(GameController controller, boolean showHeatmap, Label status, TextArea result) {
+        progress.setVisible(false);
+        clearHeatmap();
+        clearPreview();
+        result.clear();
+        var saved = KataGoSgf.read(controller.current());
+        if (saved.isPresent()) {
+            display(controller, saved.orElseThrow(), showHeatmap, result);
+            status.setText("Saved analysis: " + saved.orElseThrow().visits() + " visits. Start to refresh.");
+        } else status.setText("Select Start Auto Analysis to analyze this position.");
     }
 
     private void refresh(GameController controller, Label status, TextArea result) {

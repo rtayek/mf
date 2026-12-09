@@ -10,7 +10,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 /** Shared, UI-independent session for SGF navigation and editing. */
 public final class GameController {
     public enum Action { LEFT, RIGHT, UP, DOWN, MOVE, PASS, RESIGN, DELETE, UNDO, REDO }
-    public enum Change { OPENED, NAVIGATED, EDITED, SAVED }
+    public enum Change { OPENED, NAVIGATED, EDITED, SAVED, ANALYZED }
     @FunctionalInterface public interface Observer { void changed(GameController controller, Change change); }
 
     private final List<Observer> observers = new CopyOnWriteArrayList<>();
@@ -19,6 +19,8 @@ public final class GameController {
     private Game game;
     private GameNode current;
     private Path file;
+    private Path suggestedFile;
+    private Path protectedFile;
 
     public void addObserver(Observer observer) { observers.add(Objects.requireNonNull(observer)); }
     public void removeObserver(Observer observer) { observers.remove(observer); }
@@ -28,6 +30,7 @@ public final class GameController {
     public GameNode current() { return current; }
     public GameCollection collection() { return collection; }
     public Path file() { return file; }
+    public Path suggestedFile() { return file != null ? file : suggestedFile; }
     public boolean modified() { return history.isModified(); }
     public boolean canUndo() { return history.canUndo(); }
     public boolean canRedo() { return history.canRedo(); }
@@ -55,6 +58,8 @@ public final class GameController {
         game = selected;
         current = game.tree().root();
         file = null;
+        suggestedFile = null;
+        protectedFile = null;
         history.clear();
         publish(Change.OPENED);
     }
@@ -92,10 +97,45 @@ public final class GameController {
 
     public void save(Path path) throws IOException {
         requireGame();
+        if (protectedFile != null && (protectedFile.toAbsolutePath().normalize().equals(path.toAbsolutePath().normalize())
+                || (java.nio.file.Files.exists(protectedFile) && java.nio.file.Files.exists(path)
+                    && java.nio.file.Files.isSameFile(protectedFile, path))))
+            throw new IllegalArgumentException("Save the analysis copy to a separate SGF file; the original is protected");
         SgfSave.saveAs(collection, path);
         file = path;
         history.markSaved();
         publish(Change.SAVED);
+    }
+
+    public void openAnalysisCopy(GameController source) {
+        openSnapshot(source.snapshot());
+        Path origin = source.file();
+        if (origin == null) {
+            suggestedFile = source.suggestedFile() != null ? source.suggestedFile() : Path.of("untitled-analysis.sgf");
+            protectedFile = source.protectedFile;
+        } else {
+            String name = origin.getFileName().toString();
+            boolean alreadyAnalysis = source.suggestedFile != null
+                    || name.toLowerCase(java.util.Locale.ROOT).endsWith("-analysis.sgf")
+                    || KataGoSgf.containsAnalysis(source.game.tree().root());
+            String stem = name.toLowerCase(java.util.Locale.ROOT).endsWith(".sgf")
+                    ? name.substring(0, name.length() - 4) : name;
+            suggestedFile = alreadyAnalysis ? origin : origin.resolveSibling(stem + "-analysis.sgf");
+            protectedFile = alreadyAnalysis ? source.protectedFile : origin;
+        }
+    }
+
+    public void recordAnalysis(KataGoAnalysis analysis) {
+        requireGame();
+        GameNode node = current;
+        List<SgfProperty> before = node.properties();
+        List<SgfProperty> after = KataGoSgf.annotate(node, Objects.requireNonNull(analysis), game.boardSize());
+        if (before.equals(after)) return;
+        history.execute(new Command() {
+            @Override public void execute() { node.setProperties(after); }
+            @Override public void undo() { node.setProperties(before); }
+        });
+        publish(Change.ANALYZED);
     }
     public void save() throws IOException {
         if (file == null) throw new IllegalStateException("no file selected");

@@ -7,6 +7,27 @@ import java.util.Map;
 
 /** Small JSON reader for the line-delimited KataGo protocol. */
 final class KataGoJson {
+    static String write(Object value) {
+        if (value == null) return "null";
+        if (value instanceof String string) {
+            StringBuilder out = new StringBuilder("\"");
+            for (char c : string.toCharArray()) {
+                if (c == '"' || c == '\\') out.append('\\').append(c);
+                else if (c < 32) out.append(String.format(java.util.Locale.ROOT, "\\u%04x", (int) c));
+                else out.append(c);
+            }
+            return out.append('"').toString();
+        }
+        if (value instanceof Map<?, ?> map)
+            return map.entrySet().stream().map(e -> write(e.getKey()) + ":" + write(e.getValue()))
+                    .collect(java.util.stream.Collectors.joining(",", "{", "}"));
+        if (value instanceof List<?> list)
+            return list.stream().map(KataGoJson::write)
+                    .collect(java.util.stream.Collectors.joining(",", "[", "]"));
+        if (value instanceof Number number && Double.isFinite(number.doubleValue())) return value.toString();
+        throw new IllegalArgumentException("unsupported JSON value");
+    }
+
     static Object parse(String text) {
         KataGoJson reader = new KataGoJson(text);
         Object value = reader.value();

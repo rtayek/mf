@@ -149,10 +149,11 @@ public class Mf extends Application {
         chooser.getExtensionFilters().add(new FileChooser.ExtensionFilter("SGF files","*.sgf"));
         chooser.setSelectedExtensionFilter(chooser.getExtensionFilters().get(0));
         String savedDirectory=preferences.get(LAST_SGF_DIRECTORY,"");
-        File directory=sourceFile!=null?sourceFile.getParentFile():null;
+        File suggested=controller.suggestedFile()!=null?controller.suggestedFile().toFile():sourceFile;
+        File directory=suggested!=null?suggested.getAbsoluteFile().getParentFile():null;
         if(directory==null||!directory.isDirectory())directory=new File(savedDirectory);
         if(directory.isDirectory())chooser.setInitialDirectory(directory);
-        if(sourceFile!=null)chooser.setInitialFileName(sourceFile.getName());
+        if(suggested!=null)chooser.setInitialFileName(suggested.getName());
         File selected=chooser.showSaveDialog(stage);
         if(selected==null)return;
         File target=selected;
@@ -196,12 +197,11 @@ public class Mf extends Application {
     private void analyzeCopy() {
         if (controller.game() == null) return;
         try {
-            GameController.Snapshot snapshot = controller.snapshot();
             Mf analysis = new Mf();
             analysis.start(new Stage());
             analysis.analysisSourceName = sourceFile != null ? sourceFile.getName() : "SGF Viewer";
             analysis.analysisWindow = true;
-            analysis.controller.openSnapshot(snapshot);
+            analysis.controller.openAnalysisCopy(controller);
             analysis.activeCollection = analysis.controller.collection();
             analysis.sourceFile = null;
             analysis.saveItem.setDisable(false);

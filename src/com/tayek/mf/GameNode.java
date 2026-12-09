@@ -9,7 +9,7 @@ import java.util.stream.Collectors;
 public final class GameNode {
     private final Move move;
     private final GameNode parent;
-    private final List<SgfProperty> properties;
+    private List<SgfProperty> properties;
     private final List<GameNode> children = new ArrayList<>();
 
     public GameNode(Move move, GameNode parent) {
@@ -36,6 +36,7 @@ public final class GameNode {
     public Move move() { return move; }
     public GameNode parent() { return parent; }
     public List<SgfProperty> properties() { return properties; }
+    void setProperties(List<SgfProperty> value) { properties = List.copyOf(value); }
 
     /** All values of properties with this identifier, in document order. */
     public List<String> property(String id) {

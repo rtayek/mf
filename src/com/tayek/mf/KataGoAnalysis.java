@@ -14,6 +14,15 @@ public record KataGoAnalysis(String id, int turnNumber, String player, int visit
 
     public KataGoAnalysis { moves = List.copyOf(moves); }
 
+    String toJson() {
+        return KataGoJson.write(Map.of("id", id, "turnNumber", turnNumber,
+                "rootInfo", Map.of("currentPlayer", player, "visits", visits,
+                        "winrate", blackWinRate, "scoreLead", blackScoreLead),
+                "moveInfos", moves.stream().map(move -> Map.of(
+                        "move", move.move(), "visits", move.visits(), "winrate", move.blackWinRate(),
+                        "scoreLead", move.blackScoreLead(), "pv", move.variation())).toList()));
+    }
+
     static KataGoAnalysis fromJson(String json) {
         Map<String, Object> root = map(KataGoJson.parse(json));
         if (root.containsKey("error")) throw new IllegalArgumentException("KataGo: " + root.get("error"));

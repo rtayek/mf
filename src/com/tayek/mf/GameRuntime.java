@@ -58,6 +58,8 @@ interface GameRuntime {
             GameNode current = path.isEmpty() ? null : path.get(path.size() - 1);
             view.setLabels(labels(current));
             view.setMarks(marks(current));
+            view.setHeatmap(KataGoSgf.read(current)
+                    .map(analysis -> KataGoHeatmap.candidates(analysis, size, size)).orElse(List.of()));
         }
 
         private List<BoardView.BoardMark> marks(GameNode node) {
