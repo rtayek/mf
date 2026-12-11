@@ -58,6 +58,8 @@ chmod u+w,ugo+x "$input/katago/katago"
 cp "$model" "$input/katago/models/model.bin.gz"
 cp config/katago-mac-analysis.cfg "$input/katago/analysis.cfg"
 cp doc/mac-recipient.md "$input/Read-me.md"
+cp LICENSE "$input/LICENSE"
+cp README.md "$input/Project-readme.md"
 
 brew list --versions katago > "$input/notices/build-versions.txt"
 printf 'Model: %s\n' "${model##*/}" >> "$input/notices/build-versions.txt"

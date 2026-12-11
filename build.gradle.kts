@@ -20,6 +20,18 @@ application {
     mainClass.set("com.tayek.mf.MfLauncher")
 }
 
+tasks.jar {
+    from("LICENSE") { into("META-INF") }
+}
+
+distributions {
+    main {
+        contents {
+            from("LICENSE", "README.md")
+        }
+    }
+}
+
 sourceSets {
     main {
         java.setSrcDirs(listOf("src"))
